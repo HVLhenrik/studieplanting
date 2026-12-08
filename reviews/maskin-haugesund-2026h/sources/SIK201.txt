@@ -1,0 +1,145 @@
+SIK201 Innføring i brannsikkerhet
+Emneplan for studieåret 2026/2027
+Tidlegare studieår
+-
+Studiepoeng: 10
+-
+Studiested: Online kurs
+-
+Undervisningssemester: Høst
+-
+Undervisningsspråk: Norsk
+-
+Vurderingssemester: Høst
+-
+Emneansvarlig: Einar Arthur Kolstad
+-
+Ordinær eksamen
+Muntlig eksamen (digital)
+Startdato 01.12.2026
+Les mer om eksamen ved HVL
+Du finner detaljert informasjon om eksamen i Studentweb, inkl. ny eksamen (kont)
+Pensum-/litteraturliste
+Inngår i:
+-
+Allmenn maskinteknikk | Bergen
+-
+AUTB
+-
+AUTF
+-
+AUTH
+-
+AUTYF
+-
+AUTYH
+-
+Brannsikkerhet | heltid
+-
+BYGGF
+-
+Byggingeniør | Bergen
+-
+BYGGYF
+-
+Bærekraftig produksjon og sirkulærøkonomi
+-
+Dataingeniør
+-
+EEL
+-
+Elektroingeniør | Bergen
+-
+Elektroingeniør | Førde | deltid
+-
+Elektroingeniør | Haugesund
+-
+ELK
+-
+Energiteknologi
+-
+Enkeltemne Fakultet for ingeniør- og naturvitskap
+-
+Havteknologi | bachelor
+-
+Kjemiingeniør
+-
+KOM
+-
+Kvalitets- og HMS-ingeniør
+-
+Marinteknikk
+-
+Maskiningeniør | Haugesund
+Innhold og oppbygning
+Dette emnet er delt opp i to deler branndynamikk, og aktiv og passiv brannsikring.
+Branndynamikk delen av emnet vil gi studentene en grunnleggende forståelse av kjemi, fysikk og fluidmekanikk i forbindelse med branner. Introduksjon til brannårsaker, skadelige effekter av branner og mulige tiltak for å redusere konsekvensen av brann.
+Aktiv og passiv brannbeskyttelse delen gir en introduksjon til aktiv brannbeskyttelse med brannslukkingssystemer og brannalarmanlegg. Denne delen av emnet vil også introdusere studentene for passiv brannsikkerhet som ser nærmere på hvordan brannsikkerhet kan oppnås ved valg av bygningsdeler. Den vil fokusere på fordeler og ulemper ved forskjellige beskyttelsestiltak i forbindelse med helse og miljø.
+Læringsutbytte
+I branndynamikk delen:
+-Kunnskap:
+Studenten…
+- kan analysere og bruke kjemiske reaksjoner i forbindelse med brann relatert til energiproduksjon, flammetemperatur og forbrenningsprodukter.
+- kan anvende teorien om varmeoverføring ved varmeledning, konveksjon og varmestråling i forbindelse med brann.
+- kan forklare brann som et fenomen, inkludert brannens stadier.
+- kan forklare og beregne hvordan en brann påvirkes av omgivelsene (røyk, vegger, tak). Kunnskapen vil bli utviklet gjennom teori og eksperiment.
+- kan forklare og beregne røykproduksjon, røyksøyleteori og transport av røyk.
+- kan forklare og beregne antennelse og brennbarhetsgrenser.
+- kan forklare hvordan brann påvirker samfunnet gjennom brannårsaker og brannstatistikk.
+- har kunnskap om forskning og utvikling innen feltet.
+- kan holde sin kunnskap oppdatert innen feltet.
+-Ferdigheter:
+Studenten…
+- kan beregne varmeoverføring gjennom konstruksjoner og mellom faste stoffer.
+- Beregne brennbarhetsgrenser og flammetemperatur for væsker og gasser.
+- Vurdere og beregne brannutvikling.
+- Beregne røykutvikling og røykspredning.
+- Beregne brannpåvirkning på enkle konstruksjoner.
+-Generell kompetanse:
+Studenten…
+- kan identifisere løsninger innen sitt felt og bidra til diskusjon relatert til virkningen og betydningen av løsningen.
+Aktiv og Passiv Brannbeskyttelse:
+-Kunnskap:
+Studenten…
+- kan forklare aktive og passive brannbeskyttelsestiltak i forskjellige faser av konstruksjon, konseptnivå, detaljprosjektering, utførelse og bruk.
+- kan forklare forskjellige standarder som grunnlag for planlegging og utførelse av aktive og passive brannbeskyttelsestiltak.
+- kan forklare strukturen til aktive brannbeskyttelsestiltak som sprinklersystemer, brannalarmanlegg og røykventilasjonssystemer.
+- kan forklare brannslukkingsteori med fokus på brannfirkanten og relatere det til forskjellige aktive slukkesystemer.
+- kan forklare strukturen til slukkesystemer som bruker vann, gass, skum og pulver, samt fordelene og ulempene relatert til HMS og slukkeeffekt.
+- kan forklare brannalarmanlegg som detekterer røyk, gass, temperaturøkning og termisk stråling, og forklare fordelene og ulempene ved de forskjellige systemene.
+- kan forklare bruk av materialer og byggemetoder relatert til passiv brannbeskyttelse og forklare fordelene og ulempene ved materialegenskaper relatert til brannbeskyttelse og metoder for å forbedre disse egenskapene.
+- kan forklare strukturen til termiske og mekaniske røykventilasjonssystemer og beskrive fordelene og ulempene i forbindelse med de forskjellige systemene.
+- kan forklare strukturen til forskjellige veiledningssystemer brukt for evakuering og forklare fordeler og ulemper ved de forskjellige systemene.
+- har kunnskap om forskning og utvikling innen feltet.
+-Ferdigheter:
+Studenten kan…
+- utføre enkle beregninger av sprinklersystemer.
+- designe enkle termiske røykventilasjonssystemer.
+- basert på anerkjente standarder; beregne varmeoverføring gjennom konstruksjoner og estimere reduksjon i materialegenskaper på grunn av brann.
+- designe enkle skillekonstruksjoner.
+- anvende faglig kunnskap med støtte fra litteratur og forskning for å adressere problemer og ta beslutninger.
+- reflektere over sitt arbeid i feltet, individuelt og i team.
+-Generell kompetanse:
+Studenten…
+- kan kommunisere sitt faglige arbeid, skriftlig og muntlig.
+- kan identifisere løsninger på problemer innen sitt felt og bidra til diskusjon relatert til viktighet og innvirkning av løsningene.
+- kan vurdere kunnskap innen feltet.
+Krav til forkunnskaper
+Ingen
+Anbefalte forkunnskaper
+Matematikk, fysikk og strømningslære
+Undervisnings- og læringsformer
+Onlinekurs med videoforelesninger og kompendium, selvstudie.
+Emnet blir ikke gjennomført hvis det er mindre enn 10 oppmeldte studenter.
+Obligatorisk læringsaktivitet
+Det er tre obligatoriske læringsaktiviteter i emnet:
+- Quiz «Kilder og referanser».
+- 4 Innleveringer/quizer i branndynamikk
+- 4 Innleveringer i aktiv og passiv brannsikring
+Vurderingsform
+Muntlig eksamen, 30 minutter, teller 100 %
+Karakter A-E bestått; F stryk
+Eksamen blir gjennomført over nett som videomøte. Studenten må ha kamera på under hele eksamenen.
+Hjelpemidler ved eksamen
+Enkel kalkulator og formelsamlingen publisert på emnets Canvas rom.
+Mer om hjelpemidler

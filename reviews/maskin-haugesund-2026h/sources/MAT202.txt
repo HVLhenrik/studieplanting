@@ -1,0 +1,102 @@
+MAT202 Matematikk 2
+Emneplan for studieåret 2026/2027
+Tidlegare studieår
+-
+Studiepoeng: 10
+-
+Studiested: Bergen, Førde, Haugesund.
+-
+Undervisningssemester:
+Vår.
+-
+Undervisningsspråk: Norsk og/eller engelsk avhengig av faglærar.
+-
+Vurderingssemester:
+Vår.
+-
+Emneansvarlig:
+Talal Rahman (Bergen)
+Olav Skjølingstad (Haugesund)
+Preben Gråberg Nes (Førde)
+Pensum-/litteraturliste
+Inngår i:
+-
+Allmenn maskinteknikk | Bergen
+-
+AUTB
+-
+AUTF
+-
+AUTH
+-
+AUTYF
+-
+AUTYH
+-
+Branningeniør
+-
+BYGGF
+-
+Byggingeniør | Bergen
+-
+BYGGYF
+-
+Dataingeniør
+-
+EEL
+-
+Elektroingeniør | Bergen
+-
+Elektroingeniør | Førde
+-
+Elektroingeniør | Førde | deltid
+-
+Elektroingeniør | Haugesund
+-
+ELK
+-
+ELKF
+-
+ELKYF
+-
+Energiteknologi
+-
+Havteknologi | bachelor
+-
+ING-MAFA
+-
+Kjemiingeniør
+-
+KOM
+-
+Maskiningeniør | Haugesund
+Innhold og oppbygning
+Dette er det andre av fleire emne som til saman dekkar læringsutbytta i matematikk for graden bachelor i ingeniørfag.
+Emnet si målsetting er å gi studenten eit utvida grunnlag for den matematikken ein ingeniør treng i studiet og utøvinga av si yrkeskarriere.
+Innhald: Vektorrom og lineær uavhengigheit; eigenverdi og eigenvektor, følger, rekker og konvergens, taylorrekker; fourierrekker; separable differensiallikninger; Eulers metode; første og andre ordens differensiallikninger og lineære differensiallikninger av første orden; system av differensiallikninger med to variable; funksjonar av fleire variable; Laplace-transformasjon.
+Læringsutbytte
+Emnet presenterer vidaregåande emne i matematikk og viser korleis matematikk blir integrert i ingeniørfagleg problemløysing.
+Kunnskap
+- Etter å ha fullført dette emnet kan kandidaten identifisere og løyse problem relatert til delemne i innhald og ha kjennskap til numerisk løysing av problem ved hjelp av programmering.
+Ferdigheiter
+- Kandidaten kan velje matematiske metodar og utføre utrekningar innanfor emnet sine tema.
+- Kandidaten kan forstå, grunngi og vurdere sine utrekningar.
+- Kandidaten kan bruke differensiallikninger og differensiallikningssystem til å modellere og analysere ingeniørfaglige problem.
+Generell kompetanse
+- Kandidaten har matematisk forståing som er nødvendig for yrkesutøving og vidare fagleg oppdatering.
+- Kandidaten kan bruke sin matematiske kunnskap, om nødvendig med bruk av dataverktøy.
+Krav til forkunnskaper
+Ingen
+Anbefalte forkunnskaper
+Matematikk 1 eller tilsvarande
+Undervisnings- og læringsformer
+Førelesingar og øvingar.
+Obligatorisk læringsaktivitet
+Fire obligatoriske øvingar må vere gjennomført til fastsette fristar, og godkjende før eksamen kan gjennomførast.
+Godkjende øvingar gir også tilgang til eventuell ny eksamen (kontinuasjonseksamen) følgande semester.
+Etter dette må nye øvingar gjennomførast på nytt.
+Vurderingsform
+Skoleeksamen, 5 timer. Karakterskala A-F, der F tilsvarar ikkje bestått.
+Hjelpemidler ved eksamen
+Godkjent enkel kalkulator.
+Mer om hjelpemidler

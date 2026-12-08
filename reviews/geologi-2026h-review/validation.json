@@ -1,0 +1,14 @@
+{
+  "valid": true,
+  "errors": [],
+  "template_rows": 29,
+  "reviewed_courses": 22,
+  "programme_outcomes": 12,
+  "limitations": [
+    "AI draft: internal regulations/guidance not supplied; no legal compliance certification.",
+    "Generic course URLs are current pages, not cohort-pinned versions.",
+    "Public programme page is current marketing information, not a cohort archive.",
+    "Validation checks completeness and quote existence, not semantic accuracy or legal compliance.",
+    "Word XML/package checked; visual pagination requires Word or a compatible viewer."
+  ]
+}

@@ -1,0 +1,102 @@
+Maskiningeniør | Haugesund, kull 2026h (180 sp; ordinært løp, TRES og Y-veg). Utkast til fagleg vurdering basert på offentlege sider. Hovudfunn: (1) studieplanen nemner hydraulikk, grunnleggjande elektroteknikk og undervassteknologi utan at emneplanane dekker dei; (2) utdanningsplanen har uklar studiepoengstruktur i 3. studieår og valemne; (3) mange emneplanar er på bokmål og har varierande utforming av læringsutbytte og arbeidskrav; (4) engelsk formidling og kvalitetsstyring er ikkje sikra for alle løp; (5) MMO5010 er eit tomt emne, og fleire emneplanar viser ikkje programmet under «Inngår i». Emneplanar for 3.–6. semester er 2026/27-versjonar og må stadfestast mot kullet sitt studieår. Ingen interne reglar er lagde til grunn, og dette er ingen samsvarsvurdering.
+
+LIMITATIONS
+
+AI draft: internal regulations/guidance not supplied; no legal compliance certification.
+
+Generic course URLs are current pages, not cohort-pinned versions.
+
+Public programme page is current marketing information, not a cohort archive.
+
+Validation checks completeness and quote existence, not semantic accuracy or legal compliance.
+
+Word XML/package checked; visual pagination requires Word or a compatible viewer.
+
+FINDINGS
+
+1. [partial] Namn på studieprogram Nynorsk/bokmål, engelsk?
+Namnet er ulikt på studietilbodssida og i studieplanen. Engelsk namn er ikkje funne.
+
+2. [partial] Er studieplan på nynorsk? Jf. rektorvedtak
+Studieplanen har nokre bokmålsformer (t.d. «Valgemnetilbudet vert oppdatert fra studieår til studieår»). Fleirtalet av emneplanane er på bokmål (t.d. MAS162, MAS163, MAS149, MAS218, MAS352). Sjekk mot rektorvedtaket.
+
+3. [partial] Institutt
+Står berre som tilknyting for kontaktperson, ikkje som eige felt. MAS220 nemner «Institutt for maskin- og marinfag».
+
+4. [not_found] Utdanningsområde
+Utdanningsområde er ikkje oppgitt i dei innsamla kjeldene.
+
+5. [documented] Studiepoeng
+
+
+6. [documented] Normert studietid Tall på semester/år? Heiltid/deltid?
+
+
+7. [documented] Studiestad Slett det som ikkje stemmer
+Bergen har eige program (Allmenn maskinteknikk | Bergen) som ikkje er vurdert her.
+
+8. [documented] Type undervising Slett det som ikkje stemmer
+Valemnet SIK201 er eit nettkurs, men det er ikkje nemnt i studieplanen.
+
+9. [documented] Studienivå Slett det som ikkje stemmer
+
+
+10. [not_applicable] Gjeld berre masterprogram: Studienivåkode slett denne raden viss ikkje relevant Kyss av for rett kode ut frå forskrift om krav til mastergrad
+
+
+11. [documented] Undervisningsspråk Informasjon om språk i studie- og emneplan
+Fleire emneplanar seier «Norsk eller engelsk» (t.d. MAS162, MAS211) utan å seie kva som avgjer språket.
+
+12. [documented] Opptakskrav viktig å ha så presise opptakskrav som mogleg- sjå merknad mal for studieprogram ang. evt krav om relevant praksis.
+Studieplanen viser til studietilbodssida. Kravet for Y-veg står berre der.
+
+13. [documented] Innleiing Kort om kva studiet er og kva yrke/vidare utdanning det kvalifiserer til. Kan også brukast dersom det er spesielle opplysningar om studiet som ikkje høver andre stader i malen, t.d vise til eventuell rammeplan og om det er underlagt skikkavurdering.
+Rammeplan er nemnd. Yrkesvegar og vidare studium står meir utfyllande på studietilbodssida.
+
+14. [partial] Læringsutbytte Er utforming I tråd med nasjonalt kvalifikasjonsrammeverk (rett nivå, inndelt i kunnskap, ferdigheiter og generell kompetanse)
+Inndelinga følgjer NKR. Nivå 6.2 er ikkje nemnt. K1, K2 og S4 bruker «grunnleggjande» der NKR 6.2 har «bred kunnskap»; vurder om nivået kan skjerpast. Ordlyden liknar rammeplanen for ingeniørutdanning, så det må vurderast fagleg.
+
+15. [partial] Innhald og oppbygging Kort oversikt over strukturen i programmet med obligatoriske og valfrie emne. Merk at det må komme fram av teksten dersom heile eller deler av studiet er nett- og samlingsbasert.
+Studieplanen nemner hydraulikk, grunnleggjande elektroteknikk og undervassteknologi som innhald, men ingen emneplanar i utdanningsplanen dekker dei (MMO5010 er berre valemne utan innhald). Stålkonstruksjon (MAS301) er valemne, ikkje obligatorisk. Ta stilling til om innhaldslista skal justerast eller emne leggjast til.
+
+16. [documented] Praksis Innhald i praksis, tal studiepoeng/veker som er obligatorisk
+Samsvarar med emneplanen for ING3044.
+
+17. [partial] Krav til studieprogresjon Krav om at særskilte emne, og/ eller praksis må vere bestått for at studentane kan gå vidare i studieprogrammet
+Krav for bacheloroppgåva (90 sp bestått innan 1. september) og for ING3044 (80 sp) står berre i emneplanane. Bør også stå i studieplanen.
+
+18. [not_found] Krav om politiattest Dersom krav, informasjon om heimel?
+Ingen omtale av politiattest eller skikkavurdering i studieplan eller emneplanar. Dette er ikkje tolka som «nei».
+
+19. [partial] Arbeidsformer Her skal det også leggast inn omtale av evt. obligatoriske læringsaktivitetar (arbeidskrav) Sjekke om omtale i studieplan og emneplanar samsvarar.
+ING001 krev 70 % oppmøte på førelesing og ING3059 krev deltaking hos eksterne forelesarar og på bedriftsekskursjon. Det avvik frå «vanlegvis ikkje til førelesing» og bør presiserast. Elles samsvarar omtalen med emneplanane.
+
+20. [documented] Vurderingsformer Tableaurapport med bruk av vurderingsformer https://rapport-dv.uhad.no/t/HVL/views/Brukavulikevurderingsformer-studieprogram/HVL-Brukavulikevurderingsformer?%3Aembed=y&%3Aiid=2&%3AisGuestRedirectFromVizportal=y#1
+God og kort omtale. Tableau-rapporten er ikkje brukt i dette utkastet.
+
+21. [documented] Internasjonalisering Informasjon om kvar ein kan reise (utvekslingsavtalar) og når i studiet det er mogeleg (kva semester) Informasjon om andre ordningar for internasjonalisering i studieprogrammet ?
+Bra. Utvekslingsløpet (30 sp) har ingen namngitte emne i utdanningsplanen, og det er uklart kva som skjer med MAS317 for utvekslingsstudentar.
+
+22. [partial] Studieprogramansvarleg Kontaktinfo på nettsida
+Ingen er merkt som studieprogramansvarleg. Presiser rolla på nettsida.
+
+23. [partial] Emneplanar for alle obligatoriske og valfrie emne Lenke utdanningsplan med alle emne
+Poengstrukturen er uklar: gruppa «3. studieår obligatoriske emne» er oppgitt til 30 sp, men inneheld 40 sp (MAS317 10, MAS352 20, ING3059 10), og MAS352 står i 5. semester mot sjette i studieplanen. Valemne skal vere 20 sp av emne på 5, 7,5 og 10 sp. Med MAT301 (krav for sivilingeniørmaster) eller ØKB3131 ser det ikkje ut til å vere mogleg å nå nøyaktig 20 sp. ELE218 (obligatorisk), ELE208, MMO5010 og ØKB3131 viser ikkje programmet under «Inngår i», og MMO5010 manglar innhald. Emnetitlar avvik frå utdanningsplanen (t.d. Tilvirking/Tilvirkning).
+
+24. [partial] Læringsutbytte i emneplanar vs studieplan Finn ein dei overordna lub-ane att i emneplanane (obl. emne)?
+Formidling på engelsk er berre eksplisitt i ING004 (Y-veg), og kvalitetsstyring berre i MAS162 (ikkje Y-veg). Fleire emneplanar har uferdig utforming av utbyta, t.d. MAS162 og MAS163 utan «Studenten kan», ING3059 med «Kompetanse» i staden for generell kompetanse, og MAS218 der kunnskap og ferdigheiter overlappar. Samordne mot NKR-nivå 6.2.
+
+25. [requires_judgement] Vurderingsordningar i emneplanar, jf krav i forskrift om studium og eksamen § 9-2 Er formuleringane i emneplanane i tråd med krava; Individuell prøving skal utgjere minst 50 prosent av vurderingane i det einskilde studieprogrammet. Masteroppgåva blir halden utanfor denne utrekninga. Det skal gå fram av emneplanen kva som er lovleg hjelpemiddel til eksamen. Krav til dei ulike vurderingsformene, sjå tabell i 4.
+Individuell del er ikkje rekna ut (manglar godkjent grunnlag og full løpsdata). MAS162 og MAS163 seier ikkje om mappa er individuell eller i gruppe. Karakterskalaen er formulert ulikt («A - E / F» i MAS301, MAS317 og ING3059, «A-F» elles).
+
+26. [partial] Obligatoriske læringsaktivitetar jf krav i forskrift §8-4. Kriterium for bruk av obligatoriske læringsaktivitetar Er formuleringane i emneplanane i tråd med krava?
+Gyldigheitstid for godkjende arbeidskrav varierer utan felles regel (2 semester i ING303, 4 i ING162, heile studieløpet i MAS220). MAS218 oppgir ikkje antal innleveringar. Kriteria i forskrift §8-4 er ikkje vurderte (forskrifta er ikkje lagd til grunn).
+
+27. [documented] Informasjon om kva ein kan studere vidare og kva ein kan jobbe med?
+Bra omtale på studietilbodssida. Studieplanen seier at MAT301 må veljast for sivilingeniørmaster (sjå merknad om valemne under emneplanar).
+
+28. [documented] Anna omtale Andre ting som er omtalt i studieplanen?
+Bra at PC-krav og arbeidsmengd er med.
+
+29. [requires_judgement] Generell kommentar
+Utkast for kull 2026h, Haugesund (Bergen er ikkje vurdert). Emneplanane viser 2026/27. For 2. og 3. studieår (3.–6. semester) er kullet sitt studieår 2027/28 og 2028/29, så versjonane må stadfestast. Interne reglar var ikkje tilgjengelege, og NKR-samanlikninga er ei dokumentvurdering, ikkje akkreditering. Hovudpunkt: (1) innhaldslista i studieplanen er breiare enn emna, (2) uklar poengstruktur i 3. år og valemne, (3) mange bokmålsplanar og ulik utforming av læringsutbyte og arbeidskrav, (4) Y-veg har fritak for MAS162 og MAS163 utan at studieplanen seier kva som erstattar dei, (5) MMO5010 manglar innhald.

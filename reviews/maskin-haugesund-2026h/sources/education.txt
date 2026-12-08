@@ -1,0 +1,308 @@
+Maskiningeniør | Haugesund
+Fleire utdanningsplaner
+-
+Studiestart 2026h
+-
+Studiestart 2025h
+-
+Studiestart 2024h
+-
+Studiestart 2023h
+-
+Studiestart 2022h
+-
+Studiestart 2021h
+-
+Studiestart 2020h
+-
+Studiestart 2019h
+-
+Studiestart 2018h
+-
+Studiestart 2017h
+-
+Studiestart 2016h
+-
+Studiestart 2015h
+-
+Studiestart 2014h
+Utdanningsplan 2026 høst, 180 studiepoeng
+Oversikt
+Emnekombinasjon
+Krav
+1. studieår (avhengig av opptaksveg)
+2. studieår maskin
+60
+3. studieår maskin
+Samlet krav:
+180
+1. studieår (avhengig av opptaksveg)
+1. studieår maskin - ordinært løp
+Krav: 60 studiepoeng
+Obligatoriske emner
+Til toppen
+-
+ING100
+Ingeniørfagleg innføringsemne
+Semester: 1
+5 sp
+-
+ING202
+Programmering for ingeniørar
+Semester: 1
+5 sp
+-
+MAS162
+Tilvirking
+Semester: 1
+5 sp
+-
+MAS163
+Teknisk teikning
+Semester: 1
+5 sp
+-
+MAT110
+Matematikk 1
+Semester: 1
+10 sp
+-
+ING161
+Kjemi for ingeniørar
+Semester: 2
+5 sp
+-
+ING162
+Mekanikk for ingeniørar
+Semester: 2
+5 sp
+-
+MAS211
+Materiallære
+Semester: 2
+10 sp
+-
+MAT202
+Matematikk 2
+Semester: 2
+10 sp
+1. studieår maskin - tre-semesterordning med sommerkurs (TRES)
+Krav: 60 studiepoeng
+Obligatoriske emner
+Til toppen
+-
+ING001
+Grunnleggjande matematikk (sommarkurs)
+Semester: 1
+12 fk
+-
+ING002
+Grunnleggjande fysikk
+Semester: 1
+0 fk
+-
+ING100
+Ingeniørfagleg innføringsemne
+Semester: 1
+5 sp
+-
+ING202
+Programmering for ingeniørar
+Semester: 1
+5 sp
+-
+MAS162
+Tilvirking
+Semester: 1
+5 sp
+-
+MAS163
+Teknisk teikning
+Semester: 1
+5 sp
+-
+MAT110
+Matematikk 1
+Semester: 1
+10 sp
+-
+ING161
+Kjemi for ingeniørar
+Semester: 2
+5 sp
+-
+ING162
+Mekanikk for ingeniørar
+Semester: 2
+5 sp
+-
+MAS211
+Materiallære
+Semester: 2
+10 sp
+-
+MAT202
+Matematikk 2
+Semester: 2
+10 sp
+1. studieår maskin - Y-veg med sommerkurs
+Krav: 60 studiepoeng
+Obligatoriske emner
+Til toppen
+-
+ING001
+Grunnleggjande matematikk (sommarkurs)
+Semester: 1
+12 fk
+-
+ING003
+Grunnleggjande fysikk
+Semester: 1
+5 sp
+-
+ING004
+Kommunikasjon og norsk
+Semester: 1
+5 sp
+-
+ING100
+Ingeniørfagleg innføringsemne
+Semester: 1
+5 sp
+-
+ING202
+Programmering for ingeniørar
+Semester: 1
+5 sp
+-
+MAT110
+Matematikk 1
+Semester: 1
+10 sp
+-
+ING161
+Kjemi for ingeniørar
+Semester: 2
+5 sp
+-
+ING162
+Mekanikk for ingeniørar
+Semester: 2
+5 sp
+-
+MAS211
+Materiallære
+Semester: 2
+10 sp
+-
+MAT202
+Matematikk 2
+Semester: 2
+10 sp
+2. studieår maskin
+Krav: 60 studiepoeng
+Obligatoriske emner
+Til toppen
+-
+MAS117
+Termodynamikk
+Semester: 3
+10 sp
+-
+MAS149
+Statikk og fastleikslære
+Semester: 3
+10 sp
+-
+MAS220
+Grunnleggjande fluidmekanikk
+Semester: 3
+5 sp
+-
+MAT122
+Statistikk for ingeniørar
+Semester: 3
+5 sp
+-
+ELE218
+Prosessregulering
+Semester: 4
+10 sp
+-
+ING303
+Systemtenking og innovasjon for ingeniørar
+Semester: 4
+10 sp
+-
+MAS218
+Maskinkonstruksjon 1
+Semester: 4
+10 sp
+3. studieår maskin
+Krav: 60 studiepoeng
+Valemne heime eller utveksling 5. semester
+Valemne 5. semester
+Krav: 20 studiepoeng
+Valgfrie emner
+Til toppen
+-
+ELE208
+Robotmanipulatorar
+Semester: 5
+10 sp
+-
+ING3044
+Praksis i teknologistudium
+Semester: 5
+10 sp
+-
+MAS301
+Stålkonstruksjon
+Semester: 5
+10 sp
+-
+MAS315
+Maskinkonstruksjon 2
+Semester: 5
+10 sp
+-
+MAT301
+Fleirdimensjonal analyse (matematikk 3)
+Semester: 5
+5 sp
+-
+MMO5010
+Subsea Systems and Operations
+Semester: 5
+10 sp
+-
+ØKB3131
+Prosjektleiing og styring
+Semester: 5
+7,5 sp
+-
+SIK201
+Innføring i branntryggleik
+Semester: 5
+10 sp
+Utveksling 5. semester (søknadsfrist 1. februar)
+Krav: 30 studiepoeng
+3. studieår obligatoriske emne
+Krav: 30 studiepoeng
+Obligatoriske emner
+Til toppen
+-
+MAS317
+Modellering og analyse av fornybar energi
+Semester: 5
+10 sp
+-
+MAS352
+Bacheloroppgåve
+Semester: 5
+20 sp
+-
+ING3059
+Prosessteknikk
+Semester: 6
+10 sp

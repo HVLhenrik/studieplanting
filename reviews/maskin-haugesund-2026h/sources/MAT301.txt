@@ -1,0 +1,122 @@
+MAT301 Fleirdimensjonal analyse (matematikk 3)
+Emneplan for studieåret 2026/2027
+Tidlegare studieår
+-
+Studiepoeng: 5
+-
+Studiestad: Bergen, Førde, Haugesund.
+-
+Undervisningssemester:
+Bergen: Haust og vår på campus
+Førde: Vår på campus og haust nettbasert/sjølvstudium
+Haugesund: Haust på campus og vår nettbasert/sjølvstudium
+-
+Undervisningsspråk: Norsk og/eller engelsk
+-
+Vurderingssemester: Haust og vår
+-
+Emneansvarleg:
+Carina Bringedal (Bergen)
+Preben Gråberg Nes (Førde)
+Harald Spångberg (Haugesund)
+-
+Ordinær eksamen
+Skuleeksamen
+16.12.2026
+kl. 09:00
+Les meir om eksamen ved HVL
+Du finn detaljert informasjon om eksamen i Studentweb, inkl. ny eksamen (kont)
+Pensum-/litteraturliste
+Inngår i:
+-
+Allmenn maskinteknikk | Bergen
+-
+AUTB
+-
+AUTF
+-
+AUTH
+-
+AUTYF
+-
+AUTYH
+-
+Branningeniør
+-
+BYGGF
+-
+Byggingeniør | Bergen
+-
+BYGGYF
+-
+Bærekraftig produksjon og sirkulærøkonomi
+-
+Dataingeniør
+-
+EEL
+-
+Elektroingeniør | Bergen
+-
+Elektroingeniør | Førde
+-
+Elektroingeniør | Haugesund
+-
+ELK
+-
+ELKF
+-
+ELKYF
+-
+Energiteknologi
+-
+Havteknologi | bachelor
+-
+Kjemiingeniør
+-
+KOM
+-
+Kvalitets- og HMS-ingeniør
+-
+Marinteknikk
+-
+Maskiningeniør | Haugesund
+Innhald og oppbygging
+Emnet inneheld:
+- Koordinatsystem: polare-, sylindriske-, og sfæriske koordinatar.
+- Kurver i planet og rommet: parameteriserte kurver.
+- Flater i rommet: plan og krumme flater.
+- Funksjonar av fleire variablar: nivåkurve, nivåflater, Lagranges metode, kurveintegral, flateintegral, dobbeltintegral, trippelintegral.
+- Vektoranalyse: gradientvektor, divergens og curl, konservativt vektorfelt, potensialfunksjon, fundamentalsetninga for kurveintegral, Greens setning, Stokes setning og divergenssetninga.
+- Bruke dataverktøy for å visualisere kurver, flater og vektorfelt.
+Læringsutbytte
+Ein student som har fullført emnet skal ha følgjande læringsutbyte definert i kunnskap, ferdigheiter og generell kompetanse:
+Kunnskapar
+Studenten kan identifisere, forstå og bruke grunnleggande omgrep og metodar frå fleirvariabel matematisk analyse, medrekna multippel integrasjon, kurveintegral, flateintegral og integralsetningane frå vektoranalysen.
+Ferdigheiter
+Studenten:
+- kan velje matematiske metodar og utføre utrekningar innan fleirvariabel analyse
+- kan forstå, grunngi og vurdere sine utrekningar
+- kan bruke fleirvariabel analyse til å modellere og analysere ingeniørfaglege problem
+Generell kompetanse
+Studenten:
+- har matematisk forståing som er naudsynt for yrkesutøving og vidare fagleg oppdatering
+- kan bruke sin matematiske kunnskap, om naudsynt med bruk av matematisk programvare
+Krav til forkunnskapar
+Ingen krav til forkunnskaper
+Tilrådde forkunnskapar
+Matematikk 1 og Matematikk 2
+Undervisnings- og læringsformer
+Forelesingar og rekneøvingar.
+Avgrensing for undervisningsopplegg på campus:
+- I Førde vert emnet undervist på campus i vårsemesteret - emnet er tilgjengeleg som sjølvstudium i haustsemesteret.
+- I Haugesund vert emnet undervist på campus i haustsemesteret - emnet er tilgjengeleg som sjølvstudium i vårsemesteret.
+Obligatorisk læringsaktivitet
+Ei obligatorisk innlevering.
+Arbeidskravet må vere gjennomført til fastsatt frist og godkjent for at studenten skal få å gå opp til eksamen.
+Godkjente øvingar gir også tilgang til eventuell ny eksamen følgande semester.
+Etter dette må nye øvingar leverast.
+Vurderingsform
+Skriftleg eksamen 4 timar. Karakterskala A-F, der F svarar til ikkje bestått.
+Hjelpemiddel ved eksamen
+Godkjent enkel kalkulator.
+Meir om hjelpemiddel

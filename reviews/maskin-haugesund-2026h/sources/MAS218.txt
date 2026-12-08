@@ -1,0 +1,55 @@
+MAS218 Maskinkonstruksjon 1
+Emneplan for studieåret 2026/2027
+Tidlegare studieår
+-
+Studiepoeng: 10
+-
+Studiested: Haugesund
+-
+Undervisningssemester: Vår - blir undervist første gang våren 2028
+-
+Undervisningsspråk: Norsk
+-
+Vurderingssemester: Vår
+-
+Emneansvarlig: Førstelektor Runald Walter Meyer
+Pensum-/litteraturliste
+Inngår i:
+-
+Maskiningeniør | Haugesund
+Innhold og oppbygning
+Maskinkonstruksjon er en ingeniørvitenskaplig disiplin som omhandler konstruksjon av maskiner. Disiplinen fokuserer på generell løsning av praktiske problemer med kjente eller nyskapte tekniske midler. Produktutvikling gjennomføres ved hjelp av konstruksjonsmetodikk. En konstruktør bestemmer maskindelens dimensjoner, geometri, frihetsgrader, fysikalske egenskaper og hvordan sammensatte deler leverer en ønsket funksjon uten svikt eller uønsket deformasjon.
+Innhold: Konstruksjonsmetodikk, spenningsanalyse, kjervvirkning, utmattelse, sveiseberegning, skrue- mekanikk, press- krympeforbindelser, roterende transmisjoner, aksler samt valg og dimensjonering av lager. Løsningsnøytral prosjektoppgave, utviklingsmøter med veilederen, metodisk utviklingsprosess til en fullstendig utviklet og dimensjonert løsning, dokumentert i tekniske tegninger (sammenstillinger, produksjonstegninger, bestillingstegninger og stykklister) og en formal rapport som beskriver utviklingsprosessen.
+Prinsipper for tekniske tegning riss, snitt og projeksjoner, linjetyper målsetting, tittelfelt og stykkliste. Toleranser, passinger og overflatertegn, symbol bruk i maskintekniske tegninger bruk av 3 DAK programmer.
+Læringsutbytte
+Kunnskap Studenten:
+- gir eksempler på de viktigste maskinelementene,
+- skal vite hvordan disse elementene kan brukes i ulike maskiner,
+- har ervervet grunnleggende kunnskap om beregning av maskindeler,
+- har kunnskap om prinsipper for gjennomføring av maskintekniske prosjekter og dokumentasjon av brukt metodikk
+- Har kunnskap om avansert bruk av modellering og tegning av maskintekniske løsninger ved bruk av 3D-tegningsprogram
+Ferdigheter Studenten kan:
+- beregne ulike maskinelementer
+- kjenner til ulike maskinelementer
+- velge produksjonsmetode i gitte tilfeller
+- bruke konstruksjonsmetodikk for å finne løsninger i forbindelse med prosjektoppgaver og dokumentere disse med tegninger etter standard i en rapport.
+- gjennomføre utviklingsmøter og presentere og argumentere for valgt løsning
+Generell kompetanse Studenten kan:
+- se grunnleggende sammenheng mellom tekniske løsninger og ingeniørfaglig anvendelse
+- bruke ulike matematiske modeller
+- har kunnskap til innovasjonsprosesser, fra kravspesifikasjon og idégenerering, til ferdige arbeidstegninger etter standard.
+- arbeide med praktisk prosjektarbeid i grupper
+Krav til forkunnskaper
+Godkjent obligatoriske læringsaktivitetar i MAS142 Statikk og fasthetslære eller MAS149 Statikk og fasthetslære.
+Undervisnings- og læringsformer
+Forelesninger og øvinger
+Obligatorisk læringsaktivitet
+- innleveringer av tegninger
+- innlevering av beregningsoppgave
+- innlevering av prosjektoppgave
+Vurderingsform
+Skriftlig eksamen, 4 timer, teller 100% på endelig karakter,
+Karakterskala frå A - F, der F tilsvarer ikke bestått.
+Hjelpemidler ved eksamen
+Enkel kalkulator
+Mer om hjelpemidler

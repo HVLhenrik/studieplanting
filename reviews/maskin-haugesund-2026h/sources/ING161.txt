@@ -1,0 +1,126 @@
+ING161 Kjemi for ingeniører
+Emneplan for studieåret 2026/2027
+Tidlegare studieår
+-
+Studiepoeng: 5
+-
+Studiested: Bergen og Haugesund
+-
+Undervisningssemester: Vår
+-
+Undervisningsspråk: Norsk
+-
+Vurderingssemester: Vår
+-
+Emneansvarlig: Førsteamanuensis Kari Grete Nordli Børve
+Pensum-/litteraturliste
+Inngår i:
+-
+Allmenn maskinteknikk | Bergen
+-
+AUTB
+-
+AUTF
+-
+AUTH
+-
+AUTYF
+-
+AUTYH
+-
+Branningeniør
+-
+BYGGF
+-
+Byggingeniør | Bergen
+-
+BYGGYF
+-
+Bærekraftig produksjon og sirkulærøkonomi
+-
+Dataingeniør
+-
+EEL
+-
+Elektroingeniør | Haugesund
+-
+ELK
+-
+ELKF
+-
+ELKYF
+-
+Energiteknologi
+-
+Havteknologi | bachelor
+-
+Kjemiingeniør
+-
+KOM
+-
+Kvalitets- og HMS-ingeniør
+-
+Marinteknikk
+-
+Maskiningeniør | Haugesund
+Innhold og oppbygning
+Emnet omhandler grunnleggende tema innen kjemi. Dette skal bidra til et naturvitenskaplig fundament for ingeniørutdanningen og for fremtidig yrkesliv. Emnet skal gi studentene forståelse for grunnleggende sammenhenger i kjemi.
+Innhold:
+- Grunnstoffene og periodesystemet
+- Bindinger og navnsetting
+- Balansering av reaksjonsligninger og støkiometri
+- Gasser og løsninger
+- Kjemisk likevekt, syrer og baser og fellingsreaksjoner
+- Redoksreaksjoner, elektrokjemiske celler, korrosjon, batterier og brenselsceller
+- Enkel organisk kjemi
+Spesialdel: Avhengig av studieprogram inkluderes følgende temaer (inntil 1sp):
+- Bygg: Vann- og avløpsrensing
+- Brann og Maskin/marin: Energiendring i kjemiske reaksjoner
+- Elektro (Haugesund): EE-avfall og miljøgifter i EE-produkter
+Læringsutbytte
+Etter gjennomført emne skal studenten ha følgende læringsutbytte definert i kunnskaper, ferdigheter og generell kompetanse.
+Kunnskaper
+Studenten
+- kan gjøre rede for den systematiske oppbyggingen av grunnstoffene i periodesystemet og for prinsippene for ulike bindingstyper
+- kan gjøre rede for likevekter i kjemiske reaksjoner
+- kan gjøre rede for egenskaper hos syrer og baser
+- kan gjøre rede for løsningsevnen til ulike stoff
+- kan gjøre rede for vannløseligheten til ulike salter
+- kan gjøre rede for prinsippet for redoksreaksjoner og for grunnleggende teori om virkemåten til elektrokjemiske celler inkludert batterier og brenselceller
+Spesialdel
+- Bygg: Studenten kan gjøre rede for rensemetoder for drikkevann og avløpsvann
+- Brann og Maskin/marin: Studenten kan gjøre rede for energiendringer i kjemiske reaksjoner
+- Elektro (Haugesund): Studenten kan gjøre rede for kjemirelaterte miljøaspekter ved EE-produkter både ved bruk og som avfall
+Ferdigheter
+Studenten
+- kan skrive formler og sette navn på uorganiske forbindelser og på noen enkle organiske forbindelser
+- kan balansere enkle kjemiske reaksjonsligninger og utføre støkiometriske beregninger
+- kan utføre beregninger ved bruk av tilstandsligningen for ideelle gasser (ideell gasslov)
+- kan vurdere om et stoff er løselig eller ikke i en væske
+- kan regne ut pH i sterke og svake syrer og baser og regne ut likevektskonstanter for svake syrer og baser
+- kan regne ut cellepotensial for elektrokjemiske celler og forklare korrosjon på grunnlag av elektrokjemisk teori
+Spesialdel
+- Bygg: Studenten kan skrive aktuelle kjemiske reaksjoner ved rensing av drikke- og avløpsvann
+- Brann og Maskin/marin: Studenten kan regne ut reaksjonsentalpien for en kjemisk reaksjon ved bruk av ulike metoder
+- Elektro (Haugesund): Studenten har oversikt over hvordan EE-avfall skal håndteres
+Generell kompetanse
+Studenten
+- har innsikt i hvordan kjemiske kunnskaper og metoder kan brukes til problemløsning i eget fagfelt
+- kan kommunisere med andre personer i både eget og andre fagfelt ved hjelp av kjemisk fagterminologi
+Krav til forkunnskaper
+Ingen
+Anbefalte forkunnskaper
+Ingen
+Undervisnings- og læringsformer
+Forelesninger med oppgaveløsning.
+Digitale kunnskapstester.
+Obligatorisk læringsaktivitet
+Campus Bergen: 3 obligatoriske regneinnleveringer.
+Campus Haugesund: 2 obligatoriske regneinnleveringer og 2 obligatoriske laboratorieøvinger.
+Godkjente obligatoriske arbeidskrav er gyldige i 4 semestre (inkludert semesteret de er godkjent).
+Vurderingsform
+Skriftlig skoleeksamen 3 timer.
+Karakterskala A-F, der F tilsvarer ikke bestått.
+Hjelpemidler ved eksamen
+Enkel kalkulator.
+Mer om hjelpemidler

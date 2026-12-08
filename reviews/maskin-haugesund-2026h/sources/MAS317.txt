@@ -1,0 +1,59 @@
+MAS317 Modellering og analyse av fornybar energi
+Emneplan for studieåret 2026/2027
+Tidlegare studieår
+-
+Studiepoeng: 10
+-
+Studiested: Haugesund
+-
+Undervisningssemester: Høst. Undervises første gang høsten 2028.
+-
+Undervisningsspråk: Norsk
+-
+Vurderingssemester: Høst
+-
+Emneansvarlig: Liina Sangolt
+Pensum-/litteraturliste
+Inngår i:
+-
+Maskiningeniør | Haugesund
+Innhold og oppbygning
+Emnet gir en helhetlig innføring i fornybar energiproduksjon og modellering av fornybare energisystemer. Studentene lærer om ulike energikilder som sol, vind, vann, bioenergi, bølge- og tidevannskraft, samt teknologier som hydrogenproduksjon og batterilagring. Det legges vekt på behandling av meteorologiske og hydrologiske data, prosjektering av småskala energianlegg. Gjennom praktiske beregninger og modellering utvikler studentene ferdigheter i ressursanalyse, systemdesign og kostnads-nyttevurderinger, med fokus på bærekraftige løsninger.
+Læringsutbytte
+Kunnskap
+Etter fullført emne har studenten:
+- kunnskap om ulike former for energiproduksjon og energilagring, med vekt på fornybare energikilder som sol, vind, vann og bioenergi
+- forståelse for norsk og internasjonal energiforsyning og energibruk
+- innsikt i miljøutfordringer knyttet til energiproduksjon og tiltak for energieffektivisering
+- kjennskap til teknologisk utvikling og forskningsarbeid innen fornybar energi
+Ferdigheter
+Etter fullført emne kan studenten:
+- beregne energiutbytte og modellere energisystemer
+- gjennomføre kostnads-nytteanalyser og vurdere lønnsomhet i fornybare energiprosjekter
+- velge og dimensjonere hovedkomponenter i småskala kraftverk
+- samle inn, håndtere og analysere store datamengder knyttet til meteorologiske, tekniske og økonomiske forhold
+- utføre laboratoriearbeid og skrive tekniske rapporter
+Generell kompetanse
+Etter fullført emne har studenten:
+- evne til å modellere og presentere faglig innhold på en strukturert måte
+- erfaring med samarbeid i grupper og planlegging av prosjekter over tid
+- forståelse for tekniske og økonomiske vurderinger av fornybare energiløsninger, både lokalt og globalt
+- evne til å delta i faglige diskusjoner om bærekraftige energivalg og deres konsekvenser
+Krav til forkunnskaper
+Ingen
+Anbefalte forkunnskaper
+ING202 Programmering for ingeniører
+Undervisnings- og læringsformer
+Forelesninger, øvingsoppgaver, laboratoriearbeid
+Obligatorisk læringsaktivitet
+3 obligatoriske oppgaver godkjent
+Vurderingsform
+Del 1: Skriftlig skoleeksamen, 2 timer, teller 50 % på endelig karakter.
+Del 2: Prosjektoppgave i gruppe, teller 50 % på endelig karakter.
+Begge delene må bestås.
+Gradert karakter A - E / F (stryk).
+Hjelpemidler ved eksamen
+Skriftlig skoleeksamen: Enkel kalkulator.
+Prosjektoppgave: Alle hjelpemidler tillatt.
+For mer informasjon om kunstig intelligens (KI) se https://www.hvl.no/student/eksamen/innlevering-av-heimeeksamen-og-oppgaver/
+Mer om hjelpemidler

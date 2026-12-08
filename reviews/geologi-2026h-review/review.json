@@ -1,0 +1,440 @@
+{
+  "summary": "AI-utkast: Geologi og geofare, kull hausten 2026. Alle 29 felt i malen og 22 ulike emneplanar er gjennomgått. Dei 12 læringsutbytta i studieplanen er kopla til emneevidens. Viktigast for manuell kontroll: (1) Alle innhenta emneplanar gjeld 2026/2027; 16 av 22 emne ligg seinare i 2026-kullet og har difor ikkje samsvarande kullår. Dette er ei kjeldeavgrensing, ikkje i seg sjølv eit avvik. (2) Studieplanen seier at alle emne er på 10 studiepoeng, men utdanningsplanen viser 20 og 5 studiepoeng. (3) Institutt og målform er ikkje konsekvente. (4) NOKUT nivå 6.2 tilseier ein nærare gjennomgang av breidd, forskings- og utviklingsarbeid, etikk, refleksjon og innovasjon i dei overordna læringsutbytta. (5) Valretninga Snøskred og programmering inneheld ikkje GE448 i den publiserte oversikta; PL433 står i semester 6, medan dagens emneplan seier haust. (6) Fleire formuleringar om hjelpemiddel og obligatoriske aktivitetar bør presiserast. Dette er dokumentanalyse av publiserte planar, ikkje ei vurdering av fagleg kvalitet eller stadfesting av regelverksetterleving. Gjeldande interne reglar og Tableau-rapport er ikkje innhenta.",
+  "rows": [
+    {
+      "id": 1,
+      "field": "Namn på studieprogram Nynorsk/bokmål, engelsk?",
+      "status": "partial",
+      "evidence": "Bachelor i geologi og geofare.",
+      "comment": "Engelsk programnamn er ikkje funne på dei innhenta sidene.",
+      "citations": [{"source": "study", "quote": "Studieplan - Bachelor i geologi og geofare"}]
+    },
+    {
+      "id": 2,
+      "field": "Er studieplan på nynorsk? Jf. rektorvedtak",
+      "status": "partial",
+      "evidence": "I hovudsak nynorsk.",
+      "comment": "Innleiinga til læringsutbytta er på bokmål: «En student … følgende … ferdigheter». Bør språkvaskast.",
+      "citations": [{"source": "study", "quote": "En student med fullført kvalifikasjon har følgende samlede læringsutbytte definert i kunnskap, ferdigheter og generell kompetanse"}]
+    },
+    {
+      "id": 3,
+      "field": "Institutt",
+      "status": "conflict",
+      "evidence": "Studieplanen: Institutt for miljø- og naturvitskap. Kontaktfelt på programsida: Institutt for bygg-, miljø- og naturvitskap.",
+      "comment": "Kontroller instituttomtalen og oppdater ved behov.",
+      "citations": [
+        {"source": "study", "quote": "Institutt for miljø- og naturvitskap tilbyr ei praktisk retta utdanning"},
+        {"source": "programme", "quote": "Institutt for bygg-, miljø- og naturvitskap"}
+      ]
+    },
+    {
+      "id": 4,
+      "field": "Utdanningsområde",
+      "status": "not_found",
+      "evidence": "Ikkje oppgitt.",
+      "comment": "Formelt utdanningsområde må stadfestast.",
+      "citations": []
+    },
+    {
+      "id": 5,
+      "field": "Studiepoeng",
+      "status": "documented",
+      "evidence": "180 studiepoeng.",
+      "comment": "",
+      "citations": [{"source": "study", "quote": "Studiet er på 180 studiepoeng"}, {"source": "education", "quote": "Utdanningsplan 2026 høst, 180 studiepoeng"}]
+    },
+    {
+      "id": 6,
+      "field": "Normert studietid Tall på semester/år? Heiltid/deltid?",
+      "status": "documented",
+      "evidence": "3 år / 6 semester. Heiltid.",
+      "comment": "",
+      "citations": [{"source": "programme", "quote": "Varighet 3 år Omfang Heiltid"}, {"source": "GE491", "quote": "Det er føresett at feltarbeid kan verte utført sommaren etter 4.semester."}]
+    },
+    {
+      "id": 7,
+      "field": "Studiestad Slett det som ikkje stemmer",
+      "status": "documented",
+      "evidence": "Sogndal.",
+      "comment": "",
+      "citations": [{"source": "programme", "quote": "I vakre Sogndal, med kort veg til fjell, fjord og isbrear"}, {"source": "ING202", "quote": "Studiested: Bergen, Førde, Haugesund og Sogndal."}]
+    },
+    {
+      "id": 8,
+      "field": "Type undervising Slett det som ikkje stemmer",
+      "status": "partial",
+      "evidence": "Campusundervisning, laboratorium og feltarbeid, med digitale element.",
+      "comment": "GE436 har asynkron digital undervisning. Studieplanen kan tydeleggjere denne kombinasjonen.",
+      "citations": [{"source": "programme", "quote": "Vi brukar aktive undervisningsformer i klasserom og på lab, i tillegg til sjølvstudium."}, {"source": "GE436", "quote": "Asynkron digital undervisning gjennom lysbilder, videoer og fleirvalstest"}]
+    },
+    {
+      "id": 9,
+      "field": "Studienivå Slett det som ikkje stemmer",
+      "status": "documented",
+      "evidence": "Bachelor.",
+      "comment": "",
+      "citations": [{"source": "study", "quote": "Bachelor i geologi og geofare"}, {"source": "nkr", "quote": "Nivå 6.2 En kandidat med fullført kvalifikasjon skal ha følgende totale læringsutbytte definert i kunnskap, ferdigheter og generell kompetanse:"}]
+    },
+    {
+      "id": 10,
+      "field": "Gjeld berre masterprogram: Studienivåkode slett denne raden viss ikkje relevant Kyss av for rett kode ut frå forskrift om krav til mastergrad",
+      "status": "not_applicable",
+      "evidence": "Ikkje relevant.",
+      "comment": "",
+      "citations": [{"source": "study", "quote": "Bachelor i geologi og geofare"}]
+    },
+    {
+      "id": 11,
+      "field": "Undervisningsspråk Informasjon om språk i studie- og emneplan",
+      "status": "documented",
+      "evidence": "Norsk og engelsk. Fjerde semester er delvis på engelsk; det gjeld òg valemna ME420 og GE448.",
+      "comment": "Bra at språk er oppgitt i emneplanane. Engelsk i valemna kan synleggjerast i programomtalen.",
+      "citations": [{"source": "study", "quote": "Det fjerde semesteret har fokus på temaet geofarar og klimaendringar (Geohazards and Climate Change), og vert delvis undervist på engelsk."}, {"source": "GE483", "quote": "Undervisningsspråk: Engelsk"}, {"source": "ME420", "quote": "Undervisningsspråk: Engelsk"}, {"source": "GE448", "quote": "Undervisningsspråk: Engelsk"}]
+    },
+    {
+      "id": 12,
+      "field": "Opptakskrav viktig å ha så presise opptakskrav som mogleg- sjå merknad mal for studieprogram ang. evt krav om relevant praksis.",
+      "status": "documented",
+      "evidence": "Generell studiekompetanse, matematikk R1 eller S1+S2, og eitt av alternativa R2, Fysikk 1+2, Kjemi 1+2, Biologi 1+2, Informasjonsteknologi 1+2, Geofag 1+2 eller Teknologi og forskningslære 1+2. Samordna opptak-kode 203469.",
+      "comment": "Opptakskrava er tydeleg lista på programsida.",
+      "citations": [{"source": "programme", "quote": "Generell studiekompetanse, matematikk R1 (eller matematikk S1 + S2) og eitt av følgjande krav:"}, {"source": "programme", "quote": "- Matematikk R2 - Fysikk 1 + 2 - Kjemi 1 + 2 - Biologi 1 + 2 - Informasjonsteknologi 1 + 2 - Geofag 1 + 2 - Teknologi og forskningslære 1 + 2"}]
+    },
+    {
+      "id": 13,
+      "field": "Innleiing Kort om kva studiet er og kva yrke/vidare utdanning det kvalifiserer til. Kan også brukast dersom det er spesielle opplysningar om studiet som ikkje høver andre stader i malen, t.d vise til eventuell rammeplan og om det er underlagt skikkavurdering.",
+      "status": "documented",
+      "evidence": "Praktisk retta geologiutdanning for arbeid i offentleg og privat sektor og vidare masterstudium.",
+      "comment": "God omtale av føremål og særpreg.",
+      "citations": [{"source": "study", "quote": "Det 3-årige bachelorstudiet i Geologi og geofare er ei sjølvstendig yrkesutdanning som dannar grunnlag for vidare mastergradsstudium i geologi ved universiteta eller anna arbeid med geologiske problemstillingar."}]
+    },
+    {
+      "id": 14,
+      "field": "Læringsutbytte Er utforming I tråd med nasjonalt kvalifikasjonsrammeverk (rett nivå, inndelt i kunnskap, ferdigheiter og generell kompetanse)",
+      "status": "partial",
+      "evidence": "12 læringsutbytte, fordelte på kunnskap, ferdigheiter og generell kompetanse.",
+      "comment": "Inndelinga er på plass. Vurder breidd og sjølvstende opp mot NKR nivå 6.2: «grunnleggande innsikt» er ei svak nivåformulering. FoU, etikk, refleksjon, samarbeid, formidling og innovasjon bør kome tydelegare fram i dei overordna læringsutbytta.",
+      "citations": [
+        {"source": "study", "quote": "har grunnleggande innsikt i fast fjell og lausmassar."},
+        {"source": "nkr", "quote": "har bred kunnskap om sentrale temaer, teorier, problemstillinger, prosesser, verktøy og metoder innenfor fagområdet"},
+        {"source": "nkr", "quote": "kjenner til forsknings- og utviklingsarbeid innenfor fagområdet"},
+        {"source": "nkr", "quote": "kan anvende faglig kunnskap og relevante resultater fra forsknings- og utviklingsarbeid på praktiske og teoretiske problemstillinger og treffe begrunnede valg"},
+        {"source": "nkr", "quote": "kan reflektere over egen faglig utøvelse og justere denne under veiledning"},
+        {"source": "nkr", "quote": "har innsikt i relevante fag- og yrkesetiske problemstillinger"},
+        {"source": "nkr", "quote": "kjenner til nytenking og innovasjonsprosesser"}
+      ]
+    },
+    {
+      "id": 15,
+      "field": "Innhald og oppbygging Kort oversikt over strukturen i programmet med obligatoriske og valfrie emne. Merk at det må komme fram av teksten dersom heile eller deler av studiet er nett- og samlingsbasert.",
+      "status": "conflict",
+      "evidence": "Grunnemne i semester 1–3, geofarar og klima i semester 4, valemne/utveksling i semester 5 og bacheloroppgåve i siste studieår.",
+      "comment": "Omtalen av berre 10-studiepoengsemne må rettast: GE491 er på 20, ING202/ING301 på 5 kvar. Tydeleggjer valordninga. Kontroller innhaldet i «Snøskred og programmering», der GE448 ikkje er lista, og plasseringa av PL433 i semester 6 mot dagens hausttilbod.",
+      "citations": [
+        {"source": "study", "quote": "Studiet er på 180 studiepoeng og bygd opp av emne på 10 studiepoeng kvar."},
+        {"source": "education", "quote": "GE491 Bacheloroppgåve i geologi Semester: 6 20 sp"},
+        {"source": "education", "quote": "Snøskred og programmering Krav: 20 studiepoeng"},
+        {"source": "education", "quote": "PL433 Innføring i arealplanlegging Semester: 6 10 sp"},
+        {"source": "PL433", "quote": "Undervisningssemester: Haust"}
+      ]
+    },
+    {
+      "id": 16,
+      "field": "Praksis Innhald i praksis, tal studiepoeng/veker som er obligatorisk",
+      "status": "partial",
+      "evidence": "Obligatorisk feltarbeid og ekskursjonar. Ekstern praksisperiode er ikkje omtalt.",
+      "comment": "Avklar om eige praksisfelt er relevant; feltundervisning er ikkje nødvendigvis praksisstudium.",
+      "citations": [{"source": "GE406", "quote": "deltaking på 5 dagar med feltpraksis (med to overnattingar)"}, {"source": "study", "quote": "I mange emne er det obligatoriske ekskursjonar og feltarbeid."}]
+    },
+    {
+      "id": 17,
+      "field": "Krav til studieprogresjon Krav om at særskilte emne, og/ eller praksis må vere bestått for at studentane kan gå vidare i studieprogrammet",
+      "status": "partial",
+      "evidence": "Ikkje omtalt samla i studieplanen. PL418 krev eksamensrett i PL417; ING301 har programmering som forkunnskapskrav. GE491 tilrår 90 studiepoeng.",
+      "comment": "Bindingane i valretningane bør synleggjerast i studieplanen. Merk at 90 studiepoeng i GE491 berre er ei tilråding.",
+      "citations": [{"source": "GE491", "quote": "Studenten bør ha greidd 90 studiepoeng av emna i bachelorstudiet i geologi og geofare eller tilsvarande."}, {"source": "PL418", "quote": "Studenten skal ha oppnådd eksamensrett i PL417 Arealplanlegging"}, {"source": "ING301", "quote": "ING201/ING202 Programmering for ingeniører eller ELE102 Programmering, eller tilsvarende"}]
+    },
+    {
+      "id": 18,
+      "field": "Krav om politiattest Dersom krav, informasjon om heimel?",
+      "status": "not_found",
+      "evidence": "Ikkje omtalt.",
+      "comment": "Avklar om feltet er relevant.",
+      "citations": []
+    },
+    {
+      "id": 19,
+      "field": "Arbeidsformer Her skal det også leggast inn omtale av evt. obligatoriske læringsaktivitetar (arbeidskrav) Sjekke om omtale i studieplan og emneplanar samsvarar.",
+      "status": "partial",
+      "evidence": "Studieplanen viser til emneomtalane og nemner obligatoriske ekskursjonar og feltarbeid.",
+      "comment": "Kan gi ei breiare oversikt over arbeidsformene, som òg omfattar lab, digitale testar, fagfellevurdering, seminar og prosjekt.",
+      "citations": [{"source": "study", "quote": "Omtale av undervisnings- og læringsformer går fram av emneomtalane."}, {"source": "GE413", "quote": "deltakelse på introduksjonsforelesing"}, {"source": "GE484", "quote": "Delteke på minst 50 % av førelesingane og øvingar/lab for å få delta på ekskursjon/feltpraksis/feltarbeid"}]
+    },
+    {
+      "id": 20,
+      "field": "Vurderingsformer Tableaurapport med bruk av vurderingsformer https://rapport-dv.uhad.no/t/HVL/views/Brukavulikevurderingsformer-studieprogram/HVL-Brukavulikevurderingsformer?%3Aembed=y&%3Aiid=2&%3AisGuestRedirectFromVizportal=y#1",
+      "status": "partial",
+      "evidence": "Studieplanen viser til emneomtalane. Desse har skuleeksamen, munnleg eksamen, prosjekt, heimeeksamen og bacheloroppgåve.",
+      "comment": "Varierte vurderingsformer. Ei kort oversikt kan med fordel takast inn i studieplanen. Tableau-rapporten er ikkje innhenta.",
+      "citations": [{"source": "study", "quote": "Vurderingsforma går fram av emneomtalen for dei einskilde emna."}, {"source": "GE413", "quote": "Deleksamen 1: Prosjektoppgave i grupper (40% vekt). Bokstavkarakter A-F. Deleksamen 2: Skriftleg skuleeksamen (60% vekt). Bokstavkarakter A-F."}, {"source": "PL413", "quote": "Heimeeksamen, 3 dagar."}]
+    },
+    {
+      "id": 21,
+      "field": "Internasjonalisering Informasjon om kvar ein kan reise (utvekslingsavtalar) og når i studiet det er mogeleg (kva semester) Informasjon om andre ordningar for internasjonalisering i studieprogrammet ?",
+      "status": "partial",
+      "evidence": "Utveksling i femte semester. Programsida listar aktuelle institusjonar. Delar av undervisninga er på engelsk.",
+      "comment": "Bra at tidspunkt og reisemål er oppgitt. Samordne listene i studieplanen og programsida; Spania står berre på programsida.",
+      "citations": [{"source": "study", "quote": "Det er lagt til rette for studieopphald i utlandet i femte semester."}, {"source": "programme", "quote": "Spania | University of Oviedo"}, {"source": "study", "quote": "Nederland, Polen, Østerrike, Italia, Kanada, USA, Australia og på Svalbard."}]
+    },
+    {
+      "id": 22,
+      "field": "Studieprogramansvarleg Kontaktinfo på nettsida",
+      "status": "partial",
+      "evidence": "Torgeir Opeland Røthe, assisterande instituttleiar, er lenkja som kontaktperson.",
+      "comment": "Det bør gå tydeleg fram kven som er studieprogramansvarleg.",
+      "citations": [{"source": "programme", "quote": "Torgeir Opeland Røthe Assisterande instituttleiar"}]
+    },
+    {
+      "id": 23,
+      "field": "Emneplanar for alle obligatoriske og valfrie emne Lenke utdanningsplan med alle emne",
+      "status": "partial",
+      "evidence": "Utdanningsplan for kull 2026h, med lenkjer til 22 ulike emneplanar.",
+      "comment": "Alle lenkte emneplanar er gjennomgått. Sjå generell kommentar om studieår.",
+      "citations": [{"source": "education", "quote": "Utdanningsplan 2026 høst, 180 studiepoeng"}, {"source": "GE491", "quote": "Emneplan for studieåret 2026/2027"}, {"source": "education", "quote": "GE491 Bacheloroppgåve i geologi Semester: 6 20 sp"}]
+    },
+    {
+      "id": 24,
+      "field": "Læringsutbytte i emneplanar vs studieplan Finn ein dei overordna lub-ane att i emneplanane (obl. emne)?",
+      "status": "partial",
+      "evidence": "Dei 12 programutbytta er samanlikna med emneplanane.",
+      "comment": "Det meste finn ein att i obligatoriske emne. Koplinga klimaendring–erosjon/flaum/skred og undersøkjande kompetanse for heile farebreidda bør tydeleggjerast. GE448 gir meir snøskredkompetanse, men er ikkje obligatorisk for alle.",
+      "citations": [{"source": "GE414", "quote": "gjennomføre uavhengig kartlegging av bergarter og strukturer i felt"}, {"source": "GE491", "quote": "meistrer referansehandtering, siteringsteknikk og kjeldekritikk."}, {"source": "GE484", "quote": "Studenten skal kunna kartleggja tidlegare skredhendingar i eit område og vurdera risikoen for framtidige skred i eit område."}]
+    },
+    {
+      "id": 25,
+      "field": "Vurderingsordningar i emneplanar, jf krav i forskrift om studium og eksamen § 9-2 Er formuleringane i emneplanane i tråd med krava; Individuell prøving skal utgjere minst 50 prosent av vurderingane i det einskilde studieprogrammet. Masteroppgåva blir halden utanfor denne utrekninga. Det skal gå fram av emneplanen kva som er lovleg hjelpemiddel til eksamen. Krav til dei ulike vurderingsformene, sjå tabell i 4.",
+      "status": "requires_judgement",
+      "evidence": "Vurderingsform og hjelpemiddel er omtalt i alle emneplanane.",
+      "comment": "Presiser hjelpemiddel i ME420 («osv») og PL417 («nødvendige nettsider»), og når ordbok er tillaten i GE483. GE413 manglar eksamensvarigheit. PL413/ME420 bør klargjere individuell-/gruppestatus. Del individuell prøving er ikkje rekna ut utan stadfesta berekningsgrunnlag.",
+      "citations": [{"source": "ME420", "quote": "Eigen datamaskin, pensumboka, osv"}, {"source": "PL417", "quote": "Nødvendige nettsider vil bli gjort tilgjengeleg"}, {"source": "GE491", "quote": "Dersom bacheloroppgåva er skriven i ei gruppe gjeld reglane for gruppeeksamen og karakteren er lik for heile gruppa."}, {"source": "GE483", "quote": "Munnleg eksamen på norsk eller engelsk, 20 minuttar, pluss 25 minuttar til førebuing utan hjelpemiddel."}, {"source": "GE483", "quote": "Hjelpemiddel ved eksamen Ordbøker"}]
+    },
+    {
+      "id": 26,
+      "field": "Obligatoriske læringsaktivitetar jf krav i forskrift §8-4. Kriterium for bruk av obligatoriske læringsaktivitetar Er formuleringane i emneplanane i tråd med krava?",
+      "status": "requires_judgement",
+      "evidence": "Dei fleste emna har obligatoriske aktivitetar; MA414 og FY400 oppgir ingen.",
+      "comment": "Presiser tal øvingar i ING301, seminar i PL413 og samlingar i GE491. Avklar om oppgåver og innleveringar i GE483 er ulike krav. Grunngje deltakarvilkåra i GE484 (50 prosent) og GE413 (introduksjonsførelesing).",
+      "citations": [{"source": "ING301", "quote": "Obligatoriske øvinger. Antall øvinger kunngjøres i semesterstart."}, {"source": "PL413", "quote": "Godkjent deltaking i 6-7 obligatoriske seminar."}, {"source": "GE483", "quote": "3 godkjente oppgåver"}, {"source": "GE483", "quote": "3 obligatoriske innleveringar"}]
+    },
+    {
+      "id": 27,
+      "field": "Informasjon om kva ein kan studere vidare og kva ein kan jobbe med?",
+      "status": "documented",
+      "evidence": "Programsida omtalar relevante yrke og vidare masterstudium ved HVL og andre institusjonar.",
+      "comment": "Bra med konkret omtale av både arbeid og vidare studium.",
+      "citations": [{"source": "programme", "quote": "Geologisk kartlegging av bergartar, lausmassar og brear."}, {"source": "programme", "quote": "- Klima- og miljøforvaltning - Ansvarleg innovasjon og berekraftig verdiskaping - Areal og eigedom"}, {"source": "programme", "quote": "Du blir også kvalifisert for masterstudium i geologi, geofag eller geografi ved andre utdanningsinstitusjonar i Norge og i utlandet."}]
+    },
+    {
+      "id": 28,
+      "field": "Anna omtale Andre ting som er omtalt i studieplanen?",
+      "status": "documented",
+      "evidence": "Eigenbetaling for mat ved ekskursjonar. Val av bachelortema i semester 4 og mogleg feltarbeid sommaren etterpå.",
+      "comment": "Bra med praktisk informasjon. Tidleg oppstart av bachelorarbeidet bør òg vere synleg i studieplanen.",
+      "citations": [{"source": "study", "quote": "Studentane må rekne med å betale eigendel for mat, jfr. HVL sitt reglement for dekking av ekskursjonsutgifter for studentar."}, {"source": "GE491", "quote": "Frist for val av oppgåvetema er i 4. semester."}]
+    },
+    {
+      "id": 29,
+      "field": "Generell kommentar",
+      "status": "requires_judgement",
+      "evidence": "Program-, studie- og utdanningsplan for 2026h, 22 emneplanar og NOKUT NKR nivå 6.2.",
+      "comment": "Informasjonen er i hovudsak oversiktleg. Prioriter samordning av programstruktur, nivåformuleringar og presisering av emnekrav. Alle emneplanane gjeld 2026/2027; 16 emne skal gjennomførast seinare for dette kullet og må kontrollerast mot rette årsversjonar. Interne reglar er ikkje vurderte; merknadene er forslag til manuell gjennomgang, ikkje juridiske konklusjonar. Detaljgrunnlaget ligg i separat evidensfil.",
+      "citations": [{"source": "study", "quote": "Hausten 2026"}, {"source": "GE406", "quote": "Emneplan for studieåret 2026/2027"}, {"source": "nkr", "quote": "Nivå 6.2"}]
+    }
+  ],
+  "courses": [
+    {
+      "code": "GE406",
+      "comment": "Obligatorisk fellesemne, semester 1, 10 studiepoeng. Tre LUB-kategoriar dekkjer grunngeologi, identifikasjon, kart og kjeldekritikk. Førelesingar/øvingar og fem dagar feltpraksis; tre talfesta arbeidskrav med godkjenning før eksamen. Ingen formelle eller tilrådde forkunnskapar. Fire timar digital skuleeksamen, A–F, ingen hjelpemiddel. Grunnleggjande nivå er naturleg i innføringsemnet, men må sjåast saman med progresjon seinare. Publisert år samsvarar med første kullår, men URL er ikkje låst til kullet.",
+      "citations": [{"source": "GE406", "quote": "identifisere om lag 25 ulike mineral og om lag 30 ulike bergartar"}, {"source": "GE406", "quote": "Minimum 9 av 12 godkjente quizar"}, {"source": "GE406", "quote": "Skriftleg skuleeksamen (4 timar, digital)"}, {"source": "GE406", "quote": "Hjelpemiddel ved eksamen Ingen"}]
+    },
+    {
+      "code": "GE413",
+      "comment": "Obligatorisk fellesemne, semester 1, 10 studiepoeng. GIS/GPS og feltregistrering støttar programmet sine metode-LUB. Ingen formelle forkunnskapskrav; PC-kunnskap er tilrådd. Førelesingar, praktiske/skriftlege oppgåver og ekskursjon. Aktivitetar er talfesta og gyldige i tre påfølgjande semester; krav om introduksjonsførelesing bør sjekkast mot lokale reglar. Gruppeprosjekt 40 prosent, skuleeksamen 60 prosent, begge må vere bestått. Hjelpemiddel er skilde per del. Varigheit for skuleeksamen er ikkje oppgitt i vurderingsfeltet og bør presiserast.",
+      "citations": [{"source": "GE413", "quote": "gjennomføre feltregistreringar ved hjelp av GPS og apper på mobil, og i tillegg overføre slike data til digitale kart (QGIS)"}, {"source": "GE413", "quote": "Deleksamen 2: Skriftleg skuleeksamen (60% vekt). Bokstavkarakter A-F."}, {"source": "GE413", "quote": "deltakelse på introduksjonsforelesing"}]
+    },
+    {
+      "code": "MA414",
+      "comment": "Obligatorisk fellesemne, semester 1, 10 studiepoeng. Matematisk grunnlag og problemløysing er omtalt i tre LUB-kategoriar. Forkunnskapsfeltet seier at emnet byggjer på R1/(S1+S2), som samsvarar med opptaksinformasjonen; stadfest om formuleringa er meint som absolutt krav. Førelesingar og rekneøvingar; ingen obligatoriske aktivitetar. Fire timar skuleeksamen, A–F, enkel kalkulator. Bidreg indirekte til geologiske metode-LUB, ikkje åleine til geologisk kartlegging.",
+      "citations": [{"source": "MA414", "quote": "Emnet byggjer på: R1 / (S1+S2) frå vidaregåande skule."}, {"source": "MA414", "quote": "Obligatorisk læringsaktivitet ingen"}, {"source": "MA414", "quote": "Skriftleg skuleeksamen, 4 timar. Bokstavkarakter A-F."}]
+    },
+    {
+      "code": "FY400",
+      "comment": "Obligatorisk fellesemne, semester 2, 10 studiepoeng. LUB omfattar fysiske lover og berekning, og gir grunnlag for seinare geofysikk/geoteknikk. Ingen formelle eller tilrådde forkunnskapskrav. Førelesingar og rekneøvingar; ingen obligatoriske aktivitetar. Fire timar skuleeksamen, A–F, enkel kalkulator. Ingen særskild dokumentkonflikt identifisert utover språkleg blanding.",
+      "citations": [{"source": "FY400", "quote": "bruke dei enklaste fluidmekaniske lovane til å rekne på massetransport"}, {"source": "FY400", "quote": "Obligatorisk læringsaktivitet Ingen"}, {"source": "FY400", "quote": "Hjelpemiddel ved eksamen Enkel kalkulator"}]
+    },
+    {
+      "code": "GE408",
+      "comment": "Obligatorisk fellesemne, semester 2, 10 studiepoeng. LUB viser sjølvstendig bestemming i felt og kontroll i laboratorium. Ingen formelle krav; GE406 tilrådd. Førelesingar, lab og tredagarsekskursjon. Ti mineralogi-/krystallografirapportar, éin petrografirapport og obligatorisk munnleg gruppepresentasjon er oppgitt. Skiljet mellom obligatoriske innleveringar og ikkje-obligatoriske aktivitetar som grunnlag bør vere tydeleg. Fire timar skuleeksamen, A–F; kalkulator og teikneutstyr er oppgitt.",
+      "citations": [{"source": "GE408", "quote": "foreta ein sjølvstendig bestemming av bergartar og mineral i felt"}, {"source": "GE408", "quote": "10 obligatoriske laboratorierapportar frå øvingar i krystallografi og mineralogi"}, {"source": "GE408", "quote": "Basis for innlevering (ikke obligatorisk):"}, {"source": "GE408", "quote": "Skriftleg skuleeksamen, 4 timar"}]
+    },
+    {
+      "code": "GE436",
+      "comment": "Obligatorisk fellesemne, semester 2, 10 studiepoeng. LUB dekkjer sedimentanalyse, feltrapport og litteratursøk. Ingen formelle krav; GE406/GE408 tilrådd. Asynkron digital undervisning, felt/lab, seminar og gruppebasert feltrapport med kvarandrevurdering. 14/14 testar, 4/4 innleveringar og fem dagar felt er mellom dei konkrete krava. Munnleg eksamen 15 minutt med 20 minutt førebuing, utan hjelpemiddel, A–F. Den digitale delen bør vere synleg i programomtalen.",
+      "citations": [{"source": "GE436", "quote": "oppsummere observasjonar gjort i felt ved hjelp av feltbilder, sedimentær logg og skisse i ein skriftleg feltrapport"}, {"source": "GE436", "quote": "Asynkron digital undervisning gjennom lysbilder, videoer og fleirvalstest"}, {"source": "GE436", "quote": "Munnleg eksamen, 15 minuttar med 20 minuttar førebuing utan hjelpemiddel. Karakterskala A-F."}]
+    },
+    {
+      "code": "GE407",
+      "comment": "Obligatorisk fellesemne, semester 3, 10 studiepoeng. LUB omfattar val, avgrensingar, planlegging og tolking av geofysiske metodar og rapportering. Ingen formelle krav; geologi, matematikk og fysikk tilrådd. Førelesingar, øvingar, felt, poster og seminar; fem innleveringar, feltarbeid opptil fire dagar, rapport og presentasjon er obligatorisk. Fire timar digital skuleeksamen, A–F; enkel kalkulator/linjal. Planen er på bokmål. Publisert 2026/2027, medan normal gjennomføring for kullet er 2027/2028.",
+      "citations": [{"source": "GE407", "quote": "planlegge og utføre et geofysisk feltarbeid med flere forskjellige geofysiske metoder."}, {"source": "GE407", "quote": "5 skriftlige innleveringer (gruppearbeid eller individuelt arbeid)"}, {"source": "GE407", "quote": "Skoleeksamen (digital), 4 timer."}]
+    },
+    {
+      "code": "GE414",
+      "comment": "Obligatorisk fellesemne, semester 3, 10 studiepoeng. Tydelig støtte til sjølvstendig geologisk kartlegging, strukturtolking og digitale metodar. Ingen formelle krav; fleire grunnemne tilrådd. Førelesingar, oppgåver og fem dagar felt; feltdeltaking, rapport og fire innleveringar er obligatorisk. Fire timar skuleeksamen, A–F; kalkulator og spesifisert teikneutstyr. Planen er på bokmål. Seinare kullversjon må stadfestast.",
+      "citations": [{"source": "GE414", "quote": "gjennomføre uavhengig kartlegging av bergarter og strukturer i felt"}, {"source": "GE414", "quote": "Deltakelse på feltpraksis (5 dager) og levering av feltrapport"}, {"source": "GE414", "quote": "Enkel kalkulator, vinkelmåler, linjal, passer"}]
+    },
+    {
+      "code": "GE486",
+      "comment": "Obligatorisk fellesemne, semester 3, 10 studiepoeng. LUB dekkjer brear, klimaavhengig landskapsutvikling og kvartærgeologisk kartlegging. Ingen formelle krav; GE406/GE436 tilrådd. Førelesingar/felt/ekskursjonar; éin éindags- og éin femdagarsekskursjon og godkjend rapport er krav. Munnleg eksamen 15 minutt, førebuing 20 minutt, ingen hjelpemiddel, A–F. Formuleringa «2 595 mill. år» om kvartærperioden bør sjekkast språkleg/talmessig av fagansvarleg; dette utkastet gjer ikkje ein fagleg konklusjon. Seinare kullversjon må stadfestast.",
+      "citations": [{"source": "GE486", "quote": "utføre ein kvartærgeologisk kartlegging i felt og lage eit kvartærgeologisk kart"}, {"source": "GE486", "quote": "dei siste 2 595 mill. år"}, {"source": "GE486", "quote": "Obligatorisk deltaking på ein 1-dags ekskursjon og ein 5-dagars ekskursjon"}]
+    },
+    {
+      "code": "GE481",
+      "comment": "Obligatorisk fellesemne, semester 4, 10 studiepoeng. LUB omfattar stabilitetsanalyse og planlegging av overvaking. Ingen formelle krav; fleire geologi-/fysikkemne tilrådd. Førelesingar, øvingar og to feltdagar; innhaldsomtalen har òg ei obligatorisk veke om overvaking. Rapportar og munnleg presentasjon er lista som krav. Samordne omtalen av den obligatoriske veka med aktivitetsfeltet. Fire timar skuleeksamen, A–F; linjal/enkel kalkulator. Norsk og engelsk. Seinare kullversjon må stadfestast.",
+      "citations": [{"source": "GE481", "quote": "designa og planleggja eit overvakingsprogram for eit ustabilt fjellparti."}, {"source": "GE481", "quote": "Den første eller andre veka i juni er obligatorisk"}, {"source": "GE481", "quote": "Munnleg presentasjon av instrumentering og/eller data frå eit ustabilt fjellparti i Noreg."}]
+    },
+    {
+      "code": "GE483",
+      "comment": "Obligatorisk fellesemne, semester 4, 10 studiepoeng, engelsk. LUB dekkjer klimamekanismar, rekonstruksjonar og usikkerheit, men koplinga til framtidig erosjons-/flaum-/skredfrekvens er ikkje eksplisitt i LUB. Ingen formelle krav; GE406 tilrådd. Førelesingar/øvingar/miniseminar. Avklar om tre oppgåver og tre innleveringar er same eller ulike aktivitetar. Munnleg eksamen norsk/engelsk 20 minutt og 25 minutt førebuing utan hjelpemiddel; hjelpemiddelfeltet seier ordbøker. Presiser kva fase dette gjeld. A–F. Seinare kullversjon må stadfestast.",
+      "citations": [{"source": "GE483", "quote": "får ei god oppfatning av rådande teoriar og modellar for klimaendringar i framtida."}, {"source": "GE483", "quote": "3 obligatoriske innleveringar"}, {"source": "GE483", "quote": "Munnleg eksamen på norsk eller engelsk, 20 minuttar, pluss 25 minuttar til førebuing utan hjelpemiddel."}, {"source": "GE483", "quote": "Hjelpemiddel ved eksamen Ordbøker"}]
+    },
+    {
+      "code": "GE484",
+      "comment": "Obligatorisk fellesemne, semester 4, 10 studiepoeng. LUB dekkjer fleire geofarar og kartlegging/risikovurdering av skred. Ingen formelle krav; GE406/GE414/GE413 tilrådd. Førelesingar, øvingar, fire dagar kartlegging og éin ekskursjon. Rapportar og minst 50 prosent deltaking i førelesingar/øvingar som vilkår for feltaktivitet er oppgitt. Kontroller grunngjeving og lokale vilkår for deltaking; ikkje automatisk eit lovbrot. Fire timar skuleeksamen, A–F, spesifisert kalkulator/linjal/fargeblyantar. Seinare kullversjon må stadfestast.",
+      "citations": [{"source": "GE484", "quote": "Studenten skal kunna kartleggja tidlegare skredhendingar i eit område og vurdera risikoen for framtidige skred i eit område."}, {"source": "GE484", "quote": "Delteke på minst 50 % av førelesingane og øvingar/lab for å få delta på ekskursjon/feltpraksis/feltarbeid"}, {"source": "GE484", "quote": "Skriftleg skuleeksamen, 4 timar. Bokstavkarakter A-F."}]
+    },
+    {
+      "code": "GE482",
+      "comment": "Obligatorisk fellesemne, semester 5, 10 studiepoeng. LUB koplar grunnvatn til flaum, erosjon, skred og geotekniske problem. Ingen formelle krav; GE406/MA414/FY400 tilrådd. Førelesingar, rekning, felt, lab og ekskursjon; tre oppgåver, fagfellevurdering, all feltdeltaking, to rapporttypar og munnleg presentasjon er oppgitt. Fire timar skuleeksamen, A–F; kalkulator/linjal. Samla omfang av «alle feltkurs og ekskursjonar» kan presiserast. Seinare kullversjon må stadfestast.",
+      "citations": [{"source": "GE482", "quote": "ha kunnskap om praktisk bruk av grunnvatn til vassforsyning og grunnvatnet si rolle i samband med flaum, erosjon, skred og geotekniske problemstillingar."}, {"source": "GE482", "quote": "Deltaking i alle feltkurs og ekskursjonar"}, {"source": "GE482", "quote": "Skriftleg skuleeksamen, 4 timar."}]
+    },
+    {
+      "code": "GE491",
+      "comment": "Obligatorisk fellesemne, 20 studiepoeng, oppført i semester 6, men arbeid kan starte etter semester 4 og gå haust–vår. LUB har FoU, kritisk analyse, datainnsamling, formidling og kjeldebruk. Fleire formuleringar om databasar og referansehandtering er dupliserte. Ingen formelle krav; 90 studiepoeng er berre tilrådd. Rettleiing, normalt grupper på 2–3; obligatoriske samlingar, plan/innleiing og presentasjon, men tal samlingar er ikkje presisert. Bacheloroppgåve A–F, same karakter i gruppe, alle hjelpemiddel med lenka KI-informasjon. Tidsplassering og aktivitetar bør samordnast med programplanen. Seinare kullversjon må stadfestast.",
+      "citations": [{"source": "GE491", "quote": "kan gjennomføre innsamling av datamateriale og analysearbeid på ein kritisk og reflektert måte"}, {"source": "GE491", "quote": "meistrer referansehandtering, siteringsteknikk og kjeldekritikk."}, {"source": "GE491", "quote": "meistre referansehandtering, siteringsteknikk og kjeldekritikk."}, {"source": "GE491", "quote": "Obligatorisk deltaking på samlingar."}, {"source": "GE491", "quote": "karakteren er lik for heile gruppa."}]
+    },
+    {
+      "code": "ME420",
+      "comment": "Valfritt fellesemne, semester 5, 10 studiepoeng, engelsk. Statistikk-LUB støttar forskingsdesign, dataanalyse og kritisk lesing, men er ikkje garantert for alle. Ingen forkunnskapskrav. Førelesing/seminar og mykje øving; essay i veke 1 og prosjektdata i veke 4 er krav. Munnleg eksamen 15 minutt basert på innlevert videopresentasjon; avklar eventuell individuell-/gruppestatus og innleveringsvilkår. Karakterskala er skriven A–E/F. Hjelpemiddel «Eigen datamaskin, pensumboka, osv» er ope og bør avgrensast. Seinare kullversjon må stadfestast.",
+      "citations": [{"source": "ME420", "quote": "kunne planlegge feltarbeid til bacheloroppgåve med tanke på god statistisk behandling"}, {"source": "ME420", "quote": "Munnleg eksamen, 15 minuttar"}, {"source": "ME420", "quote": "Eigen datamaskin, pensumboka, osv"}]
+    },
+    {
+      "code": "PL413",
+      "comment": "Valfritt fellesemne, semester 5, 10 studiepoeng. LUB om miljørett og sakshandsaming støttar yrkesretting, ikkje universell programdekning. Ingen formelle krav; PL417 eller tilsvarande og miljøkunnskap er tilrådd. Førelesingar/video/seminar og individuelt-/gruppearbeid. Éi gruppeinnlevering med respons og 6–7 seminar er eksamensvilkår; presiser endeleg tal og fråværsordning. Tre dagars heimeeksamen, A–F, alle hjelpemiddel med KI-lenke; individuell/gruppestatus er ikkje eksplisitt i vurderingsfeltet. Seinare kullversjon må stadfestast.",
+      "citations": [{"source": "PL413", "quote": "utføre offentleg sakshandsaming innanfor natur- og miljøforvaltning."}, {"source": "PL413", "quote": "Godkjent deltaking i 6-7 obligatoriske seminar."}, {"source": "PL413", "quote": "Heimeeksamen, 3 dagar."}]
+    },
+    {
+      "code": "PL417",
+      "comment": "Obligatorisk berre i valretninga Arealplanlegging, semester 5, 10 studiepoeng. LUB omfattar kommuneplanar, ROS og konsekvensutgreiing. Ingen formelle krav; GE413 og PL416 tilrådd, sistnemnde ikkje i innhenta programinventar. Førelesing, synfaring, individuell oppgåve og gruppeprosjekt; to godkjende oppgåver er eksamensvilkår. Fire timar skuleeksamen, A–F. «Nødvendige nettsider vil bli gjort tilgjengeleg» bør konkretiserast som hjelpemiddelregel. Seinare kullversjon må stadfestast.",
+      "citations": [{"source": "PL417", "quote": "utføre ROS-analyse for naturfarer og konsekvensutgreiingar på kommuneplannivå."}, {"source": "PL417", "quote": "Begge oppgåvene må leverast på canvas innan fastsett frist og vere godkjente for å kunne gå opp til eksamen."}, {"source": "PL417", "quote": "Nødvendige nettsider vil bli gjort tilgjengeleg"}]
+    },
+    {
+      "code": "PL418",
+      "comment": "Obligatorisk berre i valretninga Arealplanlegging, semester 6, 10 studiepoeng. LUB dekkjer planprosess og digitale reguleringskart. Formelt krav er eksamensrett i PL417, ikkje uttrykkeleg bestått PL417. PL416/PL412 er tilrådd og er ikkje i dette programinventaret. Førelesing/øving og gruppeprosjekt; individuelt digitalt plankart/teikneprogram er arbeidskrav. Prosjektgruppe 3–4, A–F, ny oppgåve ved ny vurdering; alle hjelpemiddel med KI-lenke. Ikkje individuell vurdering berre fordi arbeidskravet er individuelt. Seinare kullversjon må stadfestast.",
+      "citations": [{"source": "PL418", "quote": "Studenten skal ha oppnådd eksamensrett i PL417 Arealplanlegging"}, {"source": "PL418", "quote": "Kurs i GISLINE eller eit liknande teikneprogram og utarbeiding av digitalt plankart - individuell oppgåve."}, {"source": "PL418", "quote": "Prosjektoppgåve i gruppe på 3 - 4 studentar."}]
+    },
+    {
+      "code": "PL433",
+      "comment": "Valretningsavhengig 10 studiepoeng, oppført i semester 5 i Snøskred og arealplanlegging og semester 6 i Snøskred og programmering. Dagens plan oppgir haust for undervisning og vurdering: avklar semesterplasseringa i sistnemnde retning mot rett kullversjon. LUB dekkjer plansystem, kart og overordna analysar. Ingen formelle krav. Førelesing/øving; éi gruppeoppgåve som eksamensvilkår. Fire timar skuleeksamen, A–F, ingen hjelpemiddel. To førekomstar er registrerte, men éin emneplan er gjennomgått.",
+      "citations": [{"source": "PL433", "quote": "Undervisningssemester: Haust"}, {"source": "education", "quote": "PL433 Innføring i arealplanlegging Semester: 6 10 sp"}, {"source": "PL433", "quote": "Gruppeoppgåve (med to til tre i gruppa)."}, {"source": "PL433", "quote": "Hjelpemiddel ved eksamen Ingen"}]
+    },
+    {
+      "code": "GE448",
+      "comment": "Obligatorisk berre i valretninga Snøskred og arealplanlegging i denne oversikta, semester 6, 10 studiepoeng, engelsk. LUB dekkjer snøprofil, stabilitet, modellar og forskingsartiklar. Ingen formelle krav; fysikk og snøferdsel tilrådd. Førelesingar, grupper og 4–5 feltdagar med RegObs, presentasjon og modellering som krav. Fire timar skuleeksamen, A–F; kalkulator og morsmålsordbok. Innhald seier tre modular, men listar fire; rett teljing. Ikkje bruk som universell snøskreddekning. Seinare kullversjon må stadfestast.",
+      "citations": [{"source": "GE448", "quote": "Kursinnhald er delt inn i tre modular:"}, {"source": "GE448", "quote": "(4) snøskredmodellering."}, {"source": "GE448", "quote": "identifisere og utnytte relevant forskingsresultat frå vitskapelege tidsskrift"}, {"source": "GE448", "quote": "Ordbok på studenten sitt morsmål"}]
+    },
+    {
+      "code": "ING202",
+      "comment": "Obligatorisk berre i valretninga Snøskred og programmering, semester 5, 5 studiepoeng. Norsk, delt mellom fleire campus. Programmerings-, test- og personvern-LUB gir tilleggskompetanse, ikkje universell programdekning. Ingen forkunnskapskrav. Kombinert førelesing/øving; fire godkjende innleveringar med omtalt gyldigheit. Tre timar skuleeksamen, A–F, alle fysisk trykte og skrivne hjelpemiddel. Studieplanen si påstand om berre 10-studiepoengsemne samsvarar ikkje med dette emnet. Seinare kullversjon må stadfestast.",
+      "citations": [{"source": "ING202", "quote": "Studiepoeng: 5"}, {"source": "ING202", "quote": "4 obligatoriske innleveringer."}, {"source": "ING202", "quote": "Skoleeksamen, 3 timer."}, {"source": "ING202", "quote": "Alle fysisk trykte og skrevne hjelpemidler er tillatt."}]
+    },
+    {
+      "code": "ING301",
+      "comment": "Obligatorisk berre i valretninga Snøskred og programmering, semester 6, 5 studiepoeng. LUB dekkjer vidare programmering, databasar, nettverk og tryggleik. Forkunnskapskrav: ING201/ING202 eller ELE102/tilsvarande. Førelesingar, programmeringslab og grupper. Tal obligatoriske øvingar vert først kunngjort ved semesterstart; vurder om omfanget må stå i emneplanen etter lokal rettleiing. Tre timar skuleeksamen, A–F; ingen hjelpemiddel, naudsynt referansemateriale vert delt ut. Norsk/engelsk ved behov. Seinare kullversjon må stadfestast.",
+      "citations": [{"source": "ING301", "quote": "ING201/ING202 Programmering for ingeniører eller ELE102 Programmering, eller tilsvarende"}, {"source": "ING301", "quote": "Obligatoriske øvinger. Antall øvinger kunngjøres i semesterstart."}, {"source": "ING301", "quote": "Ingen (nødvendig referansematerial deles ut med eksamenstekst)"}]
+    }
+  ],
+  "outcome_mapping": [
+    {
+      "outcome": {"source": "study", "quote": "har grunnleggande innsikt i fast fjell og lausmassar."},
+      "coverage": "direct",
+      "support": [{"course": "GE406", "source": "GE406", "quote": "identifisere om lag 25 ulike mineral og om lag 30 ulike bergartar"}, {"course": "GE436", "source": "GE436", "quote": "beskrive og sette namn på sediment og sedimentære bergartar"}],
+      "comment": "Direkte støtte i obligatoriske grunnemne, med vidare spesialisering i mineralogi/sedimentologi. Dette viser tematisk støtte, ikkje ei sjølvstendig NKR-godkjenning."
+    },
+    {
+      "outcome": {"source": "study", "quote": "har forståing for ulike geologiske prosessar som formar landskapet og som er aktive i Jordas indre."},
+      "coverage": "direct",
+      "support": [{"course": "GE406", "source": "GE406", "quote": "forstå, diskutere og formidle sentrale geologiske omgrep og prosessar som verkar i jordas indre og som fører til danninga av ulike landformer på jordoverflata"}, {"course": "GE486", "source": "GE486", "quote": "ha god kjennskap til korleis breane har forma landet vårt"}],
+      "comment": "Indre og ytre prosessar er eksplisitt dekte i obligatoriske fellesemne. GE486 er frå eit tidlegare gjennomføringsår enn dette kullet sitt tredje semester."
+    },
+    {
+      "outcome": {"source": "study", "quote": "har kunnskap om ulike typar geofarar og korleis desse kan avdekkast og overvakast ved hjelp av moderne teknologi"},
+      "coverage": "direct",
+      "support": [{"course": "GE484", "source": "GE484", "quote": "Studenten har ei brei og generell forståing av mekanismane og prosessane til tsunamiar, jordskjelv, flaum og skred og korleis desse geofarane kan påverka infrastruktur og folk."}, {"course": "GE481", "source": "GE481", "quote": "har innsikt i ulike metodar og ulike instrument som blir brukte for å overvaka ustabile fjellsider."}],
+      "comment": "GE484 dekkjer typar og kartlegging; GE481 dekkjer teknologisk overvaking. Direkte samla støtte, men detaljert overvaking av kvar einskild geofare er ikkje dokumentert. Begge må kullstadfestast."
+    },
+    {
+      "outcome": {"source": "study", "quote": "har kunnskap om korleis klimaendringar påverkar erosjonsprosessar og frekvensen av flaum og skred"},
+      "coverage": "partial",
+      "support": [{"course": "GE483", "source": "GE483", "quote": "får ei god oppfatning av rådande teoriar og modellar for klimaendringar i framtida."}, {"course": "GE482", "source": "GE482", "quote": "ha kunnskap om praktisk bruk av grunnvatn til vassforsyning og grunnvatnet si rolle i samband med flaum, erosjon, skred og geotekniske problemstillingar."}],
+      "comment": "Klima og hydrogeologiske fareprosessar er dekte kvar for seg. Den uttrykkelege årsakskoplinga til endra frekvens er ikkje tydeleg i desse obligatoriske emna sine LUB. Avklar mot rett kullversjon og vurder ei tydelegare formulering."
+    },
+    {
+      "outcome": {"source": "study", "quote": "har kunnskap om kva som kjenneteiknar ei vitskapleg kjelde"},
+      "coverage": "direct",
+      "support": [{"course": "GE491", "source": "GE491", "quote": "har evne til vitskapleg analyse og refleksjon, og veit kva som kjenneteiknar ei vitskapleg kjelde"}],
+      "comment": "Nær ordrett støtte i obligatorisk bacheloroppgåve; GE436 gir tidlegare litteratursøk. Endeleg kullplan for bacheloroppgåva er ikkje stadfesta."
+    },
+    {
+      "outcome": {"source": "study", "quote": "kan gjennomføre ei geologisk kartlegging."},
+      "coverage": "direct",
+      "support": [{"course": "GE414", "source": "GE414", "quote": "gjennomføre uavhengig kartlegging av bergarter og strukturer i felt"}, {"course": "GE486", "source": "GE486", "quote": "utføre ein kvartærgeologisk kartlegging i felt og lage eit kvartærgeologisk kart"}],
+      "comment": "Direkte operativ støtte i to obligatoriske kartleggingsemne, med geologisk og kvartærgeologisk perspektiv. Begge kjeldene er førebelse for gjennomføringsåret."
+    },
+    {
+      "outcome": {"source": "study", "quote": "kan anvende moderne metodar slik som bruk av kart, GIS, GPS og geofysikk (t.d. georadar, 2D resistivitet og seismikk)"},
+      "coverage": "direct",
+      "support": [{"course": "GE413", "source": "GE413", "quote": "gjennomføre feltregistreringar ved hjelp av GPS og apper på mobil, og i tillegg overføre slike data til digitale kart (QGIS)"}, {"course": "GE407", "source": "GE407", "quote": "Vi har tilgang til moderne geofysisk utstyr og programvare for georadar, 2D resistivitetsmålinger og refraksjonsseismikk."}, {"course": "GE407", "source": "GE407", "quote": "planlegge og utføre et geofysisk feltarbeid med flere forskjellige geofysiske metoder."}],
+      "comment": "GE413-LUB dekkjer GIS/GPS. GE407-LUB dekkjer praktisk metodebruk; innhaldsomtalen spesifiserer dei tre teknikkane. Detaljane er dermed støtta av både LUB og innhald, ikkje av utstyrstilgang åleine."
+    },
+    {
+      "outcome": {"source": "study", "quote": "kan utføre prosjektarbeid med innsamling og tolking av data og utarbeide skriftlige rapportar."},
+      "coverage": "direct",
+      "support": [{"course": "GE491", "source": "GE491", "quote": "kan gjennomføre eit sjølvstendig prosjektarbeid"}, {"course": "GE491", "source": "GE491", "quote": "kan samle inn og tolke data, samt presentere og diskutere resultata i ei skriftlig oppgåve"}, {"course": "GE407", "source": "GE407", "quote": "strukturere og skrive en geofysisk rapport."}],
+      "comment": "Prosjekt, innsamling, tolking og skriftleg dokumentasjon er eksplisitte i obligatoriske emne. Gruppegjennomføring er ikkje det same som individuelt prøvd kompetanse. Rett kullversjon må stadfestast."
+    },
+    {
+      "outcome": {"source": "study", "quote": "meistrer referansehandtering, siteringsteknikk og kjeldekritikk"},
+      "coverage": "direct",
+      "support": [{"course": "GE491", "source": "GE491", "quote": "meistrer referansehandtering, siteringsteknikk og kjeldekritikk."}, {"course": "GE406", "source": "GE406", "quote": "være kritisk til kjelder med geologisk informasjon"}],
+      "comment": "Ordrett støtte i bacheloroppgåva og tidleg introduksjon til kjeldekritikk i GE406. Dublerte LUB i GE491 bør ryddast utan å fjerne kompetansen."
+    },
+    {
+      "outcome": {"source": "study", "quote": "kan undersøkje ein aktuell geologisk prosess på ein vitskapleg måte"},
+      "coverage": "direct",
+      "support": [{"course": "GE491", "source": "GE491", "quote": "Studentane skal gjennomføre ei sjølvstendig forskingsretta oppgåve med utgangspunkt i realistiske forskingsspørsmål"}, {"course": "GE491", "source": "GE491", "quote": "kan gjennomføre innsamling av datamateriale og analysearbeid på ein kritisk og reflektert måte"}],
+      "comment": "Forskingsretta geologisk oppgåve og eksplisitte metode-/analyseferdigheiter gir direkte støtte. Kva prosess studenten arbeider med varierer med oppgåveval; gjennomføringsplan for kullet må stadfestast."
+    },
+    {
+      "outcome": {"source": "study", "quote": "kan utføre og dokumentere ei kartlegging av geologiske formasjonar"},
+      "coverage": "direct",
+      "support": [{"course": "GE414", "source": "GE414", "quote": "konstruere og tolke berggrunnsgeologiske kart og profiler"}, {"course": "GE414", "source": "GE414", "quote": "Deltakelse på feltpraksis (5 dager) og levering av feltrapport"}, {"course": "GE486", "source": "GE486", "quote": "utføre ein kvartærgeologisk kartlegging i felt og lage eit kvartærgeologisk kart"}],
+      "comment": "Kartproduksjon og feltrapport dokumenterer kartlegging i obligatoriske emne. Rapportkravet er aktivitetsomtale, ikkje i seg sjølv eit eige LUB; støtta er vurdert samla med ferdigheitsutbytta."
+    },
+    {
+      "outcome": {"source": "study", "quote": "kan undersøke problemstillingar knytt til geofarar som skred (fjell, lausmasser og snø), ustabile grunntilhøve og flaum."},
+      "coverage": "partial",
+      "support": [{"course": "GE484", "source": "GE484", "quote": "Studenten skal kunna kartleggja tidlegare skredhendingar i eit område og vurdera risikoen for framtidige skred i eit område."}, {"course": "GE481", "source": "GE481", "quote": "analysera stabiliteten til ein skråning ved å berekna sikkerheitsfaktoren med hand, med rekneark og med ulike dataprogram."}, {"course": "GE482", "source": "GE482", "quote": "hydrogeologisk feltarbeid og gjer hydrogeologiske vurderingar i felt"}],
+      "comment": "Praktisk skred- og stabilitetsundersøking er tydeleg støtta. Flaum og snøskred er omtalt i kunnskaps-/innhaldsfelt i obligatoriske emne, men tilsvarande undersøkjande kompetanse for heile breidda er mindre eksplisitt. GE448 har sterk snøskredstøtte, men er berre i ei valretning og er difor ikkje rekna som garantert dekning."
+    }
+  ]
+}

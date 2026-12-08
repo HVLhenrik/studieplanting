@@ -1,0 +1,102 @@
+AI-utkast: Geologi og geofare, kull hausten 2026. Alle 29 felt i malen og 22 ulike emneplanar er gjennomgått. Dei 12 læringsutbytta i studieplanen er kopla til emneevidens. Viktigast for manuell kontroll: (1) Alle innhenta emneplanar gjeld 2026/2027; 16 av 22 emne ligg seinare i 2026-kullet og har difor ikkje samsvarande kullår. Dette er ei kjeldeavgrensing, ikkje i seg sjølv eit avvik. (2) Studieplanen seier at alle emne er på 10 studiepoeng, men utdanningsplanen viser 20 og 5 studiepoeng. (3) Institutt og målform er ikkje konsekvente. (4) NOKUT nivå 6.2 tilseier ein nærare gjennomgang av breidd, forskings- og utviklingsarbeid, etikk, refleksjon og innovasjon i dei overordna læringsutbytta. (5) Valretninga Snøskred og programmering inneheld ikkje GE448 i den publiserte oversikta; PL433 står i semester 6, medan dagens emneplan seier haust. (6) Fleire formuleringar om hjelpemiddel og obligatoriske aktivitetar bør presiserast. Dette er dokumentanalyse av publiserte planar, ikkje ei vurdering av fagleg kvalitet eller stadfesting av regelverksetterleving. Gjeldande interne reglar og Tableau-rapport er ikkje innhenta.
+
+LIMITATIONS
+
+AI draft: internal regulations/guidance not supplied; no legal compliance certification.
+
+Generic course URLs are current pages, not cohort-pinned versions.
+
+Public programme page is current marketing information, not a cohort archive.
+
+Validation checks completeness and quote existence, not semantic accuracy or legal compliance.
+
+Word XML/package checked; visual pagination requires Word or a compatible viewer.
+
+FINDINGS
+
+1. [partial] Namn på studieprogram Nynorsk/bokmål, engelsk?
+Engelsk programnamn er ikkje funne på dei innhenta sidene.
+
+2. [partial] Er studieplan på nynorsk? Jf. rektorvedtak
+Innleiinga til læringsutbytta er på bokmål: «En student … følgende … ferdigheter». Bør språkvaskast.
+
+3. [conflict] Institutt
+Kontroller instituttomtalen og oppdater ved behov.
+
+4. [not_found] Utdanningsområde
+Formelt utdanningsområde må stadfestast.
+
+5. [documented] Studiepoeng
+
+
+6. [documented] Normert studietid Tall på semester/år? Heiltid/deltid?
+
+
+7. [documented] Studiestad Slett det som ikkje stemmer
+
+
+8. [partial] Type undervising Slett det som ikkje stemmer
+GE436 har asynkron digital undervisning. Studieplanen kan tydeleggjere denne kombinasjonen.
+
+9. [documented] Studienivå Slett det som ikkje stemmer
+
+
+10. [not_applicable] Gjeld berre masterprogram: Studienivåkode slett denne raden viss ikkje relevant Kyss av for rett kode ut frå forskrift om krav til mastergrad
+
+
+11. [documented] Undervisningsspråk Informasjon om språk i studie- og emneplan
+Bra at språk er oppgitt i emneplanane. Engelsk i valemna kan synleggjerast i programomtalen.
+
+12. [documented] Opptakskrav viktig å ha så presise opptakskrav som mogleg- sjå merknad mal for studieprogram ang. evt krav om relevant praksis.
+Opptakskrava er tydeleg lista på programsida.
+
+13. [documented] Innleiing Kort om kva studiet er og kva yrke/vidare utdanning det kvalifiserer til. Kan også brukast dersom det er spesielle opplysningar om studiet som ikkje høver andre stader i malen, t.d vise til eventuell rammeplan og om det er underlagt skikkavurdering.
+God omtale av føremål og særpreg.
+
+14. [partial] Læringsutbytte Er utforming I tråd med nasjonalt kvalifikasjonsrammeverk (rett nivå, inndelt i kunnskap, ferdigheiter og generell kompetanse)
+Inndelinga er på plass. Vurder breidd og sjølvstende opp mot NKR nivå 6.2: «grunnleggande innsikt» er ei svak nivåformulering. FoU, etikk, refleksjon, samarbeid, formidling og innovasjon bør kome tydelegare fram i dei overordna læringsutbytta.
+
+15. [conflict] Innhald og oppbygging Kort oversikt over strukturen i programmet med obligatoriske og valfrie emne. Merk at det må komme fram av teksten dersom heile eller deler av studiet er nett- og samlingsbasert.
+Omtalen av berre 10-studiepoengsemne må rettast: GE491 er på 20, ING202/ING301 på 5 kvar. Tydeleggjer valordninga. Kontroller innhaldet i «Snøskred og programmering», der GE448 ikkje er lista, og plasseringa av PL433 i semester 6 mot dagens hausttilbod.
+
+16. [partial] Praksis Innhald i praksis, tal studiepoeng/veker som er obligatorisk
+Avklar om eige praksisfelt er relevant; feltundervisning er ikkje nødvendigvis praksisstudium.
+
+17. [partial] Krav til studieprogresjon Krav om at særskilte emne, og/ eller praksis må vere bestått for at studentane kan gå vidare i studieprogrammet
+Bindingane i valretningane bør synleggjerast i studieplanen. Merk at 90 studiepoeng i GE491 berre er ei tilråding.
+
+18. [not_found] Krav om politiattest Dersom krav, informasjon om heimel?
+Avklar om feltet er relevant.
+
+19. [partial] Arbeidsformer Her skal det også leggast inn omtale av evt. obligatoriske læringsaktivitetar (arbeidskrav) Sjekke om omtale i studieplan og emneplanar samsvarar.
+Kan gi ei breiare oversikt over arbeidsformene, som òg omfattar lab, digitale testar, fagfellevurdering, seminar og prosjekt.
+
+20. [partial] Vurderingsformer Tableaurapport med bruk av vurderingsformer https://rapport-dv.uhad.no/t/HVL/views/Brukavulikevurderingsformer-studieprogram/HVL-Brukavulikevurderingsformer?%3Aembed=y&%3Aiid=2&%3AisGuestRedirectFromVizportal=y#1
+Varierte vurderingsformer. Ei kort oversikt kan med fordel takast inn i studieplanen. Tableau-rapporten er ikkje innhenta.
+
+21. [partial] Internasjonalisering Informasjon om kvar ein kan reise (utvekslingsavtalar) og når i studiet det er mogeleg (kva semester) Informasjon om andre ordningar for internasjonalisering i studieprogrammet ?
+Bra at tidspunkt og reisemål er oppgitt. Samordne listene i studieplanen og programsida; Spania står berre på programsida.
+
+22. [partial] Studieprogramansvarleg Kontaktinfo på nettsida
+Det bør gå tydeleg fram kven som er studieprogramansvarleg.
+
+23. [partial] Emneplanar for alle obligatoriske og valfrie emne Lenke utdanningsplan med alle emne
+Alle lenkte emneplanar er gjennomgått. Sjå generell kommentar om studieår.
+
+24. [partial] Læringsutbytte i emneplanar vs studieplan Finn ein dei overordna lub-ane att i emneplanane (obl. emne)?
+Det meste finn ein att i obligatoriske emne. Koplinga klimaendring–erosjon/flaum/skred og undersøkjande kompetanse for heile farebreidda bør tydeleggjerast. GE448 gir meir snøskredkompetanse, men er ikkje obligatorisk for alle.
+
+25. [requires_judgement] Vurderingsordningar i emneplanar, jf krav i forskrift om studium og eksamen § 9-2 Er formuleringane i emneplanane i tråd med krava; Individuell prøving skal utgjere minst 50 prosent av vurderingane i det einskilde studieprogrammet. Masteroppgåva blir halden utanfor denne utrekninga. Det skal gå fram av emneplanen kva som er lovleg hjelpemiddel til eksamen. Krav til dei ulike vurderingsformene, sjå tabell i 4.
+Presiser hjelpemiddel i ME420 («osv») og PL417 («nødvendige nettsider»), og når ordbok er tillaten i GE483. GE413 manglar eksamensvarigheit. PL413/ME420 bør klargjere individuell-/gruppestatus. Del individuell prøving er ikkje rekna ut utan stadfesta berekningsgrunnlag.
+
+26. [requires_judgement] Obligatoriske læringsaktivitetar jf krav i forskrift §8-4. Kriterium for bruk av obligatoriske læringsaktivitetar Er formuleringane i emneplanane i tråd med krava?
+Presiser tal øvingar i ING301, seminar i PL413 og samlingar i GE491. Avklar om oppgåver og innleveringar i GE483 er ulike krav. Grunngje deltakarvilkåra i GE484 (50 prosent) og GE413 (introduksjonsførelesing).
+
+27. [documented] Informasjon om kva ein kan studere vidare og kva ein kan jobbe med?
+Bra med konkret omtale av både arbeid og vidare studium.
+
+28. [documented] Anna omtale Andre ting som er omtalt i studieplanen?
+Bra med praktisk informasjon. Tidleg oppstart av bachelorarbeidet bør òg vere synleg i studieplanen.
+
+29. [requires_judgement] Generell kommentar
+Informasjonen er i hovudsak oversiktleg. Prioriter samordning av programstruktur, nivåformuleringar og presisering av emnekrav. Alle emneplanane gjeld 2026/2027; 16 emne skal gjennomførast seinare for dette kullet og må kontrollerast mot rette årsversjonar. Interne reglar er ikkje vurderte; merknadene er forslag til manuell gjennomgang, ikkje juridiske konklusjonar. Detaljgrunnlaget ligg i separat evidensfil.

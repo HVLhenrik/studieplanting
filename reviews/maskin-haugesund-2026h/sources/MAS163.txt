@@ -1,0 +1,53 @@
+MAS163 Teknisk tegning
+Emneplan for studieåret 2026/2027
+Tidlegare studieår
+-
+Studiepoeng: 5
+-
+Studiested: Haugesund
+-
+Undervisningssemester: Høst.
+-
+Undervisningsspråk: Norsk
+-
+Vurderingssemester: Høst
+-
+Emneansvarlig: Høgskolelærer Helen Sæverud
+-
+Ordinær eksamen
+Mappevurdering
+Innleveringsfrist
+04.12.2026
+kl. 14:00
+Les mer om eksamen ved HVL
+Du finner detaljert informasjon om eksamen i Studentweb, inkl. ny eksamen (kont)
+Pensum-/litteraturliste
+Inngår i:
+-
+Maskiningeniør | Haugesund
+Innhold og oppbygning
+Emnet gir en praktisk tilnærming til anvendelsen av datassistert konstruksjonsprogramvare for å tegne mekaniske komponenter. Målet er at studentene skal utvikle ferdigheter i å lage, tolke og forstå tekniske tegninger, samt å kunne anvende disse i en produksjonskontekst.
+Faglig innhold inkluderer: 2D-tegning, relevante norske standarder, bruk av toleranse og overflatesymboler.
+Læringsutbytte
+Kunnskaper
+Studenten har grunnleggende kunnskaper om tegning ved anvendelse av 2D-tegningsprogrammer.
+Kjenner til symbolbruk i tekniske tegninger.
+Ferdigheter
+Studenten kan tegne enkle produksjonstegninger og sammenstillinger i 2D.
+Generell kompetanse
+Studenten kan bruke tekniske tegninger i kommunikasjon i forbindelse med maskintekniske løsninger
+Krav til forkunnskaper
+Ingen
+Anbefalte forkunnskaper
+Ingen
+Undervisnings- og læringsformer
+Forelesninger og tegneøvinger
+Obligatorisk læringsaktivitet
+Ingen
+Vurderingsform
+Mappeeksamen, 100 %
+Inneholder 2 mappeelementer, som begge må være bestått for å bestå mappa
+Karakterskala: A-F, der F tilsvarer ikke bestått.
+Hjelpemidler ved eksamen
+Alle hjelpemidler er tilgjengelige ved mappeinnleveringer. For mer informasjon om kunstig intelligens (KI) se https://www.hvl.no/student/eksamen/innlevering-av-heimeeksamen-og-oppgaver/
+Mer om hjelpemidler

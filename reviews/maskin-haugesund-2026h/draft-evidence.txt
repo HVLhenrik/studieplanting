@@ -1,0 +1,1172 @@
+EVIDENSGRUNNLAG FOR AI-UTKAST
+
+Maskiningeniør | Haugesund, kull 2026h (180 sp; ordinært løp, TRES og Y-veg). Utkast til fagleg vurdering basert på offentlege sider. Hovudfunn: (1) studieplanen nemner hydraulikk, grunnleggjande elektroteknikk og undervassteknologi utan at emneplanane dekker dei; (2) utdanningsplanen har uklar studiepoengstruktur i 3. studieår og valemne; (3) mange emneplanar er på bokmål og har varierande utforming av læringsutbytte og arbeidskrav; (4) engelsk formidling og kvalitetsstyring er ikkje sikra for alle løp; (5) MMO5010 er eit tomt emne, og fleire emneplanar viser ikkje programmet under «Inngår i». Emneplanar for 3.–6. semester er 2026/27-versjonar og må stadfestast mot kullet sitt studieår. Ingen interne reglar er lagde til grunn, og dette er ingen samsvarsvurdering.
+
+AVGRENSINGAR
+
+AI draft: internal regulations/guidance not supplied; no legal compliance certification.
+
+Generic course URLs are current pages, not cohort-pinned versions.
+
+Public programme page is current marketing information, not a cohort archive.
+
+Validation checks completeness and quote existence, not semantic accuracy or legal compliance.
+
+Word XML/package checked; visual pagination requires Word or a compatible viewer.
+
+KJELDER PER FELT
+
+1. [partial] Namn på studieprogram Nynorsk/bokmål, engelsk?
+
+Maskiningeniør | Haugesund (studieplan: Bachelor i ingeniørfag, maskin)
+
+Namnet er ulikt på studietilbodssida og i studieplanen. Engelsk namn er ikkje funne.
+
+[programme] "Maskiningeniør | Haugesund"
+[study] "Studieplan - Bachelor i ingeniørfag, maskin"
+
+2. [partial] Er studieplan på nynorsk? Jf. rektorvedtak
+
+Hovudsakleg nynorsk
+
+Studieplanen har nokre bokmålsformer (t.d. «Valgemnetilbudet vert oppdatert fra studieår til studieår»). Fleirtalet av emneplanane er på bokmål (t.d. MAS162, MAS163, MAS149, MAS218, MAS352). Sjekk mot rektorvedtaket.
+
+[study] "Valgemnetilbudet vert oppdatert fra studieår til studieår."
+[MAS162] "Emnet gir en innføring i tilvirkning"
+
+3. [partial] Institutt
+
+Institutt for maskin- og maritime studium
+
+Står berre som tilknyting for kontaktperson, ikkje som eige felt. MAS220 nemner «Institutt for maskin- og marinfag».
+
+[programme] "Institutt for maskin- og maritime studium"
+[MAS220] "Institutt for maskin- og marinfag"
+
+4. [not_found] Utdanningsområde
+
+Ikkje funne
+
+Utdanningsområde er ikkje oppgitt i dei innsamla kjeldene.
+
+
+
+5. [documented] Studiepoeng
+
+180
+
+
+
+[programme] "Studiepoeng 180"
+[education] "Utdanningsplan 2026 høst, 180 studiepoeng"
+
+6. [documented] Normert studietid Tall på semester/år? Heiltid/deltid?
+
+3 år (6 semester), heiltid
+
+
+
+[programme] "Varighet 3 år Omfang Heiltid"
+[study] "Studiet er eit fulltidsstudium som ikkje er tilrettelagt som eit deltidsstudium."
+
+7. [documented] Studiestad Slett det som ikkje stemmer
+
+Haugesund
+
+Bergen har eige program (Allmenn maskinteknikk | Bergen) som ikkje er vurdert her.
+
+[programme] "Du kan utdanne deg til maskiningeniør ved HVL i både Bergen og i Haugesund."
+[study] "Maskiningeniørstudiet i Haugesund gjev studentane ei spesialisering"
+
+8. [documented] Type undervising Slett det som ikkje stemmer
+
+Campusbasert; førelesingar kan også vere digitale
+
+Valemnet SIK201 er eit nettkurs, men det er ikkje nemnt i studieplanen.
+
+[study] "Teoriundervisninga skjer i klasserom og auditorium."
+[SIK201] "Studiested: Online kurs"
+
+9. [documented] Studienivå Slett det som ikkje stemmer
+
+Bachelor
+
+
+
+[programme] "Bachelor"
+
+10. [not_applicable] Gjeld berre masterprogram: Studienivåkode slett denne raden viss ikkje relevant Kyss av for rett kode ut frå forskrift om krav til mastergrad
+
+Ikkje relevant (bachelor)
+
+
+
+
+
+11. [documented] Undervisningsspråk Informasjon om språk i studie- og emneplan
+
+Hovudsakleg norsk, nokre emne på engelsk
+
+Fleire emneplanar seier «Norsk eller engelsk» (t.d. MAS162, MAS211) utan å seie kva som avgjer språket.
+
+[study] "Undervisninga er i hovedsak på norsk, men nokre av emna i utdanninga har undervisning på engelsk."
+[MAS211] "Undervisningsspråk: Norsk eller engelsk"
+
+12. [documented] Opptakskrav viktig å ha så presise opptakskrav som mogleg- sjå merknad mal for studieprogram ang. evt krav om relevant praksis.
+
+Generell studiekompetanse + matematikk R1+R2 og fysikk 1. Eigne krav for Y-veg og TRES.
+
+Studieplanen viser til studietilbodssida. Kravet for Y-veg står berre der.
+
+[programme] "Generell studiekompetanse. I tillegg må du ha matematikk R1+R2 og fysikk 1."
+[study] "Sjå gjeldande opptakskrav på studietilbodssida."
+
+13. [documented] Innleiing Kort om kva studiet er og kva yrke/vidare utdanning det kvalifiserer til. Kan også brukast dersom det er spesielle opplysningar om studiet som ikkje høver andre stader i malen, t.d vise til eventuell rammeplan og om det er underlagt skikkavurdering.
+
+Mål, rammeplan (18. mai 2018) og spesialisering mot konstruksjon, verft, prosessindustri og undervassteknologi
+
+Rammeplan er nemnd. Yrkesvegar og vidare studium står meir utfyllande på studietilbodssida.
+
+[study] "Studieprogrammet i maskin føl Forskrift om rammeplan for ingeniørutdanning, fastsett av Kunnskapsdepartementet 18. mai 2018."
+[study] "Maskiningeniørstudiet i Haugesund gjev studentane ei spesialisering inn mot jobbar innan konstruksjon- og verftsbedrifter, prosessindustri og undervassteknologi."
+
+14. [partial] Læringsutbytte Er utforming I tråd med nasjonalt kvalifikasjonsrammeverk (rett nivå, inndelt i kunnskap, ferdigheiter og generell kompetanse)
+
+Delt i kunnskap (5), ferdigheiter (7) og generell kompetanse (5); ikkje nummerert
+
+Inndelinga følgjer NKR. Nivå 6.2 er ikkje nemnt. K1, K2 og S4 bruker «grunnleggjande» der NKR 6.2 har «bred kunnskap»; vurder om nivået kan skjerpast. Ordlyden liknar rammeplanen for ingeniørutdanning, så det må vurderast fagleg.
+
+[study] "har grunnleggjande kunnskap om konstruksjon og/eller produksjon, materialar, termodynamikk, prosessteknikk og kunnskap innan heilskapleg system- og produktutvikling."
+[study] "meistrar utviklingsmetodikk, kan nytta fagleg relevant programvare, har grunnleggjande programmeringsferdigheiter og god grunnleggjande digital kompetanse."
+[nkr] "har bred kunnskap om sentrale temaer, teorier, problemstillinger, prosesser, verktøy og metoder innenfor fagområdet"
+
+15. [partial] Innhald og oppbygging Kort oversikt over strukturen i programmet med obligatoriske og valfrie emne. Merk at det må komme fram av teksten dersom heile eller deler av studiet er nett- og samlingsbasert.
+
+Obligatoriske emne 1.–2. år; i 5. semester val mellom valemne og utveksling; bacheloroppgåve i 6. semester; eigne førsteårsløp for Y-veg og TRES
+
+Studieplanen nemner hydraulikk, grunnleggjande elektroteknikk og undervassteknologi som innhald, men ingen emneplanar i utdanningsplanen dekker dei (MMO5010 er berre valemne utan innhald). Stålkonstruksjon (MAS301) er valemne, ikkje obligatorisk. Ta stilling til om innhaldslista skal justerast eller emne leggjast til.
+
+[study] "grunnleggjande elektroteknikk, undervassteknologi, hydraulikk, maskinkonstruksjon, stålkonstruksjon, prosess- og energiteknikk og fornybar energi"
+[study] "I femte semester vel du mellom å reise på utveksling eller å ta emne ved HVL."
+[study] "Utdanninga avsluttar med ei bacheloroppgåve i sjette semester."
+[MMO5010] "Se engelske nettsider for mer informasjon"
+
+16. [documented] Praksis Innhald i praksis, tal studiepoeng/veker som er obligatorisk
+
+Ingen obligatorisk praksis. Valemnet ING3044 (10 sp, minst 200 arbeidstimar) kan takast.
+
+Samsvarar med emneplanen for ING3044.
+
+[study] "Studiet inneheld ikkje obligatorisk praksis."
+[ING3044] "Praksisdelen består av minimum 200 arbeidstimer i virksomheten."
+
+17. [partial] Krav til studieprogresjon Krav om at særskilte emne, og/ eller praksis må vere bestått for at studentane kan gå vidare i studieprogrammet
+
+Y-veg/TRES: ING001 bestått innan 1. september; fysikk (og for Y-veg kommunikasjon og norsk) bestått innan 1. juli. Bacheloroppgåve: sjå emneplan.
+
+Krav for bacheloroppgåva (90 sp bestått innan 1. september) og for ING3044 (80 sp) står berre i emneplanane. Bør også stå i studieplanen.
+
+[study] "For å gå vidare til tredje semester i ingeniørstudiet, må grunnleggjande fysikk vere bestått innan 1. juli ved utgangen av første studieår."
+[study] "Det er særlege vilkår for å få starta på arbeidet med bacheloroppgåva: sjå emneskildringa for bacheloroppgåva."
+[MAS352] "Forkunnskapskrav for bacheloroppgaven er 90 studiepoeng innenfor emnene i studieprogrammet."
+[ING3044] "Bestått 80 sp fra studiet ved oppstart av praksisperioden."
+
+18. [not_found] Krav om politiattest Dersom krav, informasjon om heimel?
+
+Ikkje omtalt
+
+Ingen omtale av politiattest eller skikkavurdering i studieplan eller emneplanar. Dette er ikkje tolka som «nei».
+
+
+
+19. [partial] Arbeidsformer Her skal det også leggast inn omtale av evt. obligatoriske læringsaktivitetar (arbeidskrav) Sjekke om omtale i studieplan og emneplanar samsvarar.
+
+Førelesingar, gruppearbeid, sjølvstudium, problembasert læring, rekne- og laboratorieøvingar. Obligatorisk frammøte på laboratorium, vanlegvis ikkje på førelesing.
+
+ING001 krev 70 % oppmøte på førelesing og ING3059 krev deltaking hos eksterne forelesarar og på bedriftsekskursjon. Det avvik frå «vanlegvis ikkje til førelesing» og bør presiserast. Elles samsvarar omtalen med emneplanane.
+
+[study] "Det er obligatorisk frammøte ved laboratorieøvingar, men vanlegvis ikkje til førelesing."
+[ING001] "Obligatorisk oppmøte i forelesningene (70%)."
+[ING3059] "Krav om deltakelse ved eksterne forelesere og på bedriftsekskursjon"
+
+20. [documented] Vurderingsformer Tableaurapport med bruk av vurderingsformer https://rapport-dv.uhad.no/t/HVL/views/Brukavulikevurderingsformer-studieprogram/HVL-Brukavulikevurderingsformer?%3Aembed=y&%3Aiid=2&%3AisGuestRedirectFromVizportal=y#1
+
+Varierte vurderingsformer: skriftleg skuleeksamen, mappe, munnleg eksamen, prosjekt, heimeeksamen. Arbeidskrav som ikkje tel er forklart.
+
+God og kort omtale. Tableau-rapporten er ikkje brukt i dette utkastet.
+
+[study] "Det er lagt opp til varierte vurderingsformer i dei ulike emna."
+[study] "Detaljert informasjon om vurderingsforma er gitt i emneplanen for kvart enkelt emne."
+
+21. [documented] Internasjonalisering Informasjon om kvar ein kan reise (utvekslingsavtalar) og når i studiet det er mogeleg (kva semester) Informasjon om andre ordningar for internasjonalisering i studieprogrammet ?
+
+Utveksling i 5. semester; 18 partnarar på studietilbodssida; kontakt AFII to semester før utreise
+
+Bra. Utvekslingsløpet (30 sp) har ingen namngitte emne i utdanningsplanen, og det er uklart kva som skjer med MAS317 for utvekslingsstudentar.
+
+[study] "Det er spesielt lagt til rette for studentutveksling i 5. semester."
+[programme] "Utdanninga legg til rette for at du kan ta eit semester ved eit universitet eller ein høgskule i utlandet om du ønsker det."
+[education] "Utveksling 5. semester (søknadsfrist 1. februar)"
+
+22. [partial] Studieprogramansvarleg Kontaktinfo på nettsida
+
+Kontaktar: Helen Sæverud (høgskulelærar), Rune Hjelmeseter (rådgivar)
+
+Ingen er merkt som studieprogramansvarleg. Presiser rolla på nettsida.
+
+[programme] "Helen Sæverud Høgskulelærar Institutt for maskin- og maritime studium"
+
+23. [partial] Emneplanar for alle obligatoriske og valfrie emne Lenke utdanningsplan med alle emne
+
+Utdanningsplan 2026 høst lenkar til 31 emneplanar (tre første-årsløp, felles 2. år, 3. år med valemne/utveksling)
+
+Poengstrukturen er uklar: gruppa «3. studieår obligatoriske emne» er oppgitt til 30 sp, men inneheld 40 sp (MAS317 10, MAS352 20, ING3059 10), og MAS352 står i 5. semester mot sjette i studieplanen. Valemne skal vere 20 sp av emne på 5, 7,5 og 10 sp. Med MAT301 (krav for sivilingeniørmaster) eller ØKB3131 ser det ikkje ut til å vere mogleg å nå nøyaktig 20 sp. ELE218 (obligatorisk), ELE208, MMO5010 og ØKB3131 viser ikkje programmet under «Inngår i», og MMO5010 manglar innhald. Emnetitlar avvik frå utdanningsplanen (t.d. Tilvirking/Tilvirkning).
+
+[education] "Valemne 5. semester Krav: 20 studiepoeng"
+[education] "3. studieår obligatoriske emne Krav: 30 studiepoeng"
+[education] "MAS352 Bacheloroppgåve Semester: 5 20 sp"
+[ELE218] "Elektroingeniør | Haugesund"
+[MMO5010] "Se engelske nettsider for mer informasjon"
+
+24. [partial] Læringsutbytte i emneplanar vs studieplan Finn ein dei overordna lub-ane att i emneplanane (obl. emne)?
+
+Alle 17 overordna utbyte finst att i obligatoriske emne (14 direkte, 3 delvis). Sjå evidensfila.
+
+Formidling på engelsk er berre eksplisitt i ING004 (Y-veg), og kvalitetsstyring berre i MAS162 (ikkje Y-veg). Fleire emneplanar har uferdig utforming av utbyta, t.d. MAS162 og MAS163 utan «Studenten kan», ING3059 med «Kompetanse» i staden for generell kompetanse, og MAS218 der kunnskap og ferdigheiter overlappar. Samordne mot NKR-nivå 6.2.
+
+[MAS162] "Forståelse av sentrale tilvirkningsprosesser, inkludert støping, forming, sveising, skjæring og maskinering (dreiing, fresing, boring og sliping)."
+[MAS163] "Kjenner til symbolbruk i tekniske tegninger."
+[ING3059] "Kompetanse:"
+[MAS218] "kjenner til ulike maskinelementer"
+
+25. [requires_judgement] Vurderingsordningar i emneplanar, jf krav i forskrift om studium og eksamen § 9-2 Er formuleringane i emneplanane i tråd med krava; Individuell prøving skal utgjere minst 50 prosent av vurderingane i det einskilde studieprogrammet. Masteroppgåva blir halden utanfor denne utrekninga. Det skal gå fram av emneplanen kva som er lovleg hjelpemiddel til eksamen. Krav til dei ulike vurderingsformene, sjå tabell i 4.
+
+Hjelpemiddel er oppgitt i alle emneplanar utanom MMO5010. Gruppebasert vurdering: ING100 (100 %), ING303 (70 %), MAS317 (50 %), ELE208 (25 %), MAS352.
+
+Individuell del er ikkje rekna ut (manglar godkjent grunnlag og full løpsdata). MAS162 og MAS163 seier ikkje om mappa er individuell eller i gruppe. Karakterskalaen er formulert ulikt («A - E / F» i MAS301, MAS317 og ING3059, «A-F» elles).
+
+[ING100] "Skriftlig gruppebasert oppgave."
+[ING303] "Del 1: Skriftleg gruppeoppgåve (tel 70% av karakteren)."
+[MAS317] "Del 2: Prosjektoppgave i gruppe, teller 50 % på endelig karakter."
+[MAS352] "Hele gruppen får samme karakter, jf. forskrift om studium og eksamen § 11-17."
+[MAS162] "Mappeeksamen, 100 %"
+[MAS301] "Gradert karakter A - E / F (stryk)."
+
+26. [partial] Obligatoriske læringsaktivitetar jf krav i forskrift §8-4. Kriterium for bruk av obligatoriske læringsaktivitetar Er formuleringane i emneplanane i tråd med krava?
+
+Alle emneplanar utanom MAS163 («Ingen») og MMO5010 har obligatoriske læringsaktivitetar; omfang og gyldigheit varierer.
+
+Gyldigheitstid for godkjende arbeidskrav varierer utan felles regel (2 semester i ING303, 4 i ING162, heile studieløpet i MAS220). MAS218 oppgir ikkje antal innleveringar. Kriteria i forskrift §8-4 er ikkje vurderte (forskrifta er ikkje lagd til grunn).
+
+[ING303] "Godkjende arbeidskrav er gyldige i 2 semester."
+[ING162] "Godkjende innleveringar er gyldige i fire semester."
+[MAS220] "Arbeidskrav er gyldige i hele studieløpet"
+[MAS218] "innleveringer av tegninger"
+[MAS163] "Obligatorisk læringsaktivitet Ingen"
+
+27. [documented] Informasjon om kva ein kan studere vidare og kva ein kan jobbe med?
+
+Fire masterprogram på HVL; arbeid i industri, maritim, energi, rådgjeving m.m.
+
+Bra omtale på studietilbodssida. Studieplanen seier at MAT301 må veljast for sivilingeniørmaster (sjå merknad om valemne under emneplanar).
+
+[programme] "Etter fullført bachelor i maskiningeniør kan du søke deg inn på følgande masterutdanningar på HVL:"
+[programme] "Ein maskiningeniør kan arbeide med maskinutvikling der tekniske løysningar er etterspurd, i industribedrifter"
+[study] "Studentar som planlegg å gå vidare til ei masterutdanning med sivilingeniør-krav, må velje MAT301 Fleirdimensjonal analyse for å dekke kravet om 25 studiepoeng i matematikk i bachelorutdanninga."
+
+28. [documented] Anna omtale Andre ting som er omtalt i studieplanen?
+
+Krav om eigen berbar PC; minimum 40 timar arbeid per veke; Y-veg og TRES; semesteravgift (studietilbodssida).
+
+Bra at PC-krav og arbeidsmengd er med.
+
+[study] "Alle studentar må ha eigen berbar datamaskin med nyare operativsystem."
+[study] "Studenten må rekna med å nytta i snitt minimum 40 timar effektiv arbeidstid per veke på studiet."
+
+29. [requires_judgement] Generell kommentar
+
+Sjå merknader over.
+
+Utkast for kull 2026h, Haugesund (Bergen er ikkje vurdert). Emneplanane viser 2026/27. For 2. og 3. studieår (3.–6. semester) er kullet sitt studieår 2027/28 og 2028/29, så versjonane må stadfestast. Interne reglar var ikkje tilgjengelege, og NKR-samanlikninga er ei dokumentvurdering, ikkje akkreditering. Hovudpunkt: (1) innhaldslista i studieplanen er breiare enn emna, (2) uklar poengstruktur i 3. år og valemne, (3) mange bokmålsplanar og ulik utforming av læringsutbyte og arbeidskrav, (4) Y-veg har fritak for MAS162 og MAS163 utan at studieplanen seier kva som erstattar dei, (5) MMO5010 manglar innhald.
+
+[education] "Utdanningsplan 2026 høst, 180 studiepoeng"
+
+EMNEVIS GJENNOMGANG
+
+ING100
+
+Innføringsemne i 1. semester for alle løp, delt med mange program. Utbyte om ingeniørrolle, historie, informasjonssøk og etikk. Tre gruppeinnleveringar som arbeidskrav, og 100 % skriftleg gruppeoppgåve (bestått/ikkje bestått), så ingen individuell vurdering. Alle hjelpemiddel. Ingen forkunnskapar. Bokmål.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - ordinært løp / Obligatoriske emner Til toppen
+
+ING100 Ingeniørfagleg innføringsemne Semester: 1 5 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - tre-semesterordning med sommerkurs (TRES) / Obligatoriske emner Til toppen
+
+ING100 Ingeniørfagleg innføringsemne Semester: 1 5 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - Y-veg med sommerkurs / Obligatoriske emner Til toppen
+
+ING100 Ingeniørfagleg innføringsemne Semester: 1 5 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+[ING100] "Tre innleveringsoppgaver i gruppe."
+[ING100] "Skriftlig gruppebasert oppgave."
+[ING100] "Alle hjelpemidler er tillatt."
+
+ING202
+
+Python-programmering for ingeniørar, 1. semester. Utbyte dekker programmering og IKT-sikkerheit. Fire obligatoriske innleveringar, 3 timar skuleeksamen, alle trykte hjelpemiddel. Ingen forkunnskapar. Bokmål. Tittel avvik frå utdanningsplanen («ingeniørar»).
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - ordinært løp / Obligatoriske emner Til toppen
+
+ING202 Programmering for ingeniørar Semester: 1 5 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - tre-semesterordning med sommerkurs (TRES) / Obligatoriske emner Til toppen
+
+ING202 Programmering for ingeniørar Semester: 1 5 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - Y-veg med sommerkurs / Obligatoriske emner Til toppen
+
+ING202 Programmering for ingeniørar Semester: 1 5 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+[ING202] "4 obligatoriske innleveringer."
+[ING202] "Skoleeksamen, 3 timer."
+[ING202] "kan identifisere sikkerhets-, sårbarhets-, personvernsaspekter i IKT-systemer"
+
+MAS162
+
+Tilvirking (ordinært løp og TRES, ikkje Y-veg). Dekker støyping, sveising, maskinering, additiv produksjon og QA/SPC. Utbyta er skrivne som substantiv og manglar «studenten kan» i kunnskapsdelen. Laboratorieøvingar med rapport som arbeidskrav. Mappe 100 % (to element), utan informasjon om individuell eller gruppe. Bokmål; tittel «Tilvirkning» mot «Tilvirking» i utdanningsplanen.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - ordinært løp / Obligatoriske emner Til toppen
+
+MAS162 Tilvirking Semester: 1 5 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - tre-semesterordning med sommerkurs (TRES) / Obligatoriske emner Til toppen
+
+MAS162 Tilvirking Semester: 1 5 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+[MAS162] "Godkjent gjennomførte laboratorieøvinger i grupper med rapport"
+[MAS162] "Mappeeksamen, 100 %"
+[MAS162] "Forståelse av sentrale tilvirkningsprosesser, inkludert støping, forming, sveising, skjæring og maskinering (dreiing, fresing, boring og sliping)."
+
+MAS163
+
+Teknisk teikning i 2D (ordinært løp og TRES). Svært korte utbyte (to kunnskapspunkt, eitt ferdigheitspunkt). Ingen obligatoriske læringsaktivitetar. Mappe 100 % med to element; individuell/gruppe ikkje oppgitt. Bokmål; tittel «Teknisk tegning».
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - ordinært løp / Obligatoriske emner Til toppen
+
+MAS163 Teknisk teikning Semester: 1 5 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - tre-semesterordning med sommerkurs (TRES) / Obligatoriske emner Til toppen
+
+MAS163 Teknisk teikning Semester: 1 5 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+[MAS163] "Studenten har grunnleggende kunnskaper om tegning ved anvendelse av 2D-tegningsprogrammer."
+[MAS163] "Obligatorisk læringsaktivitet Ingen"
+[MAS163] "Mappeeksamen, 100 %"
+
+MAT110
+
+Matematikk 1 (10 sp), felles for mange program. Brei oversikt over utbyte, 5 timar skuleeksamen med formelsamling og enkel kalkulator. To innleveringar og to testar som arbeidskrav (test 2 krev 40 % rett). Forkunnskapskrav viser til studiets opptakskrav. Undervisningsspråk «norsk og/eller engelsk avhengig av faglærar». Bokmål.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - ordinært løp / Obligatoriske emner Til toppen
+
+MAT110 Matematikk 1 Semester: 1 10 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - tre-semesterordning med sommerkurs (TRES) / Obligatoriske emner Til toppen
+
+MAT110 Matematikk 1 Semester: 1 10 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - Y-veg med sommerkurs / Obligatoriske emner Til toppen
+
+MAT110 Matematikk 1 Semester: 1 10 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+[MAT110] "To obligatoriske innleveringer må være levert innen oppgitte frister."
+[MAT110] "Skoleksamen, 5 timer."
+[MAT110] "Godkjent formelsamling i matematikk. Godkjent enkel kalkulator."
+
+ING161
+
+Kjemi for ingeniørar, vår. Eige avsnitt for maskin/marin (energiendring i reaksjonar). Arbeidskrav er campus-spesifikke (Haugesund: 2 regneinnleveringar og 2 laboratorieøvingar), gyldige i 4 semester. 3 timar skriftleg eksamen med enkel kalkulator. Bokmål.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - ordinært løp / Obligatoriske emner Til toppen
+
+ING161 Kjemi for ingeniørar Semester: 2 5 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - tre-semesterordning med sommerkurs (TRES) / Obligatoriske emner Til toppen
+
+ING161 Kjemi for ingeniørar Semester: 2 5 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - Y-veg med sommerkurs / Obligatoriske emner Til toppen
+
+ING161 Kjemi for ingeniørar Semester: 2 5 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+[ING161] "Campus Haugesund: 2 obligatoriske regneinnleveringer og 2 obligatoriske laboratorieøvinger."
+[ING161] "Skriftlig skoleeksamen 3 timer."
+
+ING162
+
+Mekanikk for ingeniørar, vår. Utbyta er mest korte og generelle, men dekker analyse og problemløysing. To innleveringar gyldige i fire semester, 3 timar skriftleg eksamen, enkel kalkulator. Tilrådd forkunnskap MAT110. Nynorsk.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - ordinært løp / Obligatoriske emner Til toppen
+
+ING162 Mekanikk for ingeniørar Semester: 2 5 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - tre-semesterordning med sommerkurs (TRES) / Obligatoriske emner Til toppen
+
+ING162 Mekanikk for ingeniørar Semester: 2 5 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - Y-veg med sommerkurs / Obligatoriske emner Til toppen
+
+ING162 Mekanikk for ingeniørar Semester: 2 5 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+[ING162] "To innleveringar må vere godkjende."
+[ING162] "Skriftleg eksamen, 3 timar."
+
+MAS211
+
+Materiallære, vår (10 sp). Utbyte dekker materialeigenskapar, korrosjon og materialval. Arbeidskrav: minst 2 laboratorieøvingar og 5 av 6 individuelle innleveringar. 4 timar skriftleg eksamen, enkel kalkulator. Ferdigheitsutbytte «kjenner til» er eit kunnskapsutbyte. Bokmål.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - ordinært løp / Obligatoriske emner Til toppen
+
+MAS211 Materiallære Semester: 2 10 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - tre-semesterordning med sommerkurs (TRES) / Obligatoriske emner Til toppen
+
+MAS211 Materiallære Semester: 2 10 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - Y-veg med sommerkurs / Obligatoriske emner Til toppen
+
+MAS211 Materiallære Semester: 2 10 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+[MAS211] "Godkjent minst 2 laboratorieøvinger med rapport, gruppevis."
+[MAS211] "Skriftlig skoleeksamen, 4 timer."
+[MAS211] "kan velge et materiale basert på ønskede fysiske og mekaniske egenskaper til det ferdige produkt."
+
+MAT202
+
+Matematikk 2, vår (10 sp), differensiallikningar, rekker og Laplace. Utbyta er få og samla («kan identifisere og løyse problem relatert til delemne»). Fire øvingar som arbeidskrav, 5 timar skuleeksamen, enkel kalkulator. Nynorsk med nokre bokmålsformer.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - ordinært løp / Obligatoriske emner Til toppen
+
+MAT202 Matematikk 2 Semester: 2 10 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - tre-semesterordning med sommerkurs (TRES) / Obligatoriske emner Til toppen
+
+MAT202 Matematikk 2 Semester: 2 10 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - Y-veg med sommerkurs / Obligatoriske emner Til toppen
+
+MAT202 Matematikk 2 Semester: 2 10 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+[MAT202] "Fire obligatoriske øvingar må vere gjennomført til fastsette fristar, og godkjende før eksamen kan gjennomførast."
+[MAT202] "Skoleeksamen, 5 timer."
+
+ING001
+
+Sommarkurs i grunnleggjande matematikk for Y-veg og TRES, 12 forkurspoeng. Obligatorisk oppmøte 70 % på førelesing, som avvik frå studieplanen sitt «vanlegvis ikkje til førelesing». 5 timar skuleeksamen før studiestart; må vere bestått før høstemna, i samsvar med studieplanen. Bokmål.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - tre-semesterordning med sommerkurs (TRES) / Obligatoriske emner Til toppen
+
+ING001 Grunnleggjande matematikk (sommarkurs) Semester: 1 12 fk
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - Y-veg med sommerkurs / Obligatoriske emner Til toppen
+
+ING001 Grunnleggjande matematikk (sommarkurs) Semester: 1 12 fk
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+[ING001] "Obligatorisk oppmøte i forelesningene (70%)."
+[ING001] "Skoleeksamen, 5 timer."
+[ING001] "Forkurspoeng: 12"
+
+ING002
+
+Grunnleggjande fysikk for TRES (0 fk i utdanningsplanen). Emneplanen oppgir ingen poeng (ING003 er identisk og har 5 sp), og innhaldet er samanfallande med ING003. Må vere bestått for å gå til 3. semester, i samsvar med studieplanen. Test og innlevering som arbeidskrav, 4 timar skuleeksamen i januar. Bokmål.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - tre-semesterordning med sommerkurs (TRES) / Obligatoriske emner Til toppen
+
+ING002 Grunnleggjande fysikk Semester: 1 0 fk
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+[ING002] "En test og en innlevering må være godkjent."
+[ING002] "For å kunne gå videre til tredje semester i ingeniørutdanningen, må emnet derfor være bestått."
+
+ING003
+
+Grunnleggjande fysikk for Y-veg med 5 sp, identisk innhald med ING002. Studieplanen seier at oppgraderingskursa ikkje gir studiepoeng, men ING003 har 5 sp og tel i dei 60 sp for Y-veg. Dette bør klårgjerast. Bokmål.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - Y-veg med sommerkurs / Obligatoriske emner Til toppen
+
+ING003 Grunnleggjande fysikk Semester: 1 5 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+[ING003] "Studiepoeng: 5"
+[ING003] "En test og en innlevering må være godkjent"
+[study] "Desse oppgraderingskursa gir ikkje studiepoeng, men eksamen i desse kurs må vere greidd for å holde fram på studiet"
+
+ING004
+
+Kommunikasjon og norsk for Y-veg (haust og vår, 5 sp). Dekker munnleg og skriftleg formidling på norsk og engelsk. To munnlege presentasjonar som arbeidskrav og mappe med fire innleveringar. Nynorsk. Utdanningsplanen set emnet i semester 1, men det går over to semester.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 1. studieår (avhengig av opptaksveg) / 1. studieår maskin - Y-veg med sommerkurs / Obligatoriske emner Til toppen
+
+ING004 Kommunikasjon og norsk Semester: 1 5 sp
+
+Expected 2026/2027; published 2026/2027. Generic URL: cohort version must be confirmed.
+
+[ING004] "Ein munnleg presentasjon på engelsk."
+[ING004] "Mappevurdering som består av fire innleveringar."
+
+MAS117
+
+Termodynamikk (10 sp), 2. studieår. Tydelege utbyte, men skrive som infinitivar utan subjekt. 7 av 10 individuelle, handskrivne innleveringar; 4 timar skuleeksamen med spesifiserte hjelpemiddel. Emneplanen er 2026/27, kullet tek emnet i 2027/28 (stadfest). Bokmål.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 2. studieår maskin / Obligatoriske emner Til toppen
+
+MAS117 Termodynamikk Semester: 3 10 sp
+
+Expected 2027/2028; published 2026/2027. YEAR MISMATCH.
+
+[MAS117] "Totalt må 7 av 10 innleveringer være godkjent."
+[MAS117] "Skriftlig skoleeksamen under tilsyn, 4 klokketimer."
+[MAS117] "Anvende kunnskapen for å optimalisere energibruk"
+
+MAS149
+
+Statikk og fasthetslære (10 sp), 2. studieår. Samansett vurdering: mappe 20 %, midtvegseksamen 40 %, avsluttande eksamen 40 %; alle delar må bestå. Laboratorieøvingar (2 av 2) er arbeidskrav. Berre eitt utbyte under generell kompetanse. Tittel «fasthetslære» mot «fastleikslære» i utdanningsplanen. Emneplan 2026/27 for kull som tek emnet 2027/28. Bokmål.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 2. studieår maskin / Obligatoriske emner Til toppen
+
+MAS149 Statikk og fastleikslære Semester: 3 10 sp
+
+Expected 2027/2028; published 2026/2027. YEAR MISMATCH.
+
+[MAS149] "Del 1) Mappe med 4 hjemmeoppgaver: 20%"
+[MAS149] "Obligatorisk deltagelse på laboratorieøvinger (2 av 2) og laboratorierapporter skal være godkjent."
+[MAS149] "Alle delene må være bestått for å bestå emnet."
+
+MAS220
+
+Grunnleggjande fluidmekanikk (5 sp), 2. studieår. Få, tydelege utbyte. Tre arbeidskrav gyldige i heile studieløpet. 4 timar skriftleg eksamen; tekniske tabellar og alle kalkulatorar tillatne. Nemner «Institutt for maskin- og marinfag». Emneplan 2026/27 for kull som tek emnet 2027/28. Bokmål.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 2. studieår maskin / Obligatoriske emner Til toppen
+
+MAS220 Grunnleggjande fluidmekanikk Semester: 3 5 sp
+
+Expected 2027/2028; published 2026/2027. YEAR MISMATCH.
+
+[MAS220] "Arbeidskrav er gyldige i hele studieløpet"
+[MAS220] "Skriftlig skoleeksamen, 4 timer."
+[MAS220] "Forstå og beskrive krefter som påvirker legemer i fluider"
+
+MAT122
+
+Statistikk for ingeniørar (5 sp), 2. studieår. Utbyte er samla i lange setningar. Tre innleveringar gyldige for alle påfølgjande semester. 3 timar skriftleg eksamen. Emneplan 2026/27 for kull som tek emnet 2027/28. Nynorsk.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 2. studieår maskin / Obligatoriske emner Til toppen
+
+MAT122 Statistikk for ingeniørar Semester: 3 5 sp
+
+Expected 2027/2028; published 2026/2027. YEAR MISMATCH.
+
+[MAT122] "Tre obligatoriske innleveringar. Godkjende obligatoriske innleveringar er gyldige for alle påfølgjande semester."
+[MAT122] "3 timar skriftleg skuleeksamen."
+
+ELE218
+
+Prosessregulering (10 sp), vår 2. år. Modellering, PID-regulering og Python. Omfattande arbeidskrav (3 innleveringar, 2 laboratorieøvingar og prosjekt med rapport og presentasjon). Digital eksamen 4 timar; KI/LLM er forbode. Obligatorisk emne, men emneplanen viser berre «Elektroingeniør | Haugesund» under «Inngår i». Emneplan 2026/27 for kull som tek emnet 2027/28. Bokmål.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 2. studieår maskin / Obligatoriske emner Til toppen
+
+ELE218 Prosessregulering Semester: 4 10 sp
+
+Expected 2027/2028; published 2026/2027. YEAR MISMATCH.
+
+[ELE218] "3 obligatoriske innleveringer"
+[ELE218] "Digital skoleeksamen, 4 timer"
+[ELE218] "Bruk av KI i form av LLM (ChatGPT eller liknende) er ikke tillatt."
+[ELE218] "Elektroingeniør | Haugesund"
+
+ING303
+
+Systemtenking og innovasjon (10 sp), vår i Haugesund. Dekker systemanalyse, økonomi, innovasjon og berekraft. Vurdering: gruppeoppgåve 70 % og individuell berekraftsrapport 30 %, begge må bestå. To arbeidskrav gyldige i 2 semester. Emneplan 2026/27 for kull som tek emnet 2027/28. Nynorsk.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 2. studieår maskin / Obligatoriske emner Til toppen
+
+ING303 Systemtenking og innovasjon for ingeniørar Semester: 4 10 sp
+
+Expected 2027/2028; published 2026/2027. YEAR MISMATCH.
+
+[ING303] "Del 1: Skriftleg gruppeoppgåve (tel 70% av karakteren)."
+[ING303] "Del 2: Individuell berekraftsrapport (tel 30% av karakteren)."
+[ING303] "Godkjende arbeidskrav er gyldige i 2 semester."
+
+MAS218
+
+Maskinkonstruksjon 1 (10 sp), vår 2. år, undervist første gong våren 2028 (stemmer med kullet). Brei dekning av maskinelement, dimensjonering og 3D-CAD. Utbyta er ujamne: «kjenner til ulike maskinelementer» står som ferdigheit og dels dublerer kunnskap. Arbeidskrav utan antal. Eksamen er 100 % skriftleg 4 timar. Forkunnskapskrav viser til MAS142 (gamal kode). Bokmål.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 2. studieår maskin / Obligatoriske emner Til toppen
+
+MAS218 Maskinkonstruksjon 1 Semester: 4 10 sp
+
+Expected 2027/2028; published 2026/2027. YEAR MISMATCH.
+
+[MAS218] "Undervisningssemester: Vår - blir undervist første gang våren 2028"
+[MAS218] "Skriftlig eksamen, 4 timer, teller 100% på endelig karakter,"
+[MAS218] "innleveringer av tegninger"
+[MAS218] "Godkjent obligatoriske læringsaktivitetar i MAS142 Statikk og fasthetslære eller MAS149 Statikk og fasthetslære."
+
+ELE208
+
+Robotmanipulatorar (valemne, 10 sp). Emneplanen manglar undervisnings- og vurderingssemester. Vurdering: semesteroppgåve i gruppe 25 % og individuell eksamen 75 %. Tre øvingar og tre laboratorieøvingar som arbeidskrav. Tilrådde forkunnskapar viser til ELE204/ELE207 som ikkje er i programmet. Emneplanen viser ikkje maskinprogrammet under «Inngår i». Emneplan 2026/27 for kull som tek emnet 2028/29. Nynorsk.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 3. studieår maskin / Valemne heime eller utveksling 5. semester / Valemne 5. semester / Valgfrie emner Til toppen
+
+ELE208 Robotmanipulatorar Semester: 5 10 sp
+
+Expected 2028/2029; published 2026/2027. YEAR MISMATCH.
+
+[ELE208] "Semesteroppgåve i gruppe, tel 25% av endeleg karakter."
+[ELE208] "Individuell skriftleg skuleeksamen, 3 timar, tel 75% av endeleg karakter."
+[ELE208] "3 godkjende øvingsoppgåver."
+
+ING3044
+
+Praksis i teknologistudium (valemne, 10 sp). Minst 200 arbeidstimar, studenten finn praksisplassen sjølv; søknad og avtale er arbeidskrav. 100 % rapport (bestått/ikkje bestått). Krev 80 sp bestått. Emneplan 2026/27 for kull som tek emnet 2028/29. Bokmål/nynorsk blanda.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 3. studieår maskin / Valemne heime eller utveksling 5. semester / Valemne 5. semester / Valgfrie emner Til toppen
+
+ING3044 Praksis i teknologistudium Semester: 5 10 sp
+
+Expected 2028/2029; published 2026/2027. YEAR MISMATCH.
+
+[ING3044] "Praksisdelen består av minimum 200 arbeidstimer i virksomheten."
+[ING3044] "Bestått 80 sp fra studiet ved oppstart av praksisperioden."
+[ING3044] "Oppgåve, teller 100% på endelig karakter."
+
+MAS301
+
+Stålkonstruksjon (valemne, 10 sp). Svært mange utbyte (27 punkt) inkludert rørsystem og SAP2000/ANSYS. Arbeidskrav: undervisning, to testar og to innleveringar. 4 timar skriftleg eksamen. «A - E / F» som karakterskala. Studieplanen listar stålkonstruksjon som programinnhald, men emnet er valfritt. Emneplan 2026/27 for kull som tek emnet 2028/29. Bokmål.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 3. studieår maskin / Valemne heime eller utveksling 5. semester / Valemne 5. semester / Valgfrie emner Til toppen
+
+MAS301 Stålkonstruksjon Semester: 5 10 sp
+
+Expected 2028/2029; published 2026/2027. YEAR MISMATCH.
+
+[MAS301] "Skriftlig eksamen, 4 timer"
+[MAS301] "Gradert karakter A - E / F (stryk)."
+[MAS301] "B. To tester"
+
+MAS315
+
+Maskinkonstruksjon 2 (valemne, 10 sp), nytt emne. Mange og lange utbyte, med sitat frå Pahl og Kant-referansar i innhaldet. Tilrådd forkunnskap «MAS148 Maskinkonstruksjon 1» (gamal kode; no MAS218). 100 % skriftleg eksamen på 3 timar. Emneplan 2026/27 for kull som tek emnet 2028/29. Nynorsk.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 3. studieår maskin / Valemne heime eller utveksling 5. semester / Valemne 5. semester / Valgfrie emner Til toppen
+
+MAS315 Maskinkonstruksjon 2 Semester: 5 10 sp
+
+Expected 2028/2029; published 2026/2027. YEAR MISMATCH.
+
+[MAS315] "Emnet blir undervist første gong hausten 2026."
+[MAS315] "MAS148 Maskinkonstruksjon 1"
+[MAS315] "Skriftleg skuleeksamen, 3 timar, tel 100 % på endeleg karakter"
+
+MAT301
+
+Fleirdimensjonal analyse (valemne, 5 sp). Studieplanen peiker på emnet for sivilingeniørmaster. Undervist på campus i Haugesund om hausten og som sjølvstudium om våren. Ei obligatorisk innlevering, 4 timar eksamen. Emneplan 2026/27 for kull som tek emnet 2028/29. Nynorsk.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 3. studieår maskin / Valemne heime eller utveksling 5. semester / Valemne 5. semester / Valgfrie emner Til toppen
+
+MAT301 Fleirdimensjonal analyse (matematikk 3) Semester: 5 5 sp
+
+Expected 2028/2029; published 2026/2027. YEAR MISMATCH.
+
+[MAT301] "Ei obligatorisk innlevering."
+[MAT301] "Skriftleg eksamen 4 timar."
+[MAT301] "I Haugesund vert emnet undervist på campus i haustsemesteret - emnet er tilgjengeleg som sjølvstudium i vårsemesteret."
+
+MMO5010
+
+Subsea Systems and Operations (valemne, 10 sp) har ingen læringsutbytte, undervisningsform, vurdering eller hjelpemiddel på norsk side («Se engelske nettsider»). Emnet er ikkje knytt til maskinprogrammet under «Inngår i» (kun «Maritime operasjoner»). Det kan derfor ikkje vurderast, og det er det einaste undervassteknologi-emnet i utdanningsplanen.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 3. studieår maskin / Valemne heime eller utveksling 5. semester / Valemne 5. semester / Valgfrie emner Til toppen
+
+MMO5010 Subsea Systems and Operations Semester: 5 10 sp
+
+Expected 2028/2029; published 2026/2027. YEAR MISMATCH.
+
+[MMO5010] "Se engelske nettsider for mer informasjon"
+
+SIK201
+
+Innføring i brannsikkerheit (valemne, 10 sp), nettkurs. Svært mange utbyte (to delar). Tre arbeidskrav (quiz og innleveringar). 30 minutt digital munnleg eksamen, 100 %. Emnet vert ikkje gjennomført med færre enn 10 påmelde. Emneplan 2026/27 for kull som tek emnet 2028/29. Bokmål.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 3. studieår maskin / Valemne heime eller utveksling 5. semester / Valemne 5. semester / Valgfrie emner Til toppen
+
+SIK201 Innføring i branntryggleik Semester: 5 10 sp
+
+Expected 2028/2029; published 2026/2027. YEAR MISMATCH.
+
+[SIK201] "Muntlig eksamen, 30 minutter, teller 100 %"
+[SIK201] "Emnet blir ikke gjennomført hvis det er mindre enn 10 oppmeldte studenter."
+
+MAS317
+
+Modellering og analyse av fornybar energi (10 sp), undervist første gong hausten 2028 (stemmer med kullet). Vurdering: skriftleg eksamen 50 % og gruppeprosjekt 50 %; begge må bestå. Tre arbeidskrav. Karakterskala «A - E / F». Plassering i utdanningsplanen er uklar for utvekslingsstudentar. Bokmål.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 3. studieår maskin / 3. studieår obligatoriske emne / Obligatoriske emner Til toppen
+
+MAS317 Modellering og analyse av fornybar energi Semester: 5 10 sp
+
+Expected 2028/2029; published 2026/2027. YEAR MISMATCH.
+
+[MAS317] "Undervisningssemester: Høst. Undervises første gang høsten 2028."
+[MAS317] "Del 2: Prosjektoppgave i gruppe, teller 50 % på endelig karakter."
+[MAS317] "3 obligatoriske oppgaver godkjent"
+
+MAS352
+
+Bacheloroppgåve (20 sp). Går over haust og vår og vert vurdert om våren, men står som semester 5 i utdanningsplanen. Krev 90 sp bestått innan 1. september. Gruppearbeid med felles karakter; justerande munnleg eksamen. Utbyta dekker forsking/utvikling, kritisk bruk av kjelder, etikk og formidling godt og er best tilpassa NKR 6.2. Arbeidskrav gyldige i eitt semester. Bokmål.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 3. studieår maskin / 3. studieår obligatoriske emne / Obligatoriske emner Til toppen
+
+MAS352 Bacheloroppgåve Semester: 5 20 sp
+
+Expected 2028/2029; published 2026/2027. YEAR MISMATCH.
+
+[MAS352] "Forkunnskapskrav for bacheloroppgaven er 90 studiepoeng innenfor emnene i studieprogrammet."
+[MAS352] "Hele gruppen får samme karakter, jf. forskrift om studium og eksamen § 11-17."
+[MAS352] "kjenner til relevante metoder og arbeidsmåter innen teknologisk forsknings- og utviklingsarbeid"
+
+ING3059
+
+Prosessteknikk (10 sp), 3. år. Dekker pumper, ventilar, varmevekslarar, kompressorar og turbinar. Arbeidskrav inkluderer deltaking ved eksterne forelesarar og bedriftsekskursjon. 100 % skriftleg eksamen på 5 timar; «A - E / F». Utbyta bruker «Kompetanse» i staden for «Generell kompetanse». Emneplan 2026/27 for kull som tek emnet 2028/29. Bokmål.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 3. studieår maskin / 3. studieår obligatoriske emne / Obligatoriske emner Til toppen
+
+ING3059 Prosessteknikk Semester: 6 10 sp
+
+Expected 2028/2029; published 2026/2027. YEAR MISMATCH.
+
+[ING3059] "Krav om deltakelse ved eksterne forelesere og på bedriftsekskursjon"
+[ING3059] "Skriftlig eksamen, 5 timer, teller 100 % på endelig karakter."
+[ING3059] "Kompetanse:"
+
+ØKB3131
+
+Prosjektleiing og styring (valemne, 7,5 sp), Haugesund. Individuell skuleeksamen på 4 timar, 100 %; to arbeidskrav. Utbyta er tydelege. Emnet har 7,5 sp, som gjer 20 sp-kravet for valemne vanskeleg å oppfylle. Emneplanen viser ikkje maskinprogrammet under «Inngår i». Emneplan 2026/27 for kull som tek emnet 2028/29. Bokmål.
+
+Maskiningeniør | Haugesund / Utdanningsplan 2026 høst, 180 studiepoeng / 3. studieår maskin / Valemne heime eller utveksling 5. semester / Valemne 5. semester / Valgfrie emner Til toppen
+
+ØKB3131 Prosjektleiing og styring Semester: 5 7,5 sp
+
+Expected 2028/2029; published 2026/2027. YEAR MISMATCH.
+
+[ØKB3131] "Individuell skoleeksamen,4 timer, teller 100%"
+[ØKB3131] "To obligatoriske læringsaktiviteter som beskrives nærmere i undervisningsplanen"
+[ØKB3131] "Studiepoeng: 7,5"
+
+KOPLING MELLOM LÆRINGSUTBYTE I STUDIEPLAN OG EMNE
+
+direct: har grunnleggjande kunnskap om konstruksjon og/eller produksjon, materialar, termodynamikk, prosessteknikk og kunnskap innan heilskapleg system- og produktutvikling. Kandidaten har kunnskap som medverkar til relevant spesialisering, breidde eller djupne.
+
+Konstruksjon, materialar, termodynamikk, prosess og system er dekt av obligatoriske emne i alle løp. Produksjon (MAS162) er berre obligatorisk i ordinært løp og TRES, ikkje Y-veg, men «og/eller» gjer at utbyte er dekt. Nivå: grunnleggjande.
+
+[MAS218] "har ervervet grunnleggende kunnskap om beregning av maskindeler,"
+[MAS211] "har grunnleggende kunnskaper om fysiske og mekaniske egenskaper og bruk av metalliske materialer som konstruksjonsmateriale."
+[MAS117] "Gjengi termodynamikkens 1. og 2. hovedsetning"
+[ING3059] "Har grunnleggende kunnskaper om problemstillinger rundt rør og rørdeler."
+[ING303] "har forståing for modelleringsteknikkar, kravsanalyse og funksjonelle analysar samt levesyklustankegong."
+
+direct: har grunnleggjande kunnskap i matematikk, naturvitskap og relevante samfunns- og/eller økonomifag og korleis desse blir integrerte i system- og produktutvikling, konstruksjon og produksjon.
+
+Matematikk, naturvitskap og økonomi er dekt av obligatoriske emne. Integrering i system- og produktutvikling er mest eksplisitt i ING303 og MAS218. Nivå: grunnleggjande.
+
+[MAT110] "Studenten skal forstå koblingen mellom noen enkle praktiske problemer og de matematiske begrepene som skal brukes til løsningen av problemene."
+[ING162] "forstår og kan greie ut om grunnleggande prinsipp og omgrep i mekanikk, og kan knytte relevans opp mot ingeniørfag"
+[ING303] "kjenner til økonomiske analyser, kalkylar, rekneskap og ulike selskapsformer."
+[MAS218] "bruke ulike matematiske modeller"
+
+direct: har kunnskap om fagets historie, utvikling og rolla til ingeniøren i samfunnet. Kandidaten har kunnskap om konsekvensar av utvikling og bruk av teknologi.
+
+Dekt av ING100 (1. semester, introduksjon) og ING303. Fagets historie og ingeniørrolla er berre eksplisitt i eitt tidleg emne, utan oppfølging seinare.
+
+[ING100] "har kunnskaper som gir grunnlag for å se teknologi både i historisk og fremtidsrettet og perspektiv."
+[ING100] "viser en grunnleggende forståelse for ingeniørprofesjonen og ingeniørens rolle i samfunn og arbeidsliv."
+[ING303] "har forståing for innovasjonar sin påverknad på samfunnet og miljøet."
+
+direct: kjenner til forskings- og utviklingsarbeid, relevant metodikk og arbeidsmåte innan eige fagfelt.
+
+Eksplisitt berre i bacheloroppgåva (siste semester). Ingen tidlegare obligatoriske emne har forsking og utvikling som utbyte, så progresjonen er svak.
+
+[MAS352] "kjenner til relevante metoder og arbeidsmåter innen teknologisk forsknings- og utviklingsarbeid"
+
+direct: kan oppdatera kunnskapen sin innan fagfeltet, både gjennom informasjonsinnhenting og kontakt med fagmiljø og praksis.
+
+Dekt i bacheloroppgåva. Praksis i ING3044 er valfri og tel ikkje som felles dekning.
+
+[MAS352] "kan oppdatere sine kunnskaper gjennom kontakt med relevante fagmiljøer og praksisfelt"
+
+direct: kan nytta kunnskap i matematikk, fysikk, kjemi og teknologiske emne for å formulera, spesifisera, planleggja og løysa tekniske problem på ein godt grunngjeven og systematisk måte.
+
+Anvending av matematikk, fysikk og kjemi på tekniske problem er dekt i obligatoriske emne. Formulering og spesifisering er mindre eksplisitt (MAS218 prosjektoppgåve).
+
+[ING162] "kan analysere fysiske problemstillingar, velgje riktig løysingsstrategi, samt vurdere svara etter løysing"
+[MAT110] "Studenten skal kunne anvende derivasjon og integrasjon på praktiske problemstillinger."
+[ING161] "har innsikt i hvordan kjemiske kunnskaper og metoder kan brukes til problemløsning i eget fagfelt"
+[MAS149] "Analysere spenningstilstand i enkle konstruksjoner"
+
+direct: kan konstruera, velja material, berekna styrke og skildre produksjonsmetodar for ulike mekaniske system.
+
+Konstruksjon, materialval og styrke er dekt av obligatoriske emne i alle løp. Produksjonsmetodar er breiare i MAS162, som ikkje er obligatorisk for Y-veg.
+
+[MAS218] "velge produksjonsmetode i gitte tilfeller"
+[MAS211] "kan velge et materiale basert på ønskede fysiske og mekaniske egenskaper til det ferdige produkt."
+[MAS149] "Dimensjonere enkle konstruksjoner"
+
+direct: kan nytta kunnskap innan termodynamikk og energifag til å analysera energisystem og energieffektive alternativ.
+
+Dekt i MAS117 og ING3059. Fornybar energi (MAS317) er obligatorisk berre i løpet utan utveksling og vert difor ikkje rekna som felles dekning.
+
+[MAS117] "Anvende kunnskapen for å optimalisere energibruk"
+[MAS117] "Vurdere virkningsgraden av ulike prosesser og innretninger basert på termodynamikkens 1. og 2. hovedsetning"
+[ING3059] "Beregne ytelser fra gassturbiner, kjelsystemer, dampturbiner."
+
+direct: meistrar utviklingsmetodikk, kan nytta fagleg relevant programvare, har grunnleggjande programmeringsferdigheiter og god grunnleggjande digital kompetanse.
+
+Programmering (ING202), simulering (ELE218) og 3D-CAD (MAS218) er dekt i obligatoriske emne. «Meistrar» er eit høgt nivå samanlikna med emna sine meir grunnleggjande utbyte.
+
+[ING202] "kan lage løsninger på mindre, virkelige problemer på en datamaskin med brukerinteraksjon, grafikk (plot, animasjoner) og lagring/lesing av data fra disk"
+[ELE218] "Bruk av PC med teknisk basert programvare og simuleringsverktøy som Python for både kontroll, prosessering, lagring og presentasjon av data er sentralt i kurset."
+[MAS218] "Har kunnskap om avansert bruk av modellering og tegning av maskintekniske løsninger ved bruk av 3D-tegningsprogram"
+
+direct: kan identifisera, planleggja og gjennomføra prosjekt, eksperiment og simuleringar, samt analysera, tolka og bruka framkomne data, både sjølvstendig og i team.
+
+Prosjekt, eksperiment og simulering er dekt av ELE218, MAS352 og ING100 (introduksjon). Progresjon frå introduksjon til sjølvstendig bacheloroppgåve.
+
+[MAS352] "kan planlegge, gjennomføre, dokumentere og formidle resultater fra et prosjektarbeid på en systematisk og vitenskapelig måte"
+[ELE218] "kan innhente, prosessere og presentere numeriske data fra eksperimenter og sammenlikne og analysere disse med data fra teoretisk design og simuleringsverktøy"
+[ING100] "kan anvende kreative ingeniørfaglige metoder i forbindelse med praktisk prosjektarbeid og presentasjon av det."
+
+direct: kan finna, vurdera og utnytta teknisk kunnskap på ein kritisk måte innan området sitt, og presentera dette både munnleg og skriftleg for å kasta lys over ei problemstilling.
+
+Dekt av ING100, ING303 og MAS352 med progresjon frå introduksjon til kritisk bruk av kjelder.
+
+[ING100] "kan identifisere ingeniørfaglige problemstillinger, søke nødvendig informasjon og kvalitetssikre denne som grunnlag for problemløsning."
+[MAS352] "kan innhente, analysere og referere informasjon på en kritisk og reflektert måte"
+[ING303] "kan kommunisera resultat frå analysar, munnleg, skriftleg og visuelt."
+
+partial: kan bidra til nytenking, innovasjon, kvalitetsstyring og entreprenørskap ved utvikling og realisering av berekraftige og samfunnsnyttige produkt, system og/eller løysingar.
+
+Innovasjon, entreprenørskap og berekraft er direkte dekt av ING303. Kvalitetsstyring er berre eksplisitt i MAS162, som ikkje er obligatorisk for Y-veg. Derfor delvis dekking for alle løp.
+
+[ING303] "kan bruka innovasjonsmetodikk i ingeniørprosjekt."
+[ING303] "kan vurdera den økonomiske, miljømessige og sosiale berekrafta i tidlegfaseprosjekt."
+[ING303] "har kunnskap om innovasjon, entreprenørskap, økonomi og teknologiutvikling innan eige fagfelt."
+[MAS162] "Forståelse av prinsipper for kvalitetssikring og kvalitetskontroll (QA/QC)."
+
+partial: har innsikt i miljømessige, helsemessige, samfunnsmessige og økonomiske konsekvensar av produkt og løysingar innanfor fagområdet sitt og kan setja desse i eit etisk perspektiv og eit livsløpsperspektiv.
+
+Miljø, samfunn, økonomi, etikk og livsløp er dekt. Helsemessige konsekvensar er ikkje eksplisitte i obligatoriske emne, og MAS352 krev berre «ein eller fleire» konsekvensar.
+
+[MAS352] "har innsikt i en eller flere av følgende konsekvenser: miljømessige, samfunnsmessige og økonomiske konsekvenser av produkt og løsninger innen sitt fagområde og kan sette disse i et etisk- og livsløpsperspektiv"
+[ING100] "er bevisst miljømessige og etiske konsekvenser av teknologiske produkter og løsninger."
+[ING303] "kan vurdera den økonomiske, miljømessige og sosiale berekrafta i tidlegfaseprosjekt."
+
+direct: kan identifisera sikkerheits-, sårbarheits-, personverns- og datatryggleiksaspekt i produkt og system som nyttar IKT
+
+Direkte dekt i ING202 (nesten ordrett). Berre eitt emne, i 1. semester, og utan oppfølging.
+
+[ING202] "kan identifisere sikkerhets-, sårbarhets-, personvernsaspekter i IKT-systemer"
+[ING202] "kjenner til viktige kilder til sårbarheter i IKT-systemer"
+
+partial: kan bidra i formidling av ingeniørfagleg kunnskap til ulike målgrupper både skriftleg og munnleg på norsk og engelsk, og kan bidra til å synleggjera meininga med og konsekvensar på grunn av teknologien.
+
+Munnleg og skriftleg formidling er dekt, men engelsk er berre eksplisitt i ING004 (Y-veg). For ordinært løp og TRES er engelsk formidling ikkje sikra i obligatoriske emne.
+
+[MAS352] "kan omsette sine kunnskaper og ferdigheter i praktiske løsninger og sannferdig presentere resultater skriftlig og muntlig"
+[ING100] "kan dele sine kunnskaper og erfaringer med andre, både skriftlig og muntlig og kan samarbeide i gruppe."
+[ING004] "uttrykke seg skriftleg formelt korrekt, på norsk og engelsk, i ulike funksjonelle tekstar som kan vere aktuelle for ein ingeniør"
+
+direct: kan reflektera over eiga fagleg utøving, òg i team og i ein tverrfagleg samanheng, og kan tilpassa denne til det aktuelle arbeidstilhøvet.
+
+Dekt (nesten ordrett) i ING303 og MAS352 og delvis i MAS149.
+
+[ING303] "kan reflektera over eiga fagleg utøving, også i team og i ein tverrfagleg samanheng, og kan tilpassa denne til den aktuelle arbeidssituasjonen."
+[MAS352] "kan reflektere over egen faglig utøvelse og kan arbeide både selvstendig og i team med planlegging og gjennomføring av et ingeniørfaglig prosjekt"
+[MAS149] "Reflektere over egen faglig utøvelse"
+
+direct: kan bidra til utvikling av god praksis gjennom å delta i faglege diskusjonar innanfor fagområdet og dela kunnskapane og erfaringane sine med andre.
+
+Dekt i bacheloroppgåva (ordrett) og indirekte i MAS218. Elles lite eksplisitt i tidlegare emne.
+
+[MAS352] "kan bidra til utvikling av god praksis gjennom å delta i faglige diskusjoner innen fagområdet og kan dele sine kunnskaper og erfaringer med andre"
+[MAS218] "gjennomføre utviklingsmøter og presentere og argumentere for valgt løsning"
+
+KJELDEREGISTER
+
+[programme] ok: https://www.hvl.no/studier/studieprogram/maskiningenior-haugesund/
+
+Henta: 2026-12-08T09:14:01.346475+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/maskiningenior-haugesund/
+
+[study] ok: https://www.hvl.no/studier/studieprogram/maskiningenior-haugesund/2026h/studieplan/
+
+Henta: 2026-12-08T09:14:02.165644+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/maskiningenior-haugesund/2026h/studieplan/
+
+[education] ok: https://www.hvl.no/studier/studieprogram/maskiningenior-haugesund/2026h/utdanningsplan/
+
+Henta: 2026-12-08T09:14:02.559335+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/maskiningenior-haugesund/2026h/utdanningsplan/
+
+[nkr] ok: https://www.nokut.no/norsk-utdanning/nasjonalt-kvalifikasjonsrammeverk-for-livslang-laring/nivaa-i-kvalifikasjonsrammeverket/
+
+Henta: 2026-12-08T09:14:03.152951+00:00
+
+Faktisk URL: https://www.nokut.no/norsk-utdanning/nasjonalt-kvalifikasjonsrammeverk-for-livslang-laring/nivaa-i-kvalifikasjonsrammeverket/
+
+[ING100] ok: https://www.hvl.no/studier/studieprogram/emne/ING100
+
+Henta: 2026-12-08T09:14:03.565070+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/ING100
+
+[ING202] ok: https://www.hvl.no/studier/studieprogram/emne/ING202
+
+Henta: 2026-12-08T09:14:03.979614+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/ING202
+
+[MAS162] ok: https://www.hvl.no/studier/studieprogram/emne/MAS162
+
+Henta: 2026-12-08T09:14:04.379038+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/MAS162
+
+[MAS163] ok: https://www.hvl.no/studier/studieprogram/emne/MAS163
+
+Henta: 2026-12-08T09:14:04.771060+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/MAS163
+
+[MAT110] ok: https://www.hvl.no/studier/studieprogram/emne/MAT110
+
+Henta: 2026-12-08T09:14:05.233116+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/MAT110
+
+[ING161] ok: https://www.hvl.no/studier/studieprogram/emne/ING161
+
+Henta: 2026-12-08T09:14:05.849774+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/ING161
+
+[ING162] ok: https://www.hvl.no/studier/studieprogram/emne/ING162
+
+Henta: 2026-12-08T09:14:06.320244+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/ING162
+
+[MAS211] ok: https://www.hvl.no/studier/studieprogram/emne/MAS211
+
+Henta: 2026-12-08T09:14:06.842012+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/MAS211
+
+[MAT202] ok: https://www.hvl.no/studier/studieprogram/emne/MAT202
+
+Henta: 2026-12-08T09:14:07.308233+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/MAT202
+
+[ING001] ok: https://www.hvl.no/studier/studieprogram/emne/ING001
+
+Henta: 2026-12-08T09:14:07.823545+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/ING001
+
+[ING002] ok: https://www.hvl.no/studier/studieprogram/emne/ING002
+
+Henta: 2026-12-08T09:14:08.320510+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/ING002
+
+[ING003] ok: https://www.hvl.no/studier/studieprogram/emne/ING003
+
+Henta: 2026-12-08T09:14:08.772346+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/ING003
+
+[ING004] ok: https://www.hvl.no/studier/studieprogram/emne/ING004
+
+Henta: 2026-12-08T09:14:09.210074+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/ING004
+
+[MAS117] ok: https://www.hvl.no/studier/studieprogram/emne/MAS117
+
+Henta: 2026-12-08T09:14:09.667118+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/MAS117
+
+[MAS149] ok: https://www.hvl.no/studier/studieprogram/emne/MAS149
+
+Henta: 2026-12-08T09:14:10.117791+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/MAS149
+
+[MAS220] ok: https://www.hvl.no/studier/studieprogram/emne/MAS220
+
+Henta: 2026-12-08T09:14:10.579149+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/MAS220
+
+[MAT122] ok: https://www.hvl.no/studier/studieprogram/emne/MAT122
+
+Henta: 2026-12-08T09:14:11.029953+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/MAT122
+
+[ELE218] ok: https://www.hvl.no/studier/studieprogram/emne/ELE218
+
+Henta: 2026-12-08T09:14:11.435145+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/ELE218
+
+[ING303] ok: https://www.hvl.no/studier/studieprogram/emne/ING303
+
+Henta: 2026-12-08T09:14:11.875252+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/ING303
+
+[MAS218] ok: https://www.hvl.no/studier/studieprogram/emne/MAS218
+
+Henta: 2026-12-08T09:14:12.314865+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/MAS218
+
+[ELE208] ok: https://www.hvl.no/studier/studieprogram/emne/ELE208
+
+Henta: 2026-12-08T09:14:12.706337+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/ELE208
+
+[ING3044] ok: https://www.hvl.no/studier/studieprogram/emne/ING3044
+
+Henta: 2026-12-08T09:14:13.129213+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/ING3044
+
+[MAS301] ok: https://www.hvl.no/studier/studieprogram/emne/MAS301
+
+Henta: 2026-12-08T09:14:13.686646+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/MAS301
+
+[MAS315] ok: https://www.hvl.no/studier/studieprogram/emne/MAS315
+
+Henta: 2026-12-08T09:14:14.291665+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/MAS315
+
+[MAT301] ok: https://www.hvl.no/studier/studieprogram/emne/MAT301
+
+Henta: 2026-12-08T09:14:14.834587+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/MAT301
+
+[MMO5010] ok: https://www.hvl.no/studier/studieprogram/emne/MMO5010
+
+Henta: 2026-12-08T09:14:15.257784+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/MMO5010
+
+[ØKB3131] ok: https://www.hvl.no/studier/studieprogram/emne/ØKB3131
+
+Henta: 2026-12-08T09:14:15.814238+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/%C3%98KB3131
+
+[SIK201] ok: https://www.hvl.no/studier/studieprogram/emne/SIK201
+
+Henta: 2026-12-08T09:14:16.420972+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/SIK201
+
+[MAS317] ok: https://www.hvl.no/studier/studieprogram/emne/MAS317
+
+Henta: 2026-12-08T09:14:17.095394+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/MAS317
+
+[MAS352] ok: https://www.hvl.no/studier/studieprogram/emne/MAS352
+
+Henta: 2026-12-08T09:14:17.719223+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/MAS352
+
+[ING3059] ok: https://www.hvl.no/studier/studieprogram/emne/ING3059
+
+Henta: 2026-12-08T09:14:18.285417+00:00
+
+Faktisk URL: https://www.hvl.no/studier/studieprogram/emne/ING3059

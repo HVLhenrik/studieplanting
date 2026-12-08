@@ -1,0 +1,82 @@
+ING002 Grunnleggende fysikk
+Emneplan for studieåret 2026/2027
+Tidlegare studieår
+-
+Studiested: Haugesund, Førde og Bergen
+-
+Undervisningssemester: Høst
+-
+Undervisningsspråk: Norsk
+-
+Vurderingssemester: Høst (januar)
+-
+Emneansvarlig:
+Bergen: Kyrre Skjerdal
+Førde: Camilla Fluge Bortheim
+Haugesund: Jabir Ali Ouassou
+-
+Ordinær eksamen
+Skoleeksamen
+08.01.2027
+kl. 09:00
+Les mer om eksamen ved HVL
+Du finner detaljert informasjon om eksamen i Studentweb, inkl. ny eksamen (kont)
+Pensum-/litteraturliste
+Inngår i:
+-
+Branningeniør
+-
+Elektroingeniør | Bergen
+-
+Elektroingeniør | Førde
+-
+Elektroingeniør | Førde | deltid
+-
+Elektroingeniør | Haugesund
+-
+Kjemiingeniør
+-
+Maskiningeniør | Haugesund
+Innhold og oppbygning
+Kurset inneholder:
+- Kinematikk, dynamikk og statikk i en og to dimensjoner.
+- Mekanisk energi og arbeid.
+- Bevegelsesmengde
+- Svingninger.
+- Væskestatikk
+- Termofysikk og varmelære
+- Elektrisitetslære
+Bruk av programmering og modellering inngår i flere av kursets temaer.
+Læringsutbytte
+Kunnskap
+- Studenten har kunnskap om fysiske tema som er grunnleggende for teknologiske fag.
+- Studenten kjenner til fagets sentrale metoder, og kan definere og forklare de viktigste begrepene fra mekanikk, termofysikk og elektrisitetslære.
+- Studenten kjenner til energibegrepet og energianvendelser i moderne samfunn, og kan bruke det i fysiske problemstillinger.
+- Studenten har kunnskap om hvilke krav som stilles til forsøk.
+Ferdigheter
+- Studenten kan regne på kraft og bevegelse i to dimensjoner og på termofysiske problemstillinger.
+- Studenten kan regne med størrelser og enheter i SI systemet, og behersker omregning mellom enheter.
+- Studenten kan tegne koblingsskjema og gjøre beregninger på enkle elektriske kretser.
+- Studenten kan identifisere variabler som forekommer i idealiserte modeller med fysiske størrelser i virkeligheten.
+- Studenten kan gjennomføre forsøksarbeid på en kvalifisert og sikker måte, gjøre målinger, tolke resultatene og skrive rapport.
+Generell kompetanse
+- Studenten kan gjøre greie for prinsipper for naturvitenskapelig tenking.
+- Studenten kan kommunisere med andre om realfaglige problemstillinger ved å benytte seg av fysiske begreper og størrelser.
+- Studenten forstår sammenhengen mellom fysikk og kjemi, og teknologiske anvendelser.
+- Studenten forstår fysikkfagets ambisjoner om å lage kvantitative modeller av naturens fenomener.
+Krav til forkunnskaper
+Ingen
+Anbefalte forkunnskaper
+Grunnleggende matematikk eller tilsvarende.
+Undervisnings- og læringsformer
+Ulike aktiviteter, som forelesninger og øvingstimer.
+Emnet undervises i høstsemesteret, og eksamen avholdes tidig i vårsemesteret. Studenter som ikke består denne eksamenen, får mulighet til å avlegge ny eksamen i samme semester.
+Emnet er et opptakskrav til ingeniørutdanningen. For å kunne gå videre til tredje semester i ingeniørutdanningen, må emnet derfor være bestått.
+Obligatorisk læringsaktivitet
+En test og en innlevering må være godkjent.
+Vurderingsform
+Skoleksamen, 4 timer. Eksamen gjennomføres tidlig på vårsemesteret.
+Gradert bokstavkarakter, A-F.
+Hjelpemidler ved eksamen
+Godkjente formelsamlinger i matematikk og fysikk. Godkjent enkel kalkulator.
+Mer om hjelpemidler

@@ -1,0 +1,169 @@
+Geologi og geofare
+Fleire utdanningsplaner
+-
+Studiestart 2026h
+-
+Studiestart 2025h
+-
+Studiestart 2024h
+-
+Studiestart 2023h
+-
+Studiestart 2022h
+-
+Studiestart 2021h
+-
+Studiestart 2020h
+-
+Studiestart 2019h
+-
+Studiestart 2018h
+-
+Studiestart 2017h
+-
+Studiestart 2016h
+-
+Studiestart 2014h
+Utdanningsplan 2026 høst, 180 studiepoeng
+Oversikt
+Emnekombinasjon
+Krav
+Fellesemne
+160
+Valfag
+Samlet krav:
+180
+Fellesemne
+Krav: 160 studiepoeng
+Obligatoriske emner
+Til toppen
+-
+GE406
+Geologi grunnkurs
+Semester: 1
+10 sp
+-
+GE413
+Kartlære og GIS
+Semester: 1
+10 sp
+-
+MA414
+Matematikk naturfag
+Semester: 1
+10 sp
+-
+FY400
+Innføring i fysikk
+Semester: 2
+10 sp
+-
+GE408
+Mineralogi og petrografi
+Semester: 2
+10 sp
+-
+GE436
+Sedimentologi
+Semester: 2
+10 sp
+-
+GE407
+Anvendt geofysikk
+Semester: 3
+10 sp
+-
+GE414
+Strukturgeologi og tektonikk
+Semester: 3
+10 sp
+-
+GE486
+Glasialgeologi
+Semester: 3
+10 sp
+-
+GE481
+Ingeniørgeologi, geoteknikk og overvaking av ustabile fjellsider
+Semester: 4
+10 sp
+-
+GE483
+Climate Change
+Semester: 4
+10 sp
+-
+GE484
+Geofare og skredkartlegging
+Semester: 4
+10 sp
+-
+GE482
+Hydrogeologi
+Semester: 5
+10 sp
+-
+GE491
+Bacheloroppgåve i geologi
+Semester: 6
+20 sp
+Valgfrie emner
+Til toppen
+-
+ME420
+Statistikk
+Semester: 5
+10 sp
+-
+PL413
+Miljø- og forvaltningsrett
+Semester: 5
+10 sp
+Valfag
+Arealplanlegging
+Krav: 20 studiepoeng
+Obligatoriske emner
+Til toppen
+-
+PL417
+Arealplanlegging
+Semester: 5
+10 sp
+-
+PL418
+Reguleringsplanlegging
+Semester: 6
+10 sp
+Snøskred og arealplanlegging
+Krav: 20 studiepoeng
+Obligatoriske emner
+Til toppen
+-
+PL433
+Innføring i arealplanlegging
+Semester: 5
+10 sp
+-
+GE448
+Snø og snøskred
+Semester: 6
+10 sp
+Snøskred og programmering
+Krav: 20 studiepoeng
+Obligatoriske emner
+Til toppen
+-
+ING202
+Programmering for ingeniørar
+Semester: 5
+5 sp
+-
+ING301
+Datateknologi og vidaregåande programmering for ingeniørar
+Semester: 6
+5 sp
+-
+PL433
+Innføring i arealplanlegging
+Semester: 6
+10 sp

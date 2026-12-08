@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="no" class="no-js">
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Niv&#229;a i kvalifikasjonsrammeverket | Nokut</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link href="/norsk-utdanning/nasjonalt-kvalifikasjonsrammeverk-for-livslang-laring/nivaa-i-kvalifikasjonsrammeverket/" rel="canonical" />
+
+
+
+
+<meta property="og:site_name" content="Nokut" />
+
+<meta property="og:url" content="https://www.nokut.no/norsk-utdanning/nasjonalt-kvalifikasjonsrammeverk-for-livslang-laring/nivaa-i-kvalifikasjonsrammeverket/" />
+
+<meta property="og:title" content="Nivåa i kvalifikasjonsrammeverket" />
+
+
+
+
+<meta name="twitter:card" content="summary" />
+
+<meta name="twitter:site" content="Nokut" />
+
+
+<meta name="twitter:title" content="Nivåa i kvalifikasjonsrammeverket" />
+
+
+
+
+
+<meta name="twitter:player:width" content="0" />
+
+<meta name="twitter:player:height" content="0" />
+
+
+    <link rel="shortcut icon" href="/Static/Img/favicon.ico">
+    <link rel="apple-touch-icon" href="/Static/Img/apple-touch-icon.png">
+    <link rel="icon" href="/Static/Img/touch-icon.png">
+
+    
+<link rel='stylesheet' type='text/css' data-f-resource='EPiServerForms.css' href='/WebResource.axd?d=s-f6ie6T4Qaxga0Un_qm8xQ0aShcPpiG74V7zyV36zizkFuc6bJbu9GOtq_cmZorA_kXdTKeZR1cWFFC-ndtRUbkDIWPKztjbV0IUviqm42ujuaq6wpoCpDk7vuPN68Qlmz4Pjx1zCsIMryclaUDsKZ7AydNOOsXzPEdiNes9XA1&t=636651840040000000' />
+
+<script type="text/javascript">
+var epi = epi||{}; epi.EPiServer = epi.EPiServer||{}; epi.EPiServer.Forms = epi.EPiServer.Forms||{};
+epi.EPiServer.Forms.InjectFormOwnJQuery = true;epi.EPiServer.Forms.OriginalJQuery = typeof jQuery !== 'undefined' ? jQuery : undefined;
+</script>
+<script type="text/javascript" src="/WebResource.axd?d=rQapnFTl_pgMjn3yGS-nPjKhCV9XBmBTA5kQds4p6N1lGw9d5fHYky9GsAH7Z20zoGljCF6WsiccWa-M0zVDEbroVrOGuBB6r4DDAWzAe0Owi9wVfrR8pWP6_RGvDyvoY03KrTCI3ITjdmoPcm16Rn4amfncwJ9EjRhfd72s3WY1&t=636651840040000000"></script>
+<script type="text/javascript">
+/* 
+This EPiServerForms_prerequisite.js TEMPLATE will be compiled with serverside values and injected into ViewMode page
+We reuse the existed global var epi from EPiServer CMS, if any. It will init/grab the epi object, and init epi.EPiServer.Forms object
+*/
+
+// (by default) Forms's jQuery will be injected right before this file. From now on, we refer Forms own jQuery as $$epiforms.
+// after this code, the object $ and jQuery will revert back to its original meaning in original library (Alloy jQuery or other lib).
+
+// Our clients' sites may include their own Jquery version (e.g. a higher version for some special functionalities), which leads to unexpected conflicts with ours.
+// To avoid this, we use jQuery.noConflict()  to set up $$epiforms as an allias for our jquery and then, revert Jquery allias to clients' by using 
+// epi.EPiServer.Forms.OriginalJQuery whose value is set up as Jquery at the beginning in FormBlockController.
+// This also allows us to extend our own Jquery's functionalities without causing further conflicts. 
+
+var $$epiforms = epi.EPiServer.Forms.InjectFormOwnJQuery ? jQuery.noConflict() : jQuery;
+jQuery = epi.EPiServer.Forms.OriginalJQuery;
+delete epi.EPiServer.Forms.OriginalJQuery;
+(function () {    
+    $$epiforms.extend(true, epi.EPiServer, {
+        CurrentPageLink: '4792',
+        CurrentPageLanguage: 'no',
+        Forms : {
+            Utils: {}, Data: {}, Extension: {}, Validation: {}, Navigation: {},
+            $: $$epiforms,  // save our own link to our own jQuery
+            ThrottleTimeout: 500,  // miliseconds
+            ExternalScriptSources: [],
+            ExternalCssSources: [],
+            UploadExtensionBlackList: 'asp,aspx,asa,ashx,asmx,bat,chm,class,cmd,com,config,dll,exe,hta,htr,htw,jse,json,lnk,mda,mdb,msc,msh,pif,printer,ps1,ps2,reg,rem,scf,scr,sct,shtm,shtml,soap,stm,svc,url,vb,vbe,vbs,vsix,ws,wsc,wsf,wsh,xamlx,htm,html,js,jar',
+            Messages: {"viewMode":{"malformStepConfiguration":"Feil utformet FormStep-konfigurasjon. Enkelte trinn er knyttet til sider, mens andre trinn ikke er knyttet til sider, eller de er knyttet til innhold uten offentlig URL.","commonValidationFail":"Denne elementverdien er ugyldig."},"fileUpload":{"overFileSize":"Størrelsen på opplastet fil må være mindre enn {0} MB.","invalidFileType":"Det opplastede filformatet er ikke tillatt eller støttet.","postedFile":"(Forrige postede fil – {0})"}},
+            LocalizedResources: {"contenttypescomponent":{"title":"Skjemaelementer","description":"Vis alle innholdstyper i Episerver Forms"},"formscomponent":{"title":"Skjemaer","description":"Håndter skjemaer for nettstedet","command":{"create":{"label":"Nytt skjema"},"viewdata":{"label":"Innsendinger av skjema"}},"messages":{"nocontent":"Denne mappen inneholder ingen skjemaer."}},"formdataview":{"name":"Innsendinger av skjema","description":"Vis innsendte skjemaer","heading":"Innsendinger av skjema","begindate":"Fra dato","enddate":"Til dato","search":"Søk","nodata":"Finner ingen data","export":"Eksporter som …","exportasxml":"XML","exportasxmldesc":"Eksporter skjemadata i XML-format","exportascsv":"CSV","exportascsvdesc":"Eksporter skjemadata i CSV-format","exportasjson":"JSON","exportasjsondesc":"Eksporter skjemadata i JSON-format","finalizedonly":"Kun fullført","deleteselecteditems":"Slett","deleteconfirmation":"Vil du slette valgte elementer?","nopostid":"Fant ingen post-ID for sletting.","couldnotgetassociateform":"Kunne ikke hente tilknyttet skjema.","deletesuccessful":"Postdata er slettet.","accessdenied":"Du har ikke tillatelse til å vise disse dataene.","submittime":"Tid","submituser":"Av bruker","hostedpage":"Innsendt fra","finalizedsubmission":"Fullført"},"formscontentarea":{"emptyactions":{"actions":{"createnewformselement":"bla gjennom"},"template":"Du kan slippe skjemaelementer her, eller {createnewformselement}.","templatewithoutcreate":"Du kan slippe innhold her."}},"fieldselector":{"title":"Velg avhengig felt"},"submissionactors":{"episerver.forms.implementation.actors.callwebhookaftersubmissionactor":{"displayname":"Utløs webhook etter at skjema er sendt inn"},"episerver.forms.implementation.actors.sendemailaftersubmissionactor":{"displayname":"Send e-post etter at skjema er sendt inn"}},"validators":{"episerver.forms.implementation.validation.requiredvalidator":{"displayname":"Påkrevd","message":"Dette feltet er påkrevd."},"episerver.forms.implementation.validation.regularexpressionvalidator":{"displayname":"Vanlig uttrykk","message":"Dette feltet skal ha formatet «{0}»."},"episerver.forms.implementation.validation.captchavalidator":{"displayname":"Captcha","message":"Skriv inn tegnene du ser i bildet."},"episerver.forms.implementation.validation.allowedextensionsvalidator":{"displayname":"Tillatte utvidelser","message":"Det opplastede filformatet er ikke tillatt eller støttet.","allowedextensionsmessage":"Det opplastede filformatet er ikke tillatt eller støttet. Filformatet skal være: {0}."},"episerver.forms.implementation.validation.maxfilesizevalidator":{"displayname":"Maksimal filstørrelse","message":"Størrelsen på opplastet fil må være mindre enn {0} MB."},"episerver.forms.implementation.validation.emailvalidator":{"displayname":"E-post","message":"Skriv inn en gyldig e-postadresse."},"episerver.forms.implementation.validation.urlvalidator":{"displayname":"URL-adresse","message":"Skriv inn en gyldig URL."},"episerver.forms.implementation.validation.dateddmmyyyyvalidator":{"displayname":"Dato (DD/MM/ÅÅÅÅ)","message":"Skriv inn en dato på formatet DD/MM/ÅÅÅÅ."},"episerver.forms.implementation.validation.datemmddyyyyvalidator":{"displayname":"Dato (MM/DD/ÅÅÅÅ)","message":"Skriv inn en dato på formatet MM/DD/ÅÅÅÅ."},"episerver.forms.implementation.validation.dateyyyymmddvalidator":{"displayname":"Dato (ÅÅÅÅ-MM-DD)","message":"Skriv inn en dato på formatet ÅÅÅÅ-MM-DD."},"episerver.forms.implementation.validation.numericvalidator":{"displayname":"Numerisk","message":"Skriv inn et gyldig tall."},"episerver.forms.implementation.validation.integervalidator":{"displayname":"Heltall","message":"Skriv inn et gyldig heltall."},"episerver.forms.implementation.validation.positiveintegervalidator":{"displayname":"Positivt heltall","message":"Skriv inn et positivt heltall."},"elementselfvalidator":{"unexpectedvalueisnotaccepted":"Uventet verdi godtas ikke."}},"visitordatasources":{"episerver.forms.implementation.visitordata.ipaddressvisitordatasource":{"displayname":"IP-adresse"},"episerver.forms.implementation.visitordata.geovisitordatasource":{"displayname":"Geo","properties":{"city":"By","country_code":"Landskode","country_name":"Navn på land","ip":"IP","latitude":"Breddegrad","longitude":"Lengdegrad","metro_code":"Metrokode","region_code":"Områdekode","region_name":"Områdenavn","time_zone":"Tidssone","zip_code":"Postnummer"}},"episerver.forms.implementation.visitordata.profilevisitordatasource":{"displayname":"Profil","properties":{"address":"Adresse","zipcode":"Postnummer","locality":"Plassering","email":"E-post","firstname":"Fornavn","lastname":"Etternavn","language":"Språk","country":"Land","company":"Firma","title":"Tittel"}},"episerver.forms.implementation.visitordata.useragentvisitordatasource":{"displayname":"Brukeragent","properties":{"ismobiledevice":"Er mobil","useragent":"Brukeragent"}},"episerver.forms.implementation.visitordata.visitorgroupvisitordatasource":{"displayname":"Gjestegrupper","properties":{"id":"ID","name":"Navn"}}},"messages":{"fileupload":{"overfilesize":"Størrelsen på opplastet fil må være mindre enn {0} MB.","invalidfiletype":"Det opplastede filformatet er ikke tillatt eller støttet.","postedfile":"(Forrige postede fil – {0})"},"formsubmission":{"outdatedforminit":"Økten for visning av skjemaet har utløpt. Last inn siden på nytt for å fortsette.","requirelogin":"Du må være pålogget for å kunne sende inn skjemaet.","denymultisubmit":"Du har allerede sendt inn dette skjemaet.","submitsuccess":"Sendt inn.","validationfailformat":"Feil under validering av feltet «{0}»: {1}","thereisnoformguid":"FEIL under innsending av data: fant ingen Guid for skjema.","couldnotgetform":"FEIL under innsending av data: fant ingen skjema med ID = {0}.","submitcancelled":"TEKNISK INFORMASJON: Innsendingen er avbrutt. Årsak: "}},"dependcondition":{"notapplicable":"Ikke aktuell","matchregularexpression":"Samsvar med vanlig uttrykk","equals":"Er lik","notequals":"Er ikke lik","contains":"Inneholder","notcontains":"Inneholder ikke"},"imagechoiceitems":{"emptyactions":{"actions":{"createnewitem":"Opprett en kobling til et bilde"},"template":"Slipp bildet her.<br/>Du kan også {createnewitem}."},"menutooltip":"Vis meny"},"editview":{"notconfigured":"Ikke konfigurert enda","insertplaceholder":"Sett inn plassholder","selectanitem":"Velg et element","externalsystems":"Feltmapping, eksternt system","connecteddatasource":"Koble til datakilde","createemailtemplate":"Opprett e-postmal","editemailtemplate":"Rediger e-postmal","addwebhook":"Legg til webhook","editwebhook":"Rediger webhook","selectpage":"Velg side","usemanualinput":"Bruk manuell innmating","errorconditionalstepcannotcontainrequiredelement":"Dette skjematrinnet skal ikke være avhengig av andre elementer siden det inneholder obligatorisk element [{0}].","cannotbuildformmodel":"Kan ikke lage skjemaet. Du kan ikke bruke FormContainerBlock som en egenskap. Du kan kun gjengi et skjema i et ContentArea."},"viewmode":{"stepnavigation":{"previous":"Forrige trinn","next":"Neste trinn","page":"Trinn"},"untitled":"Uten tittel","selection":{"selectanoption":"-- Velg et alternativ --","selectoptions":"-- Velg alternativer --"},"reset":"Nullstill skjema","submit":"Send","refreshcaptcha":"Last inn captcha på nytt","captchalabel":"Ordbekreftelse","malformstepconfigruation":"Feil utformet FormStep-konfigurasjon. Enkelte trinn er knyttet til sider, mens andre trinn ikke er knyttet til sider, eller de er knyttet til innhold uten offentlig URL.","commonvalidationfail":"Denne elementverdien er ugyldig.","readonlymode":"Skrivebeskyttet modus. Innsendt data lagres ikke."},"contentediting":{"optionitem":{"caption":"Valg","value":"Verdi","checked":"Kontrolleres som standard","containsinvalidcharacter":"Komma (,) er ikke tillatt."},"emailtemplateactor":{"fromemail":"Fra","fromemaildescription":"E-postadresse å sende fra","toemails":"Til","toemailsdescription":"E-postadresse å sende til, eller navnet på et skjemafelt som inneholder e-postadressen (for bekreftelses-eposter)","subject":"Emne","subjectdescription":"Emnefelt for e-posten. Du kan bruke #FIELDNAME# for å sette inn verdier fra skjemaet.","body":"Melding","bodydescription":"Innholdet i e-posten. Du kan sette inn verdier fra skjemaet ved hjelp av #FIELDNAME#, eller vise en oppsummering av skjemafeltene ved hjelp av #SUMMARY."},"webhookactor":{"url":"Webhook-URL","urldescription":"Webhook-URL å sende datapayload til (http- eller https-protokoll).","jsonformat":"POST-data i JSON-format"},"validation":{"greaterthanequaltoerrorformat":"{0} må være >= verdien av {1}.","lessthanequaltoerrorformat":"{0} må være <= verdien av {1}.","inrangeerrorformat":"«{0}» er ikke en gyldig verdi for {1}. Det er bare tall som er tillatt, og {1} må være i området til verdien av [{2}–{3}].","stepinrangeerrorformat":"{0} må være >= 1, og <= verdien av {2}–{1}.","positiveinteger":"Det er kun tillatt med positive tall."}}}
+        }
+    });
+})();
+
+</script>
+
+
+    <link rel="stylesheet" type="text/css" media="screen" href="/Static/Css/bundled_screen_6EACB0CF3B680FFF13912E81BC02B9BD.css" />
+
+    <link rel="stylesheet" type="text/css" media="print" href="/Static/Css/bundled_print_9A47E64203DEB67A505534885BE83A29.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,700;0,800;1,400;1,700;1,800&display=swap" rel="stylesheet">
+
+    <script src="/Static/Js/modernizr-custom.js"></script>
+    <!--[if lt IE 9]>
+        <script src="/Static/Js/respond.min.js"></script>
+    <![endif]-->
+
+    
+        <!-- Matomo -->
+        <script>
+          var _paq = window._paq = window._paq || [];
+          /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+          _paq.push(['trackPageView']);
+          _paq.push(['enableLinkTracking']);
+          (function() {
+            var u="https://matomo.nokut.no/";
+            _paq.push(['setTrackerUrl', u+'matomo.php']);
+            _paq.push(['setSiteId', '1']);
+            var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+            g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+          })();
+        </script>
+        <!-- End Matomo Code -->
+</head>
+<body>    
+    <a href="#main" class="sr-only sr-only-focusable hidden-print" accesskey="s">Til hovedinnhold</a>
+
+    
+    <svg style="position: absolute; width: 0; height: 0;" width="0" height="0" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+        <symbol id="icon-arrow-down" viewBox="0 0 16 16">
+            <title>arrow-down</title>
+            <path class="path1" d="M0 4.275c0-0.238 0.060-0.475 0.237-0.654 0.356-0.297 0.95-0.297 1.307 0l6.472 6.473 6.471-6.473c0.356-0.355 0.891-0.355 1.247 0 0.355 0.357 0.355 0.891 0 1.248l-7.718 7.777-7.779-7.718c-0.177-0.178-0.237-0.416-0.237-0.653z"></path>
+        </symbol>
+        <symbol id="icon-arrow-right" viewBox="0 0 16 16">
+            <title>arrow-right</title>
+            <path class="path1" d="M4.248 16c-0.236 0-0.475-0.059-0.652-0.238-0.355-0.355-0.355-0.889 0-1.244l6.465-6.467-6.465-6.524c-0.297-0.355-0.297-0.949 0-1.305 0.355-0.297 0.949-0.297 1.305 0l7.771 7.77-7.772 7.77c-0.177 0.179-0.414 0.238-0.652 0.238z"></path>
+        </symbol>
+        <symbol id="icon-arrow-right-external" viewBox="0 0 16 16">
+            <title>arrow-right-external</title>
+            <path class="path1" d="M9.586 0.17c-0.227-0.227-0.566-0.227-0.793 0s-0.227 0.566 0 0.793l3.438 3.438c-3.928-0.151-6.686 0.529-8.387 2.116-2.418 2.229-2.418 5.78-2.418 9.483h1.134c0-3.477 0-6.726 2.040-8.652 1.512-1.397 4.080-2.002 7.859-1.813l-3.666 3.664c-0.227 0.227-0.227 0.566 0 0.793 0.113 0.114 0.266 0.151 0.416 0.151s0.303-0.037 0.416-0.151l4.949-4.949-4.988-4.873z"></path>
+        </symbol>
+        <symbol id="icon-arrow-up" viewBox="0 0 16 16">
+            <title>arrow-up</title>
+            <path class="path1" d="M16 11.726c0 0.237-0.059 0.475-0.238 0.653-0.356 0.355-0.891 0.355-1.247 0l-6.53-6.531-6.471 6.531c-0.356 0.355-0.891 0.355-1.247 0s-0.356-0.891 0-1.247l7.718-7.777 7.777 7.777c0.179 0.179 0.238 0.356 0.238 0.594z"></path>
+        </symbol>
+        <symbol id="icon-bs" viewBox="0 0 16 16">
+            <title>bs</title>
+            <path class="path1" d="M4.102 8.365h-1.141c-0.050 0-0.050 0-0.050 0.049v1.35c0 0.054 0 0.054 0.050 0.054h1.141c0.521 0 0.831-0.259 0.831-0.727s-0.311-0.726-0.831-0.726z"></path>
+            <path class="path2" d="M7.066 9.662c0 0.363 0.207 0.57 0.566 0.57 0.266 0 0.469-0.102 0.734-0.414l-0.733-0.882c-0.41 0.257-0.567 0.517-0.567 0.726z"></path>
+            <path class="path3" d="M2.961 7.584h1.094c0.469 0 0.779-0.258 0.779-0.675s-0.311-0.676-0.779-0.676h-1.094c-0.050 0-0.050 0-0.050 0.055l0.050 1.296c-0.050-0.053 0 0 0 0z"></path>
+            <path class="path4" d="M8.156 7.792c0-0.208-0.156-0.365-0.414-0.365-0.265 0-0.421 0.156-0.421 0.365 0 0.155 0.108 0.26 0.367 0.573 0.414-0.261 0.468-0.417 0.468-0.573z"></path>
+            <path class="path5" d="M0 3.064v9.871h16v-9.871h-16zM4 10.545h-1.922c-0.055 0-0.102-0.053-0.102-0.053v-4.986c0-0.053 0.047-0.053 0.102-0.053h2.023c1.142 0 1.719 0.521 1.719 1.35 0 0.572-0.313 0.883-0.625 1.093v0c0.313 0.102 0.728 0.518 0.728 1.141-0.056 1.039-0.728 1.508-1.923 1.508zM9.399 10.492c0 0.053 0 0.053-0.048 0.053h-0.156c-0.206 0-0.313-0.053-0.469-0.258l-0.156-0.156c-0.313 0.312-0.625 0.467-0.984 0.467-0.625 0-0.985-0.366-0.985-0.884 0-0.365 0.204-0.677 0.721-1.091-0.311-0.414-0.466-0.57-0.466-0.831 0-0.417 0.367-0.728 0.833-0.728 0.522 0 0.835 0.311 0.835 0.728 0 0.311-0.156 0.518-0.68 0.883l0.68 0.83 0.359-0.414c0 0 0.051-0.055 0.051 0l0.211 0.156c0.051 0 0.051 0.050 0 0.050l-0.418 0.521 0.156 0.207c0.051 0.105 0.106 0.105 0.206 0.105h0.263c0.048 0 0.048 0 0.048 0.050v0.312zM11.945 10.648c-0.779 0-1.557-0.312-1.969-0.673-0.055-0.055-0.055-0.055 0-0.104l0.516-0.521c0.052-0.052 0.109-0.052 0.109 0 0.359 0.259 0.875 0.521 1.453 0.521 0.624 0 1.034-0.311 1.034-0.728 0-0.363-0.255-0.622-0.987-0.729l-0.313-0.049c-1.032-0.156-1.656-0.625-1.656-1.457 0-0.934 0.723-1.559 1.813-1.559 0.677 0 1.354 0.209 1.766 0.521 0.056 0.050 0.056 0.050 0 0.104l-0.359 0.57c-0.052 0.053-0.052 0.053-0.107 0-0.41-0.258-0.83-0.414-1.299-0.414-0.566 0-0.828 0.258-0.828 0.672 0 0.367 0.262 0.572 0.984 0.678l0.313 0.050c1.042 0.155 1.609 0.623 1.609 1.456-0.001 0.989-0.724 1.662-2.079 1.662z"></path>
+        </symbol>
+        <symbol id="icon-check" viewBox="0 0 16 16">
+            <title>check</title>
+            <path class="path1" d="M5.743 13.859l-5.444-5.443c-0.397-0.399-0.397-0.997 0-1.395 0.398-0.398 0.996-0.398 1.395 0l4.050 4.050 8.563-8.632c0.399-0.398 0.996-0.398 1.396 0 0.397 0.399 0.397 0.996 0 1.395l-9.96 10.025z"></path>
+        </symbol>
+        <symbol id="icon-circle" viewBox="0 0 16 16">
+            <title>circle</title>
+            <path class="path1" d="M16 8c0 4.418-3.582 8-8 8s-8-3.582-8-8c0-4.418 3.582-8 8-8s8 3.582 8 8z"></path>
+        </symbol>
+        <symbol id="icon-close" viewBox="0 0 16 16">
+            <title>close</title>
+            <path class="path1" d="M13.777 0l-5.777 5.688-5.688-5.688-2.312 2.311 5.777 5.689-5.777 5.688 2.312 2.312 5.688-5.689 5.777 5.689 2.223-2.312-5.688-5.688 5.688-5.689z"></path>
+        </symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 16 16">
+            <title>linkedin</title>
+            <path class="path1" d="M16 9.715v5.942h-3.429v-5.485c0-1.372-0.457-2.4-1.714-2.4-0.914 0-1.485 0.686-1.714 1.258-0.115 0.227-0.115 0.571-0.115 0.798v5.715h-3.428c0 0 0.114-9.371 0-10.286h3.428v1.486c0.457-0.686 1.257-1.6 2.972-1.6 2.286-0.114 4 1.372 4 4.572zM1.943 0.343c-1.257 0-1.943 0.686-1.943 1.829 0 1.028 0.686 1.828 1.829 1.828v0c1.257 0 1.942-0.8 1.942-1.828 0.115-1.143-0.571-1.829-1.828-1.829zM0.229 15.657h3.428v-10.286h-3.428v10.286z"></path>
+        </symbol>
+        <symbol id="icon-plus" viewBox="0 0 16 16">
+            <title>plus</title>
+            <path class="path1" d="M16 6.667h-6.667v-6.667h-2.666v6.667h-6.667v2.667h6.667v6.666h2.666v-6.666h6.667z"></path>
+        </symbol>
+        <symbol id="icon-search" viewBox="0 0 16 16">
+            <title>search</title>
+            <path class="path1" d="M10.491 1.794c-2.392-2.392-6.306-2.392-8.697 0s-2.392 6.307 0 8.698c2.174 2.174 5.436 2.392 7.9 0.725l4.784 4.783 1.522-1.521-4.784-4.784c1.595-2.392 1.378-5.726-0.725-7.901zM8.896 8.97c-1.521 1.522-4.059 1.522-5.653 0s-1.521-4.059 0-5.653c1.522-1.595 4.060-1.522 5.653 0 1.595 1.594 1.595 4.13 0 5.653z"></path>
+        </symbol>
+        <symbol id="icon-twitter" viewBox="0 0 16 16">
+            <title>twitter</title>
+            <path class="path1" d="M14.187 8.219c-0.106 0.641-0.533 1.388-0.96 2.134-1.173 1.493-2.56 2.347-4.267 2.88h-0.107c-1.706 0.427-3.413 0.427-5.227-0.106-1.493-0.534-2.666-1.494-3.626-2.774 0.96 0.747 1.813 1.066 2.56 1.066v0c1.28 0.107 2.347-0.319 3.307-1.173v0-0.106c-0.533 0-0.853-0.107-1.067-0.533-0.106-0.214 0-0.428 0.214-0.641 0.106-0.107 0.213-0.213 0.426-0.32-0.96 0-1.6-0.319-1.92-0.96 0.32-0.319 0.64-0.427 1.066-0.427v0c-1.066-0.32-1.706-0.853-1.813-1.6 0.213 0 0.533 0 0.853 0v0c-0.853-0.533-1.386-1.174-1.279-2.026 0.747 0.213 1.6 0.533 2.347 0.96 0.747 0.319 1.28 0.64 1.813 0.96 0.426 0.32 0.853 0.533 1.066 0.96v0l0.107-0.107c0.213-0.854 0.533-1.601 1.067-2.454v0c0.32-0.319 0.533-0.64 0.853-0.96 0.213-0.213 0.32-0.319 0.533-0.426 0.107 0 0 0.213-0.213 0.426 0.533-0.319 0.96-0.533 1.28-0.533 0.106 0.107-0.107 0.32-0.427 0.533 0.32-0.106 0.64-0.213 0.96-0.213 0.213 0 0.213 0.106 0.213 0.213-0.106 0.214-0.533 0.32-1.28 0.534v0 0c0.854-0.107 1.494 0.213 2.134 0.746 0 0 0 0 0.107 0 0.747 0.64 1.067 1.493 1.173 2.24 0.64 0.213 1.28 0.213 1.92 0-0.213 0.533-0.747 0.746-1.707 0.854v0 0c0.854 0.213 1.494 0.213 1.707 0.107v0c-0.32 0.533-0.853 0.853-1.813 0.746z"></path>
+        </symbol>
+    </defs>
+</svg>
+<header id="header">
+    <div class="container">
+        <a href="/" class="logo">
+            <img src="/Static/Img/nokut-logo.svg" alt="Nokut logo">
+        </a>
+
+        <nav class="header-lang-nav">
+            <button type="button" data-target="#headerLangNav" data-toggle="collapse" class="collapsed">
+                Select language
+                <i class="icon icon-angle-down"></i>
+            </button>
+            <ul id="headerLangNav" class="collapse">
+                    <li>
+                        <a href="/en/norwegian-education/the-norwegian-qualifications-framework-for-lifelong-learning/beskrivelser-av-laringsutbytte-for-nivaene-i-nkr/">English</a>
+                    </li>
+                    <li class="selected">
+                        <a href="/norsk-utdanning/nasjonalt-kvalifikasjonsrammeverk-for-livslang-laring/nivaa-i-kvalifikasjonsrammeverket/">Norsk</a>
+                    </li>
+            </ul>
+        </nav>
+
+        <div class="header-tools">
+            <button type="button" class="header-search-toggle-btn">
+                S&#248;k
+                <i class="icon icon-search"></i>
+            </button>
+
+            <form class="header-search" action="/search/">
+                <label for="headerSearch" class="sr-only">
+                    S&#248;k p&#229; nettsiden
+                </label>
+                <div class="custom-search-input">
+                    <input type="search" id="headerSearch" name="q" class="form-control" placeholder="S&#248;k p&#229; nettsiden" />
+                    <button type="submit">
+                        <i class="icon icon-search"></i>
+                        <span class="sr-only">S&#248;k</span>
+                    </button>
+                </div>
+            </form>
+
+            <button type="button" class="toggle-menu-btn">
+                Meny
+                <span class="icon icon-bars"></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+
+<div id="menu">
+    <div class="container">
+        <button type="button" class="toggle-menu-btn">
+            Lukk
+            <span class="icon icon-close"></span>
+        </button>
+        <div class="row">
+            <div class="col-md-8 col-lg-6">
+                <nav class="menu-global-nav" id="menuGlobalNav">
+                        <div class="panel">
+                            <h2 class="collapsed" data-toggle="collapse" data-target="#menuGlobalNavLinks_1" data-parent="#menuGlobalNav">
+                                H&#248;gare utdanning
+                                <i class="icon icon-angle-down"></i>
+                            </h2>
+                            <ul id="menuGlobalNavLinks_1" class="panel-collapse collapse">
+                                    <li>
+                                        <a href="/hogare-utdanning/akkreditering--hogare-utdanning/">Akkreditering – h&#248;gare utdanning</a>
+                                    </li>
+                                    <li>
+                                        <a href="/hogare-utdanning/soknadsskjema/">S&#248;knadsskjema</a>
+                                    </li>
+                                    <li>
+                                        <a href="/hogare-utdanning/rettleiingar-og-skjema/">Rettleiingar og skjema</a>
+                                    </li>
+                                    <li>
+                                        <a href="/hogare-utdanning/kvalitetsomrader-for-studieprogram-i-hoyere-utdanning/">Kvalitetsomr&#229;der for studieprogram i h&#248;yere utdanning</a>
+                                    </li>
+                                    <li>
+                                        <a href="/hogare-utdanning/klagerett/">Klagerett</a>
+                                    </li>
+                                    <li>
+                                        <a href="/hogare-utdanning/akkrediterte-studietilbod/">Akkrediterte studietilbod</a>
+                                    </li>
+                                    <li>
+                                        <a href="/hogare-utdanning/akkrediterte-institusjonar/">Institusjonar innan h&#248;gare utdanning</a>
+                                    </li>
+                                    <li>
+                                        <a href="/hogare-utdanning/a-melde-bekymring-for-kvalitet-i-hoyere-utdanning/">&#197; melde bekymring for kvalitet i h&#248;yere utdanning</a>
+                                    </li>
+                                    <li>
+                                        <a href="/hogare-utdanning/sakkunnige--studietilbod-pa-bachelor--og-mastergradniva/">Sakkunnige – studietilbod p&#229; bachelor- og mastergradniv&#229;</a>
+                                    </li>
+                                    <li>
+                                        <a href="/hogare-utdanning/sakkunnige--studietilbod-pa-ph.d.-niva/">Sakkunnige – studietilbod p&#229; ph.d.-niv&#229;</a>
+                                    </li>
+                                    <li>
+                                        <a href="/hogare-utdanning/kontakt-oss/">Kontakt oss</a>
+                                    </li>
+                            </ul>
+                        </div>                  
+                        <div class="panel">
+                            <h2 class="collapsed" data-toggle="collapse" data-target="#menuGlobalNavLinks_2" data-parent="#menuGlobalNav">
+                                Fagskule | H&#248;gare yrkesfagleg utdanning
+                                <i class="icon icon-angle-down"></i>
+                            </h2>
+                            <ul id="menuGlobalNavLinks_2" class="panel-collapse collapse">
+                                    <li>
+                                        <a href="/fagskule--hogare-yrkesfagleg-utdanning/akkreditering--hogare-yrkesfagleg-utdanning/">Akkreditering – h&#248;gare yrkesfagleg utdanning</a>
+                                    </li>
+                                    <li>
+                                        <a href="/fagskule--hogare-yrkesfagleg-utdanning/endringsmeldinger/">Melde om endringer i fagskoleutdanninger</a>
+                                    </li>
+                                    <li>
+                                        <a href="/fagskule--hogare-yrkesfagleg-utdanning/nokuts-soknadsskjema/">NOKUTs s&#248;knadsskjema</a>
+                                    </li>
+                                    <li>
+                                        <a href="/fagskule--hogare-yrkesfagleg-utdanning/regelverk-for-fagskoler/">Regelverk for fagskoler</a>
+                                    </li>
+                                    <li>
+                                        <a href="/fagskule--hogare-yrkesfagleg-utdanning/veiledninger/">Veiledninger</a>
+                                    </li>
+                                    <li>
+                                        <a href="/fagskule--hogare-yrkesfagleg-utdanning/kvalitetsomrader-for-hoyere-yrkesfaglig-utdanning/">Kvalitetsomr&#229;der for h&#248;yere yrkesfaglig utdanning</a>
+                                    </li>
+                                    <li>
+                                        <a href="/fagskule--hogare-yrkesfagleg-utdanning/ofte-stilte-sporsmal--fagskole/">Ofte stilte sp&#248;rsm&#229;l – fagskole (studenter)</a>
+                                    </li>
+                                    <li>
+                                        <a href="/fagskule--hogare-yrkesfagleg-utdanning/ofte-stilte-sporsmal/">Ofte stilte sp&#248;rsm&#229;l – fagskole</a>
+                                    </li>
+                                    <li>
+                                        <a href="/fagskule--hogare-yrkesfagleg-utdanning/akkrediterte-fagskuletilbod/">Akkrediterte fagskuletilbod</a>
+                                    </li>
+                                    <li>
+                                        <a href="/fagskule--hogare-yrkesfagleg-utdanning/akkrediterte-fagomrade/">Akkrediterte fagomr&#229;de</a>
+                                    </li>
+                                    <li>
+                                        <a href="/fagskule--hogare-yrkesfagleg-utdanning/a-melde-bekymring-for-kvalitet-i-fagskoleutdanning/">&#197; melde bekymring for kvalitet i fagskoleutdanning</a>
+                                    </li>
+                                    <li>
+                                        <a href="/fagskule--hogare-yrkesfagleg-utdanning/klagerett/">Klagerett</a>
+                                    </li>
+                                    <li>
+                                        <a href="/fagskule--hogare-yrkesfagleg-utdanning/kontakt-oss/">Kontakt oss</a>
+                                    </li>
+                            </ul>
+                        </div>                  
+                        <div class="panel">
+                            <h2 class="collapsed" data-toggle="collapse" data-target="#menuGlobalNavLinks_3" data-parent="#menuGlobalNav">
+                                Om norsk utdanning
+                                <i class="icon icon-angle-down"></i>
+                            </h2>
+                            <ul id="menuGlobalNavLinks_3" class="panel-collapse collapse">
+                                    <li>
+                                        <a href="/norsk-utdanning/generelt-om-norsk-utdanning/">Generelt om norsk utdanning</a>
+                                    </li>
+                                    <li>
+                                        <a href="/norsk-utdanning/nasjonalt-kvalifikasjonsrammeverk-for-livslang-laring/">Nasjonalt kvalifikasjonsrammeverk for livslang l&#230;ring</a>
+                                    </li>
+                                    <li>
+                                        <a href="/norsk-utdanning/lover-og-forskrifter/">Lover og forskrifter</a>
+                                    </li>
+                            </ul>
+                        </div>                  
+                        <div class="panel">
+                            <h2 class="collapsed" data-toggle="collapse" data-target="#menuGlobalNavLinks_4" data-parent="#menuGlobalNav">
+                                Publikasjoner og kunnskap
+                                <i class="icon icon-angle-down"></i>
+                            </h2>
+                            <ul id="menuGlobalNavLinks_4" class="panel-collapse collapse">
+                                    <li>
+                                        <a href="/publikasjoner-og-kunnskap/akkreditering-og-tilsyn--fagskule/">Akkreditering og tilsyn – fagskule</a>
+                                    </li>
+                                    <li>
+                                        <a href="/publikasjoner-og-kunnskap/akkreditering-og-tilsyn--hoyere-utdanning/">Akkreditering og tilsyn – h&#248;yere utdanning</a>
+                                    </li>
+                                    <li>
+                                        <a href="/publikasjoner-og-kunnskap/andre-evalueringar/">Andre evalueringar</a>
+                                    </li>
+                                    <li>
+                                        <a href="/publikasjoner-og-kunnskap/eksterne-evalueringerrapporter/">Eksterne evalueringer/rapporter</a>
+                                    </li>
+                                    <li>
+                                        <a href="/publikasjoner-og-kunnskap/evalueringar/">Evalueringar – kvalitet i utdanningar</a>
+                                    </li>
+                                    <li>
+                                        <a href="/publikasjoner-og-kunnskap/kvalitetsoppsummeringer--hoyere-utdanning/">Kvalitetsoppsummeringer – h&#248;yere utdanning</a>
+                                    </li>
+                                    <li>
+                                        <a href="/publikasjoner-og-kunnskap/kvalitetsoppsummeringer--hoyere-yrkesfaglig-utdanning/">Kvalitetsoppsummeringer – h&#248;yere yrkesfaglig utdanning</a>
+                                    </li>
+                                    <li>
+                                        <a href="/publikasjoner-og-kunnskap/nasjonal-deleksamen/">Nasjonal deleksamen</a>
+                                    </li>
+                                    <li>
+                                        <a href="/publikasjoner-og-kunnskap/nokkeltal-fra-nokuts-verksemd/">N&#248;kkeltal fr&#229; NOKUTs verksemd</a>
+                                    </li>
+                                    <li>
+                                        <a href="/publikasjoner-og-kunnskap/presentasjonar-fra-konferansar-og-seminar/">Presentasjonar fr&#229; konferansar og seminar</a>
+                                    </li>
+                                    <li>
+                                        <a href="/publikasjoner-og-kunnskap/studentsamskipnadar/">Studentsamskipnadar – tilsyn</a>
+                                    </li>
+                                    <li>
+                                        <a href="/publikasjoner-og-kunnskap/tematiske-analyser--hoyere-utdanning/">Tematiske analyser – h&#248;yere utdanning</a>
+                                    </li>
+                                    <li>
+                                        <a href="/publikasjoner-og-kunnskap/tildelingsbrev-arsrapportar-og-revisjonsberetning/">Tildelingsbrev, &#229;rsrapportar og revisjonsberetning</a>
+                                    </li>
+                                    <li>
+                                        <a href="/publikasjoner-og-kunnskap/utgreiingar-og-analysar/">Utgreiingar og analysar</a>
+                                    </li>
+                            </ul>
+                        </div>                  
+                        <div class="panel">
+                            <h2 class="collapsed" data-toggle="collapse" data-target="#menuGlobalNavLinks_5" data-parent="#menuGlobalNav">
+                                Utdanningskvalitet
+                                <i class="icon icon-angle-down"></i>
+                            </h2>
+                            <ul id="menuGlobalNavLinks_5" class="panel-collapse collapse">
+                                    <li>
+                                        <a href="/utdanningskvalitet/institusjonane-sitt-ansvar-for-utdanningskvalitet/">Institusjonane sitt ansvar for utdanningskvalitet</a>
+                                    </li>
+                                    <li>
+                                        <a href="/utdanningskvalitet/nokut-akkrediterer-og-forer-tilsyn/">NOKUT akkrediterer og f&#248;rer tilsyn</a>
+                                    </li>
+                                    <li>
+                                        <a href="/utdanningskvalitet/evalueringer-av-utdanningskvalitet-i-studieprogram/">Evalueringer av utdanningskvalitet i studieprogram</a>
+                                    </li>
+                                    <li>
+                                        <a href="/utdanningskvalitet/nokut-stimulerer-til-kvalitetsutvikling/">NOKUT stimulerer til kvalitetsutvikling</a>
+                                    </li>
+                                    <li>
+                                        <a href="/utdanningskvalitet/nasjonal-deleksamen/">Nasjonal eksamen</a>
+                                    </li>
+                                    <li>
+                                        <a href="/utdanningskvalitet/prosjekter-i-nokut/">Prosjekter i NOKUT</a>
+                                    </li>
+                                    <li>
+                                        <a href="/utdanningskvalitet/nokut-podden/">NOKUT-podden</a>
+                                    </li>
+                                    <li>
+                                        <a href="/utdanningskvalitet/nokut-portalen/">NOKUT-portalen</a>
+                                    </li>
+                                    <li>
+                                        <a href="/utdanningskvalitet/internasjonalt-samarbeid/">Internasjonalt samarbeid (ENQA, EU-prosjekter, Diploma Supplement)</a>
+                                    </li>
+                                    <li>
+                                        <a href="/utdanningskvalitet/a-melde-bekymring-for-kvalitet-i-utdanning/">&#197; melde bekymring for kvalitet i utdanning</a>
+                                    </li>
+                            </ul>
+                        </div>                  
+                        <div class="panel">
+                            <h2 class="collapsed" data-toggle="collapse" data-target="#menuGlobalNavLinks_6" data-parent="#menuGlobalNav">
+                                &#216;konomi og administrasjon
+                                <i class="icon icon-angle-down"></i>
+                            </h2>
+                            <ul id="menuGlobalNavLinks_6" class="panel-collapse collapse">
+                                    <li>
+                                        <a href="/okonomi-og-administrasjon/krav-til-virksomhetenes-administrasjon-og-okonomiforvaltning/">Krav til virksomhetenes administrasjon og &#248;konomiforvaltning</a>
+                                    </li>
+                                    <li>
+                                        <a href="/okonomi-og-administrasjon/nokuts-tilsyn-med-private-institusjoner/">NOKUTs tilsyn med private institusjoner</a>
+                                    </li>
+                            </ul>
+                        </div>                  
+                </nav>
+
+                <nav class="menu-util-nav">
+                    <ul>
+                            <li>
+                                <a href="/om-nokut/">Om NOKUT</a>
+                            </li>
+                            <li>
+                                <a href="/om-nokut/kontakt-oss/">Kontakt oss</a>
+                            </li>
+                    </ul>
+                </nav>
+
+                <nav class="menu-lang-nav">
+                    <button data-target="#menuLangNav" data-toggle="collapse" class="collapsed">
+                        Select language
+                        <i class="icon icon-angle-down"></i>
+                    </button>
+                    <ul id="menuLangNav" class="collapse">
+                            <li>
+                                <a href="/en/norwegian-education/the-norwegian-qualifications-framework-for-lifelong-learning/beskrivelser-av-laringsutbytte-for-nivaene-i-nkr/">English</a>
+                            </li>
+                            <li class="selected">
+                                <a href="/norsk-utdanning/nasjonalt-kvalifikasjonsrammeverk-for-livslang-laring/nivaa-i-kvalifikasjonsrammeverket/">Norsk</a>
+                            </li>
+                    </ul>
+                </nav>
+
+                <form class="menu-search" action="/search/">
+                    <label for="menuSearch" class="sr-only">
+                        S&#248;k p&#229; nettsiden
+                    </label>
+                    <div class="custom-search-input">
+                        <input type="search" id="menuSearch" name="q" class="form-control" placeholder="S&#248;k p&#229; nettsiden" />
+                        <button type="submit">
+                            <i class="icon icon-search"></i>
+                            <span class="sr-only">S&#248;k</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    <main id="main" class="">
+            <div class="container">
+        <nav class="breadcrumb-nav">
+            <ol class="breadcrumb">
+                    <li>
+                            <a href="/">Start</a>
+                    </li>
+                    <li>
+                            <a href="/norsk-utdanning/">Om norsk utdanning</a>
+                    </li>
+                    <li>
+                            <a href="/norsk-utdanning/nasjonalt-kvalifikasjonsrammeverk-for-livslang-laring/">Nasjonalt kvalifikasjonsrammeverk for livslang l&#230;ring</a>
+                    </li>
+                    <li>
+Niv&#229;a i kvalifikasjonsrammeverket                    </li>
+            </ol>
+        </nav>
+
+
+
+        <article class="main-content ">
+
+            <div class="row">
+                <div class="col-md-8">
+                    <h1>Nivåa i kvalifikasjonsrammeverket</h1>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-8">
+
+                    <p class="lead">Det norske kvalifikasjonsrammeverket har sju nivå (nivå 2–8). Kvart nivå i NKR har tilhøyrande standardar for læringsutbyteskildringar som vi kallar nivåskildringar eller deskriptorar og som bestemmer nivået på læringsutbyte. Ved opprettinga av NKR blei dei viktigaste kvalifikasjonane frå det formelle utdanningssystemet plassert direkte inn i kvalifikasjonsrammeverket. Her kan du lese meir om nivåinndelinga og nivåskildringane.</p>
+
+                    <h2><a id="inndeling"></a>Nivåinndelinga</h2>
+<p>I det norske kvalifikasjonsrammeverket er det sju nivå (2–8). Grunnskulen er i dag den lågaste kvalifikasjonen og er innplassert på nivå 2. Det høgaste kvalifikasjonsnivået er nivå 8, der ein i dag finn doktorgrad (ph.d. og dr.philos) og kunstnarisk utviklingsprogram. I Noreg er det ikkje innplassert kvalifikasjonar på nivå 1, og d</p>
+<p>et eksisterer difor heller ikkje nivåskildringar på dette nivået.</p>
+<p>Dei ulike nivåa i kvalifikasjonsrammeverket skal representere ein progresjon. Det betyr at nivåa skal vise ein aukande grad av kompleksitet i læringsutbytet, og at dei byggjer på kvarandre. Det betyr likevel ikkje at det er naudsynt å fullføre ein kvalifikasjon på eitt nivå for å kunne gå vidare til ein kvalifikasjon på neste nivå. Det betyr heller ikkje at ein har rett til opptak til ein kvalifikasjon på neste nivå etter eit fullført læringsløp. Sjølv om det til dømes finst krav om å ha fullført vidaregåande opplæring for å få opptak til ei fagskuleutdanning eller til høgare utdanning er det i prinsippet ingenting i kvalifikasjonsrammeverket som seier at ein ikkje kan gjennomføre læringsløp oppover, nedover og sidevegs for det ein har gjort tidlegare. Det finst mange typar kvalifikasjonar som er naudsynt for opptak, men dette er ikkje regulert gjennom NKR og nivå i NKR. Tvert om er det eit uttalt mål om at NKR skal gjere det lettare å bevege seg på kryss og tvers i utdanningssystemet.</p>
+<p>Til kvart nivå er det eit set med overordna nivåskildringar som skal indikere korleis ein skal forstå læringsutbytet på eit gjeve nivå og gje standardar for korleis ein skal utforme læringsutbyteskildringar for kvar kvalifikasjon.&nbsp;<a title="Kva er læringsutbyte og læringsutbyteskildringar?" href="/norsk-utdanning/nasjonalt-kvalifikasjonsrammeverk-for-livslang-laring/kva-er-laringsutbyte-og-laringsutbyteskildringar/">Les meir om læringsutbyte her</a>.</p>
+<p>På alle nivåa i NKR er det innplassert kvalifikasjonar frå det formelle utdanningssystemet. Då NKR blei etablert utforma myndigheitene nivåskildringar som skulle vere i tråd med nivået på dei mest sentrale kvalifikasjonane i utdanningssystemet. Gjennom lov- og regelverk som regulerer utdanning i Noreg sikrar myndigheitene i dag at kvalifikasjonane har eit læringsutbyte som minimum ligg på det nivået det har i NKR. Det er likevel viktig å understreke at nivået er definert utifrå nivåskildringane, ikkje utifrå dei kvalifikasjonane som er innplassert på det aktuelle nivået. Nivåa i kvalifikasjonsrammeverket og dei tilhøyrande nivåskildringane ligg fast uavhengig av kva kvalifikasjonar som er innplassert. To ting er særeigne for NKR:</p>
+<ul>
+<li>Nivå 4 er delt i to sidestilte og jambyrdige sett med nivåskildringar. Desse er meint til å dekke inn to sentrale utdanningskvalifikasjonar som har svært ulik innretning: fullført fag- og yrkesopplæring på vidaregåande nivå (nivå 4A) og vidaregåande opplæring som fører til generell studiekompetanse (nivå 4B).</li>
+<li>På nivåa 5 og 6 har det norske utdanningssystemet tradisjonelt hatt kvalifikasjonar som ikkje tilfredsstiller breidda i det ein normalt krev på desse nivåa. Difor har desse nivåa delnivå (5.1 og 6.1) som er vurdert som delnivå av dei fulle nivåa (5.2 og 6.2).&nbsp;</li>
+</ul>
+<p>Under finn du oversikt over nivåa i NKR og dei formelle utdanningskvalifikasjonane som er direkte innplassert.</p>
+<p>
+        <img src="/globalassets/bilder/nkr/viftefigur-2023.png?w=480"
+             srcset="/globalassets/bilder/nkr/viftefigur-2023.png?w=480 480w, /globalassets/bilder/nkr/viftefigur-2023.png?w=800 800w, /globalassets/bilder/nkr/viftefigur-2023.png?w=1200 1200w, /globalassets/bilder/nkr/viftefigur-2023.png?w=2000 2000w"
+             sizes="(min-width: 1360px) 777px,
+                    (min-width: 1200px) 690px,
+                    (min-width: 992px) 557px,
+                    (min-width: 768px) 660px,
+                    100vw"
+             alt="Viftefigur" />
+</p>
+<h2><a id="skildringar"></a>Nivåskildringar</h2>
+<ul class="button-list">
+
+<li class="expand-link" >
+    <a href="#collapsibleContent_c3ae22ae-48b1-481b-a507-c5fb2555960f" class="collapsed btn btn-block btn-success" data-toggle="collapse">
+        Niv&#229; 2
+    </a>
+    <div id="collapsibleContent_c3ae22ae-48b1-481b-a507-c5fb2555960f" class="collapse">
+        <div class="expand-link-content">
+            <h2>Kunnskap</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>har grunnleggende kunnskap om sentrale fakta og begrep i og på tvers av fag</li>
+<li>har kunnskap om grunnleggende politiske, sosiale, kulturelle og miljømessige forhold</li>
+<li>har grunnleggende kunnskap om bruk av kilder, om hvordan informasjon innhentes, dokumenteres, vurderes og anvendes</li>
+<li>har grunnleggende kunnskap om det å lære å lære</li>
+<li>har kunnskap om ulike utdanningsvalg og yrker</li>
+</ul>
+<h2>Ferdigheter</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>kan utrykke seg muntlig og skriftlig, lese, regne og bruke digitale verktøy i faglige sammenhenger</li>
+<li>kan presentere emner på norsk/samisk og minst ett fremmedspråk</li>
+<li>kan bruke erfaringer, kreativitet og utforskende arbeidsmåter i tilegnelse av ny kunnskap</li>
+<li>kan bruke praktisk-estetiske arbeidsmåter på flere fagområder</li>
+<li>kan reflektere over egen deltakelse i ulike medier</li>
+</ul>
+<h2>Generell kompetanse</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>kan bruke kunnskaper og erfaringer for å delta i et demokratisk og inkluderende samfunn</li>
+<li>kan samarbeide med andre både faglig og sosialt</li>
+<li>kan drøfte og vurdere andres og egne faglige arbeider under veiledning</li>
+<li>kan foreta selvstendige valg, begrunne og handle ut fra dem</li>
+</ul>
+        </div>
+    </div>
+</li>
+
+<li class="expand-link" >
+    <a href="#collapsibleContent_a61a1c9d-1ca0-41d8-a0af-b09d44517a21" class="collapsed btn btn-block btn-success" data-toggle="collapse">
+        Niv&#229; 3
+    </a>
+    <div id="collapsibleContent_a61a1c9d-1ca0-41d8-a0af-b09d44517a21" class="collapse">
+        <div class="expand-link-content">
+            <h2>Kunnskap</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>har kunnskap om sentrale fakta og begrep innen eget fag/fagfelt</li>
+<li>har kunnskap om arbeidsmåter, prosedyrer og verktøy innenfor ett eller flere avgrensede fag/fagfelt</li>
+<li>har kjennskap til relevant regelverk og krav til kvalitet</li>
+<li>har kunnskap om egne muligheter innen utdanning og arbeid</li>
+</ul>
+<h2>Ferdigheter</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>kan kommunisere og uttrykke seg muntlig og skriftlig innenfor eget fag/fagfelt</li>
+<li>kan anvende relevant teknologi for å løse fagspesifikke oppgaver</li>
+<li>kan motta og følge instruksjoner og kan utføre konkrete oppgaver innenfor fagfeltet</li>
+<li>kan vise kreativitet i utførelse av oppgaver</li>
+<li>kan søke og bruke informasjon fra ulike kilder i egen utvikling for videre arbeid og/eller utdanning</li>
+</ul>
+<h2>Generell kompetanse</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>kan samarbeide med andre i utførelse av faglig arbeid og anvende relevante ferdigheter og kunnskaper</li>
+<li>kan ta initiativ til, og gjennomføre avgrensede arbeidsoppgaver</li>
+<li>kan søke og ta imot veiledning i forhold til konkrete arbeidsoppgaver og egen faglig utvikling</li>
+</ul>
+        </div>
+    </div>
+</li>
+
+<li class="expand-link" >
+    <a href="#collapsibleContent_48771288-35ff-448c-a822-b96fd8b69e08" class="collapsed btn btn-block btn-success" data-toggle="collapse">
+        Niv&#229; 4A
+    </a>
+    <div id="collapsibleContent_48771288-35ff-448c-a822-b96fd8b69e08" class="collapse">
+        <div class="expand-link-content">
+            <h2>Kunnskap</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>har kunnskap om relevante begreper, modeller, og prinsipper innenfor fagområdet</li>
+<li>har kunnskap om, og oversikt over materialer, utstyr og arbeidsmetoder og kan begrunne valgene</li>
+<li>har erfaringsbasert kunnskap som kreves for å praktisere innen fagområdet</li>
+<li>har innsikt i fagets/yrkets betydning og historiske utvikling i et samfunnsperspektiv</li>
+<li>har kunnskap om relevant regelverk, standarder, avtaler og krav til kvalitet</li>
+<li>har kunnskap om ulike læringsstrategier og kan anvende dem i egen læring</li>
+<li>har forståelse for egne muligheter innen utdanning og arbeid</li>
+</ul>
+<h2>Ferdigheter</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>kan systematisere, presentere og rapportere om planlagt og utført arbeid</li>
+<li>kan foreta faglige beregninger og vurdere konsekvenser</li>
+<li>kan løse faglige utfordringer på en kritisk og kreativ måte, alene og i samspill med andre</li>
+<li>kan bruke relevante begreper, prinsipper, materialer og utstyr i arbeidet</li>
+<li>kan kommunisere på minst ett fremmedspråk</li>
+<li>kan vurdere og velge arbeidsmetoder for å løse fagspesifikke oppgaver</li>
+<li>kan vise kreativitet i planlegging og utførelse av arbeidet</li>
+<li>kan utføre arbeidet i tråd med gjeldende regelverk, standarder, avtaler og krav til kvalitet</li>
+<li>kan analysere og vurdere ulike typer kilder med relevans for eget arbeid</li>
+</ul>
+<h2>Generell kompetanse</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>kan anvende egen fagkompetanse i nye og sammensatte kontekster</li>
+<li>kan arbeide selvstendig og ta ansvar for at arbeidet utføres faglig forsvarlig i henhold til lov- og regelverk og etablert yrkesetikk</li>
+<li>kan samarbeide og kommunisere medkolleger, kunder og/eller brukere i utførelse av arbeid</li>
+<li>kan veilede andre i arbeidet</li>
+<li>kan dokumentere og vurdere eget og andres arbeid i forbindelse med planlegging, organisering, utførelse og resultat</li>
+<li>kan reflektere over egen faglig kompetanse som grunnlag for videre valg</li>
+<li>kan ta initiativ til arbeidsoppgaver og aktiviteter som fremmer egen læring og utvikling</li>
+</ul>
+        </div>
+    </div>
+</li>
+
+<li class="expand-link" >
+    <a href="#collapsibleContent_b977c4b2-8b4e-45d3-887e-413ca17f2036" class="collapsed btn btn-block btn-success" data-toggle="collapse">
+        Niv&#229; 4B
+    </a>
+    <div id="collapsibleContent_b977c4b2-8b4e-45d3-887e-413ca17f2036" class="collapse">
+        <div class="expand-link-content">
+            <h2>Kunnskap</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>har kunnskap om sentrale fakta, begreper, teorier, prinsipper og metoder innen ulike fag</li>
+<li>har erfaringsbasert kunnskap som kreves for å praktisere innen ulike fag</li>
+<li>har innsikt i sammenhenger mellom faglige problemstillinger og forhold i samfunnet</li>
+<li>har kunnskap om ulike læringsstrategier og kan anvende dem i egen læring</li>
+<li>har forståelse for egne muligheter innen utdanning og arbeid</li>
+</ul>
+<h2>Ferdigheter</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>kan uttrykke seg muntlig og skriftlig i varierte faglige</li>
+<li>sammenhenger</li>
+<li>kan lese, regne og bruke digitale verktøy og medier til å løse faglige utfordringer på en kritisk og kreativ måte, alene og i samspill med andre</li>
+<li>kan anvende faglig terminologi i kommunikasjon og samarbeid kan kommunisere på minst to fremmedspråk</li>
+<li>kan anvende relevante metoder, prinsipper og strategier for å løse fagspesifikke oppgaver</li>
+<li>kan utforske, analysere, utforme og drøfte ulike problemstillinger</li>
+<li>kan analysere og vurdere ulike typer kilder</li>
+</ul>
+<h2>Generell kompetanse</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>kan anvende egen fagkompetanse i nye og sammensatte kontekster</li>
+<li>kan planlegge og organisere arbeid selvstendig og i samarbeid med andre</li>
+<li>kan bruke faglige kunnskaper og ferdigheter i felles kunnskapsbygging med andre</li>
+<li>kan veilede andre i avgrensede faglige situasjoner</li>
+<li>kan vurdere kvaliteten av og ta ansvar for resultatene av eget og felles arbeid</li>
+<li>kan reflektere over egen faglig kompetanse som grunnlag for videre valg</li>
+</ul>
+        </div>
+    </div>
+</li>
+
+<li class="expand-link" >
+    <a href="#collapsibleContent_e0089050-cf75-4f33-87de-278097e70f40" class="collapsed btn btn-block btn-success" data-toggle="collapse">
+        Niv&#229; 5.1
+    </a>
+    <div id="collapsibleContent_e0089050-cf75-4f33-87de-278097e70f40" class="collapse">
+        <div class="expand-link-content">
+            <h2>Kunnskap</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>har kunnskap om begreper, prosesser og verktøy som anvendes innenfor et spesialisert fagområde</li>
+<li>har innsikt i relevant regelverk, standarder, avtaler og krav til kvalitet</li>
+<li>har bransjekunnskap og kjennskap til yrkesfeltet</li>
+<li>kan oppdatere sin yrkesfaglige kunnskap</li>
+<li>forstår egen bransjes/yrkes betydning i et samfunns- og verdiskapingsperspektiv</li>
+</ul>
+<h2>Ferdigheter</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>kan anvende faglig kunnskap på praktiske og teoretiske problemstillinger</li>
+<li>kan anvende relevante faglige verktøy, materialer, teknikker og uttrykksformer</li>
+<li>kan finne informasjon og fagstoff som er relevant for en yrkesfaglig problemstilling</li>
+<li>kan kartlegge en situasjon og identifisere faglige problemstillinger og behov for iverksetting av tiltak</li>
+</ul>
+<h2>Generell kompetanse</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>har forståelse for yrkes- og bransjeetiske prinsipper</li>
+<li>har utviklet en etisk grunnholdning i utøvelsen av yrket</li>
+<li>kan utføre arbeidet etter utvalgte målgruppers behov</li>
+<li>kan bygge relasjoner med fagfeller og på tvers av fag, samt med eksterne målgrupper</li>
+<li>kan utvikle arbeidsmetoder, produkter og/eller tjenester av relevans for yrkesutøvelsen</li>
+</ul>
+        </div>
+    </div>
+</li>
+
+<li class="expand-link" >
+    <a href="#collapsibleContent_dd37e2b4-aab1-4d0e-ac0e-085b303c8af0" class="collapsed btn btn-block btn-success" data-toggle="collapse">
+        Niv&#229; 5.2
+    </a>
+    <div id="collapsibleContent_dd37e2b4-aab1-4d0e-ac0e-085b303c8af0" class="collapse">
+        <div class="expand-link-content">
+            <h2>Kunnskap</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>har kunnskap om begreper, teorier, modeller, prosesser og verktøy som anvendes innenfor et spesialisert fagområde</li>
+<li>kan vurdere eget arbeid i forhold til gjeldende normer og krav</li>
+<li>kjenner til bransjens/yrkets historie, tradisjoner, egenart og plass i samfunnet</li>
+<li>har innsikt i egne utviklingsmuligheter</li>
+</ul>
+<h2>Ferdigheter</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>kan gjøre rede for sine faglige valg</li>
+<li>kan reflektere over egen faglig utøvelse og justere denne under veiledning</li>
+<li>kan finne og henvise til informasjon og fagstoff og vurdere relevansen for en yrkesfaglig problemstilling</li>
+</ul>
+<h2>Generell kompetanse</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>kan planlegge og gjennomføre yrkesrettede arbeidsoppgaver og prosjekter alene og som deltaker i gruppe og i tråd med etiske krav og retningslinjer</li>
+<li>kan utveksle synspunkter med andre med bakgrunn innenfor bransjen/ yrket og delta i diskusjoner om utvikling av god praksis</li>
+<li>kan bidra til organisasjonsutvikling</li>
+</ul>
+        </div>
+    </div>
+</li>
+
+<li class="expand-link" >
+    <a href="#collapsibleContent_7642f914-2826-453a-9155-551fc8848e55" class="collapsed btn btn-block btn-success" data-toggle="collapse">
+        Niv&#229; 6.1
+    </a>
+    <div id="collapsibleContent_7642f914-2826-453a-9155-551fc8848e55" class="collapse">
+        <div class="expand-link-content">
+            <p>En kandidat med fullført kvalifikasjon skal ha følgende totale læringsutbytte definert i kunnskap, ferdigheter og generell kompetanse:</p>
+<h2>Kunnskap</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>har kunnskap om sentrale temaer, teorier, problemstillinger, prosesser, verktøy og metoder innenfor fagområdet</li>
+<li>kjenner til forsknings- og utviklingsarbeid innenfor fagområdet</li>
+<li>kan oppdatere sin kunnskap innenfor fagområdet</li>
+<li>kjenner til fagområdets historie, tradisjoner, egenart og plass i samfunnet</li>
+</ul>
+<h2>Ferdigheter</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>kan anvende faglig kunnskap på praktiske og teoretiske problemstillinger og gjøre rede for sine valg</li>
+<li>kan reflektere over egen faglig utøvelse og justere denne under veiledning</li>
+<li>kan finne, vurdere og henvise til informasjon og fagstoff og knytte dette til en problemstilling</li>
+<li>kan anvende relevante faglige verktøy, teknikker og uttrykksformer</li>
+</ul>
+<h2>Generell kompetanse</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>har kunnskap om relevante fag- og yrkesetiske problemstillinger</li>
+<li>kan planlegge og gjennomføre arbeidsoppgaver og prosjekter alene og som deltaker i gruppe og i tråd med etiske krav og retningslinjer</li>
+<li>kan presentere sentralt fagstoff som teorier, problemstillinger og løsninger både skriftlig, muntlig og gjennom andre relevante uttrykksformer</li>
+<li>kan utveksle synspunkter med andre med bakgrunn innenfor fagområdet og delta i diskusjoner om utvikling av god praksis</li>
+<li>kjenner til nytenking og innovasjonsprosesser</li>
+</ul>
+        </div>
+    </div>
+</li>
+
+<li class="expand-link" >
+    <a href="#collapsibleContent_ac033e95-34ed-4c07-801d-e208ca02bff9" class="collapsed btn btn-block btn-success" data-toggle="collapse">
+        Niv&#229; 6.2
+    </a>
+    <div id="collapsibleContent_ac033e95-34ed-4c07-801d-e208ca02bff9" class="collapse">
+        <div class="expand-link-content">
+            <p>En kandidat med fullført kvalifikasjon skal ha følgende totale læringsutbytte definert i kunnskap, ferdigheter og generell kompetanse:</p>
+<h2>Kunnskap</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>har bred kunnskap om sentrale temaer, teorier, problemstillinger, prosesser, verktøy og metoder innenfor fagområdet</li>
+<li>kjenner til forsknings- og utviklingsarbeid innenfor fagområdet</li>
+<li>kan oppdatere sin kunnskap innenfor fagområdet</li>
+<li>har kunnskap om fagområdets historie, tradisjoner, egenart og plass i samfunnet</li>
+</ul>
+<h2>Ferdigheter</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>kan anvende faglig kunnskap og relevante resultater fra forsknings- og utviklingsarbeid på praktiske og teoretiske problemstillinger og treffe begrunnede valg</li>
+<li>kan reflektere over egen faglig utøvelse og justere denne under veiledning</li>
+<li>kan finne, vurdere og henvise til informasjon og fagstoff og framstille dette slik at det belyser en problemstilling</li>
+<li>kan beherske relevante faglige verktøy, teknikker og uttrykksformer</li>
+</ul>
+<h2>Generell kompetanse</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>har innsikt i relevante fag- og yrkesetiske problemstillinger</li>
+<li>kan planlegge og gjennomføre varierte arbeidsoppgaver og prosjekter som strekker seg over tid, alene og som deltaker i en gruppe, og i tråd med etiske krav og retningslinjer</li>
+<li>kan formidle sentralt fagstoff som teorier, problemstillinger og løsninger både skriftlig, muntlig og gjennom andre relevante uttrykksformer kan utveksle synspunkter og erfaringer med andre med bakgrunn innenfor fagområdet og gjennom dette bidra til utvikling av god praksis</li>
+<li>kjenner til nytenking og innovasjonsprosesser</li>
+</ul>
+        </div>
+    </div>
+</li>
+
+<li class="expand-link" >
+    <a href="#collapsibleContent_71107559-a45a-4b42-b948-d722827682e8" class="collapsed btn btn-block btn-success" data-toggle="collapse">
+        Niv&#229; 7
+    </a>
+    <div id="collapsibleContent_71107559-a45a-4b42-b948-d722827682e8" class="collapse">
+        <div class="expand-link-content">
+            <p>En kandidat med fullført kvalifikasjon skal ha følgende totale læringsutbytte definert i kunnskap, ferdigheter og generell kompetanse:</p>
+<h2>Kunnskap</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>har avansert kunnskap innenfor fagområdet og spesialisert innsikt i et avgrenset område</li>
+<li>har inngående kunnskap om fagområdets vitenskapelige eller kunstfaglige teori og metoder</li>
+<li>kan anvende kunnskap på nye områder innenfor fagområdet</li>
+<li>kan analysere faglige problemstillinger med utgangspunkt i fagområdets historie, tradisjoner, egenart og plass i samfunnet</li>
+</ul>
+<h2>Ferdigheter</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>kan analysere og forholde seg kritisk til ulike informasjonskilder og anvende disse til å strukturere og formulere faglige resonnementer</li>
+<li>kan analysere eksisterende teorier, metoder og fortolkninger innenfor fagområdet og arbeide selvstendig med praktisk og teoretisk problemløsning</li>
+<li>kan bruke relevante metoder for forskning og faglig og/eller kunstnerisk utviklingsarbeid på en selvstendig måte</li>
+<li>kan gjennomføre et selvstendig, avgrenset forsknings- eller utviklingsprosjekt under veiledning og i tråd med gjeldende forskningsetiske normer</li>
+</ul>
+<h2>Generell kompetanse</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>kan analysere relevante fag-, yrkes- og forskningsetiske problemstillinger</li>
+<li>kan anvende sine kunnskaper og ferdigheter på nye områder for å gjennomføre avanserte arbeidsoppgaver og prosjekter</li>
+<li>kan formidle omfattende selvstendig arbeid og behersker fagområdets uttrykksformer</li>
+<li>kan kommunisere om faglige problemstillinger, analyser og konklusjoner innenfor fagområdet, både med spesialister og til allmennheten</li>
+<li>kan bidra til nytenking og i innovasjonsprosesser</li>
+</ul>
+        </div>
+    </div>
+</li>
+
+<li class="expand-link" >
+    <a href="#collapsibleContent_0e435211-a27f-4660-905b-a7f003633329" class="collapsed btn btn-block btn-success" data-toggle="collapse">
+        Niv&#229; 8
+    </a>
+    <div id="collapsibleContent_0e435211-a27f-4660-905b-a7f003633329" class="collapse">
+        <div class="expand-link-content">
+            <p>En kandidat med fullført kvalifikasjon skal ha følgende totale læringsutbytte definert i kunnskap, ferdigheter og generell kompetanse:</p>
+<h2>Kunnskap</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>er i kunnskapsfronten innenfor sitt fagområde og behersker fagområdets vitenskapsteori og/eller kunstneriske problemstillinger og metoder</li>
+<li>kan vurdere hensiktsmes-sigheten og anvendelsen av ulike metoder og prosesser i forskning og faglige og/eller kunstneriske utviklingsprosjekter</li>
+<li>kan bidra til utvikling av ny kunnskap, nye teorier, metoder, fortolkninger og dokumentasjonsformer innenfor fagområdet</li>
+</ul>
+<h2>Ferdigheter</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>kan formulere problemstillinger for, planlegge og gjennomføre forskning og faglig og/eller kunstnerisk utviklingsarbeid</li>
+<li>kan drive forskning og faglig og/eller kunstnerisk utviklingsarbeid på høyt internasjonalt nivå</li>
+<li>kan håndtere komplekse faglige spørsmål og utfordre etablert kunnskap og praksis på fagområdet</li>
+</ul>
+<h2>Generell kompetanse</h2>
+<h3>Kandidaten ...</h3>
+<ul>
+<li>kan identifisere nye relevante etiske problemstillinger og utøve sin forskning med faglig integritet</li>
+<li>kan styre komplekse tverr-faglige arbeidsoppgaver og prosjekter</li>
+<li>kan formidle forsknings- og utviklingsarbeid gjennom anerkjente nasjonale og internasjonale kanaler</li>
+<li>kan delta i debatter innenfor fagområdet i internasjonale fora</li>
+<li>kan vurdere behovet for, ta initiativet til og drive innovasjon</li>
+</ul>
+        </div>
+    </div>
+</li></ul>
+
+
+
+
+                </div>
+                
+
+
+
+            </div>
+
+
+            <div class="row">
+                <div class="col-md-8">
+                    <div class="hidden-print">
+                        <div><div>
+
+    <form method="post" 
+          data-f-metadata=""
+          enctype="multipart/form-data" class="EPiServerForms ValidationSuccess" data-f-type="form" id="2266e3d1-dfcc-472b-83ce-6abd17ce58fa">
+
+    
+
+    
+    <script type="text/javascript" src="/EPiServer.Forms/DataSubmit/GetFormInitScript?formGuid=2266e3d1-dfcc-472b-83ce-6abd17ce58fa&formLanguage=no"></script>
+
+    
+    <input type="hidden" class="Form__Element Form__SystemElement FormHidden FormHideInSummarized" name="__FormGuid" value="2266e3d1-dfcc-472b-83ce-6abd17ce58fa" data-f-type="hidden" />
+    <input type="hidden" class="Form__Element Form__SystemElement FormHidden FormHideInSummarized" name="__FormHostedPage" value="4792" data-f-type="hidden" />
+    <input type="hidden" class="Form__Element Form__SystemElement FormHidden FormHideInSummarized" name="__FormLanguage" value="no" data-f-type="hidden" />
+    <input type="hidden" class="Form__Element Form__SystemElement FormHidden FormHideInSummarized" name="__FormCurrentStepIndex" value="0" data-f-type="hidden" />
+    <input type="hidden" class="Form__Element Form__SystemElement FormHidden FormHideInSummarized" name="__FormSubmissionId" value="" data-f-type="hidden" />
+    <input name="__RequestVerificationToken" type="hidden" value="94LMfOBdoCe-bhLL6xPQ9Tlym5stvlHzEpBanp2gCnPvS8Loeh0HrodiV4VkbI2d5ZC9N5hKdQsqMSo6PAzYdyLaxH0_1io_sSwOp6FfaCc1" />
+    <h2 class="Form__Title"></h2>
+    <p class="Form__Description lead"></p>
+
+    
+
+    
+    <div class="Form__Status">
+        <div class="Form__Status__Message hide" data-f-form-statusmessage>
+            
+            
+        </div>
+    </div>
+
+    <div class="Form__MainBody">
+        
+        <section id="__field_" data-f-type="step" data-f-element-name="__field_" class="Form__Element FormStep Form__Element--NonData " data-f-stepindex="0" data-f-element-nondata>
+            
+
+            <!-- Each FormStep groups the elements below it til the next FormStep -->
+            <div class="Form__Element FormParagraphText Form__Element--NonData" data-f-element-name="__field_13805" data-f-element-nondata="">
+        <div name="__field_13805" id="575fa3ea-0f61-40a9-85b0-5da2a8762fc5" ><p><a class="cta-primary" href="/link/260ec27c78d942ba94f19925a6939d80.aspx">Gå tilbake til hovudsida om NKR</a></p></div>
+        <script type="text/javascript">
+            if (typeof $$epiforms !== 'undefined') {
+                $$epiforms(document).ready(function () {
+                    $$epiforms(".EPiServerForms").on("formsNavigationNextStep formsSetupCompleted", function (event) {
+                        (function ($) {
+                            var text = "<p><a class=\"cta-primary\" href=\"/norsk-utdanning/nasjonalt-kvalifikasjonsrammeverk-for-livslang-laring/\">Gå tilbake til hovudsida om NKR</a></p>", 
+                                workingFormInfo = event.workingFormInfo,
+                                searchPattern = null,
+                                $workingForm = workingFormInfo.$workingForm,
+                                $currentElement = $("#575fa3ea-0f61-40a9-85b0-5da2a8762fc5", $workingForm);
+
+                            // if cannot find the element in form, do nothing
+                            if (!$currentElement || $currentElement.length == 0) {
+                                return;
+                            }
+
+                            var data = epi.EPiServer.Forms.Data.loadCurrentFormDataFromStorage($workingForm);
+                            
+                            // replace placeholder with real field value
+                            for (var fieldName in workingFormInfo.ElementsInfo) {
+                                if (workingFormInfo.FieldsExcludedInSubmissionSummary.indexOf(fieldName) != -1) {
+                                    continue;
+                                }
+                                var elementInfo = workingFormInfo.ElementsInfo[fieldName],
+                                    friendlyName = elementInfo.friendlyName;
+                                if (!friendlyName) {
+                                    continue;
+                                }
+                                var value = elementInfo && elementInfo.customBinding == true ?
+                                    epi.EPiServer.Forms.CustomBindingElements[elementInfo.type](elementInfo, data[fieldName])
+                                    :data[fieldName];
+                                if(value == null || value === undefined) {
+                                    value = "";
+                                }
+
+                                //We have to encode the friendlyName before replacing it with placeholders in the paragraph text because the paragraph text is already encoded.
+                                var encodedFriendlyName =  $('<div></div>').text(friendlyName).html();
+
+                                //https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/String/replace
+                                //https://msdn.microsoft.com/en-us/library/ewy2t5e0.aspx
+                                var escapeSpecialCharacterFromEncodedFriendlyName = encodedFriendlyName.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&');
+                                searchPattern = new RegExp("#" + escapeSpecialCharacterFromEncodedFriendlyName + "#", 'g');
+                                text = text.replace(searchPattern, $('<div></div>').text(value).html());
+                            }
+
+                            $currentElement.html(text);
+
+                        })($$epiforms);
+                    });
+                });
+            }
+        </script>
+    </div>
+        </section>
+
+        
+    </div>
+    
+    
+
+    </form>
+</div></div>
+                    </div>
+                </div>
+            </div>
+
+        </article>
+    </div>
+
+
+        <div class="clearfix"></div>
+    </main>
+
+<footer id="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-4 col-lg-3">
+                <div class="footer-text">
+                    <p>Kontakt NOKUT</p>
+<p><a title="Kontakt oss" href="/om-nokut/kontakt-oss/">Kontakt oss</a></p>
+<p><strong>Ansvarlig redaktør:</strong><br />Peter Brandstrup</p>
+<p><strong>Nettredaktør:</strong><br />Karine Kristiansen</p>
+                </div>
+            </div>
+            <div class="col-sm-4 col-lg-3">
+                <div class="footer-text">
+                    <p><strong>Postadresse:<br /></strong>Postboks 578,<br />1327 Lysaker</p>
+<p><strong>Besøksadresse:<br /></strong><a title="Lenke til: Gule sider – Drammensveien 288" href="http://kart.gulesider.no/query?what=maps&amp;search_word=drammensveien+288&amp;from=&amp;geo_area=">Drammensveien 288</a></p>
+<p><strong>NB! Husk ID når du skal besøke oss.</strong></p>
+<p><strong>Om utdanning fra utlandet<br /></strong>Tjenester innenfor utenlandsk utdanning er overført til HK-dir og har nytt telefonnummer, e-post og postadresse. <a title="Utdanning fra utlandet" href="https://hkdir.no/utdanning-fra-utlandet">Gå til utdanning fra utlandet</a></p>
+                </div>
+            </div>
+            <div class="col-sm-4 col-lg-3">
+                <div class="footer-text">
+                    <p><strong>Fakturaadresse:</strong><br />NOKUT,<br />Fakturamottak DFØ,<br />Postboks 4746,<br />7468 Trondheim</p>
+<p><strong>Elektronisk faktura:</strong><br />985042667</p>
+<p><img alt="" src="/globalassets/bilder--logoer/organisasjoner/miljofyrtarn-ny-sort.png" height="122" width="480" /></p>
+                </div>
+            </div>
+            <div class="col-sm-12 col-lg-3" >
+<ul class="button-list" >
+
+<li >
+    <a href="/om-nokut/" class="btn btn-block btn-success">
+        Om NOKUT
+    </a>
+</li><li >
+    <a href="/om-nokut/jobb-i-nokut/" class="btn btn-block btn-success">
+        Jobb i NOKUT
+    </a>
+</li><li >
+    <a href="/om-nokut/offentleg-journal/" class="btn btn-block btn-success">
+        Offentleg journal
+    </a>
+</li><li >
+    <a href="/om-nokut/presse/" class="btn btn-block btn-success">
+        Presse
+    </a>
+</li><li >
+    <a href="/om-nokut/personvernerklaring/" class="btn btn-block btn-success">
+        Personvernerkl&#230;ring
+    </a>
+</li><li class="external-link" >
+    <a href="https://uustatus.no/nn/erklaringer/publisert/23d239ab-d180-4369-9899-b42e3bc17bf7" target="_blank" class="btn btn-block btn-success">
+        Tilgjengelegheitserkl&#230;ring
+        <i class="icon icon-external-link"></i>
+    </a>
+</li><li >
+    <a href="/om-nokut/miljofyrtarn-nokut/" class="btn btn-block btn-success">
+        Milj&#248;rfyrt&#229;rn NOKUT
+    </a>
+</li><li >
+    <a href="/utdanningskvalitet/nokut-podden/" class="btn btn-block btn-success">
+        NOKUT-podden
+    </a>
+</li><li class="external-link" >
+    <a href="https://www.facebook.com/NOKUT.no/" target="_blank" class="btn btn-block btn-success">
+        NOKUT p&#229; Facebook
+        <i class="icon icon-external-link"></i>
+    </a>
+</li></ul>            </div>
+        </div>
+    </div>
+</footer>
+    
+    <script type="text/javascript" src="https://dl.episerver.net/13.6.1/epi-util/find.js"></script>
+<script type="text/javascript" src="/WebResource.axd?d=TzRGlCddaaqtz0Im2nSJhAU_nbA-Rq4mnxVSZ-GCu8v2q7gvOA_01TfN2M77byPLHWocKLkZAbfNWagvsKfMLA8lzv78bGE8EJ0NCj_NVactJ1iZb6HNVI-Id6su0SZkwIy4qvRedE49UaRyNIgwxXod566eQhJG_UZ-XPtNU7c1&t=636651840040000000"></script>
+<script type="text/javascript">
+if(FindApi){var api = new FindApi();api.setApplicationUrl('/');api.setServiceApiBaseUrl('/find_v2/');api.processEventFromCurrentUri();api.bindWindowEvents();api.bindAClickEvent();api.sendBufferedEvents();}
+</script>
+
+    
+    <script type="text/javascript" src="/Static/Js/global_75055721A277D048CFE33A98EE718484.js"></script>
+
+    
+
+
+</body>
+</html>

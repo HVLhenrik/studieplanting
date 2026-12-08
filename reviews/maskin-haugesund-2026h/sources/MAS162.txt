@@ -1,0 +1,61 @@
+MAS162 Tilvirkning
+Emneplan for studieåret 2026/2027
+Tidlegare studieår
+-
+Studiepoeng: 5
+-
+Studiested: Haugesund
+-
+Undervisningssemester: Høst
+-
+Undervisningsspråk: Norsk eller engelsk
+-
+Vurderingssemester: Høst
+-
+Emneansvarlig: Javier de Elio Medina
+-
+Ordinær eksamen
+Mappevurdering
+Innleveringsfrist
+25.11.2026
+kl. 14:00
+Les mer om eksamen ved HVL
+Du finner detaljert informasjon om eksamen i Studentweb, inkl. ny eksamen (kont)
+Pensum-/litteraturliste
+Inngår i:
+-
+Maskiningeniør | Haugesund
+Innhold og oppbygning
+Emnet gir en innføring i tilvirkning og tar for seg støping og plastisk bearbeiding, sveise- og skjæreprosesser samt sponfraskillende bearbeiding som dreiing, fresing, boring og sliping og automatisering og industriroboter i tilvirkningsprosesser. Det introduserer også additiv produksjon (3D-printing) og grunnleggende konsepter innen kvalitetssikring og kvalitetskontroll (QA/QC), måleteknikk og både destruktiv og ikke-destruktiv testing, samt anvendelse av statistisk prosesskontroll (SPC) og statistisk kvalitetskontroll (SQC) for å overvåke og forbedre produksjonsytelsen.
+Læringsutbytte
+Kunnskaper
+Studenten
+- Forståelse av sentrale tilvirkningsprosesser, inkludert støping, forming, sveising, skjæring og maskinering (dreiing, fresing, boring og sliping).
+- Kjennskap til additiv produksjon (3D-printing) og dens anvendelser.
+- Forståelse av prinsipper for kvalitetssikring og kvalitetskontroll (QA/QC).
+- Kunnskap om måleteknikk og destruktive og ikke-destruktive testmetoder.
+- Forståelse av statistisk prosesskontroll (SPC) og statistisk kvalitetskontroll (SQC) for å overvåke og forbedre produksjonen.
+Ferdigheter
+Studenten
+- kan velge forskjellige behandlings- og tilvirkningsprosesser for å oppnå produktets spesifikasjoner, samt kvalitets- og toleransekrav.
+- Kan analysere produksjonsdata ved hjelp av statistisk prosesskontroll (SPC) og statistisk kvalitetskontroll (SQC).
+Generell kompetanse
+Studenten
+- kan velge mellom ulike materialer, tilvirkningsmetoder og formingsmekanismer basert på industrielle krav til varen.
+- kan formidle kunnskaper om tilvirkning både skriftlig og muntlig.
+- har lært å samarbeide i gruppearbeid og i praktiske prosjekter/lab.
+Krav til forkunnskaper
+Ingen.
+Anbefalte forkunnskaper
+Ingen
+Undervisnings- og læringsformer
+Forelesninger, øvinger og laboratorieøvinger.
+Obligatorisk læringsaktivitet
+Godkjent gjennomførte laboratorieøvinger i grupper med rapport
+Vurderingsform
+Mappeeksamen, 100 %
+- Inneholder 2 mappeelementer, som begge må være bestått for å bestå mappa.
+Karakterskala: A-F, der F tilsvarer ikke bestått.
+Hjelpemidler ved eksamen
+Alle hjelpemidler er tilgjengelige ved mappeinnleveringer. For mer informasjon om kunstig intelligens (KI) se https://www.hvl.no/student/eksamen/innlevering-av-heimeeksamen-og-oppgaver/
+Mer om hjelpemidler

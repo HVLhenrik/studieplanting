@@ -1,0 +1,77 @@
+MAS117 Termodynamikk
+Emneplan for studieåret 2026/2027
+Tidlegare studieår
+-
+Studiepoeng: 10
+-
+Studiested: Bergen, Haugesund
+-
+Undervisningssemester: Høst
+-
+Undervisningsspråk: Norsk. Deler av faget eller hele faget kan bli undervist på engelsk.
+-
+Vurderingssemester: Høst
+-
+Emneansvarlig: Norbert Lümmen (campus Bergen), Jorunn Stueland Nysted (campus Haugesund).
+-
+Ordinær eksamen
+Skoleeksamen
+17.12.2026
+kl. 09:00
+Les mer om eksamen ved HVL
+Du finner detaljert informasjon om eksamen i Studentweb, inkl. ny eksamen (kont)
+Pensum-/litteraturliste
+Inngår i:
+-
+Allmenn maskinteknikk | Bergen
+-
+Bærekraftig produksjon og sirkulærøkonomi
+-
+Energiteknologi
+-
+Havteknologi | bachelor
+-
+Marinteknikk
+-
+Maskiningeniør | Haugesund
+Innhold og oppbygning
+FNs 7. mål for bærekraftig utvikling heter 'Ren energi for alle’. I delmålene nevnes blant annet økt energieffektivitet som et viktig tiltak for å nå mål nr. 7 og flere av de andre bærekraftsmålene. Termodynamikk er et grunnleggende ingeniørfag om energi. Faget handler om viktige konsepter og matematiske verktøy for beregning av energibehov og energieffektivitet i form av ulike virkningsgrader.
+Studenten tilegner seg basiskunnskaper som er nødvendige for å følge undervisningen innen ulike energitekniske emner. Prosjektering, dimensjonering og optimering av energianlegg i bygg, på fartøy, i industriell produksjon og energigjenvinning er typiske eksempler for bruksområder av kunnskap innen termodynamikk. Faget er grunnleggende til alle energi- og prosessorienterte fag og er en forutsetning til å få opptak til mange energirelaterte masterutdanninger i inn- og utland.
+Innhold i faget er energiformer, egenskaper av rene stoffer, ideell gassligning og andre tilstandsligninger, termodynamikkens 1. hovedsetning anvendt på lukket og åpent system (enhetsoperasjoner), termodynamikkens 2. hovedsetning, reversible prosesser, varmekraftmaskiner, kuldemaskiner og varmepumper, entropi, eksergi og 2.-lovs-analyse av enhetsoperasjoner og sykluser, ideelle kretsprosesser for gass- og dampkraft og varmeoverføring.
+Læringsutbytte
+Ved fullført emne MAS117 Termodynamikk har studenten følgende kvalifikasjoner:
+Kunnskaper
+- Forklare grunnleggende begreper innenfor termodynamikk
+- Gjenkjenne og beskrive tilstandsendringer av termodynamiske systemer
+- Gjengi termodynamikkens 1. og 2. hovedsetning
+Ferdigheter
+- Finne termodynamiske egenskaper av rene stoffer ved hjelp av diagrammer, tabeller og tilstandsligninger
+- Skissere ulike termodynamiske prosesser i ulike tilstandsdiagrammer
+- Bruke termodynamikkens 1. og 2. hovedsetning til løsning av energirelaterte problemstillinger
+- Vurdere virkningsgraden av ulike prosesser og innretninger basert på termodynamikkens 1. og 2. hovedsetning
+Generell kompetanse
+- Abstrahere tekniske problemstillinger
+- Bruke termodynamiske konsepter til å analysere virkelige tekniske prosesser og sammenligne de med ideelle løsninger
+- Anvende kunnskapen for å optimalisere energibruk
+Krav til forkunnskaper
+Ingen.
+Anbefalte forkunnskaper
+MAT110 Matematikk 1 og MAT202 Matematikk 2.
+Undervisnings- og læringsformer
+Forelesninger, selvstudium, regneøvingstimer med veiledning, innlevering av obligatoriske regneøvinger (se obligatorisk læringsaktivitet).
+Obligatorisk læringsaktivitet
+Obligatoriske arbeidskrav i form av individuelle og håndskriftlige innleveringer (regneøvinger). Ikke godkjente innleveringer kan ikke leveres til ny vurdering.
+De obligatoriske innleveringene må være gjennomført til fastsatte frister.
+Totalt må 7 av 10 innleveringer være godkjent. Nærmere detaljer blir kunngjort i emnet ved semesterstart.
+Det er ikke mulig å samle godkjente innleveringer over flere semestre.
+Godkjente innleveringer er gyldige for semesterets ordinære eksamen og de tre påfølgende semestre.
+Vurderingsform
+Skriftlig skoleeksamen under tilsyn, 4 klokketimer.
+Tid og sted for eksamen blir opplyst på Studentweb.
+Karakterskala A-F, der F tilsvarer ikke bestått.
+Hjelpemidler ved eksamen
+Spesifiserte hjelpemiddel:
+- Tegne- og skrivesaker,
+- Pensumlitteraturen i emnet,
+- Enkel kalkulator.
+Mer om hjelpemidler

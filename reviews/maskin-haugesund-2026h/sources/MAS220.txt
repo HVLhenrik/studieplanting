@@ -1,0 +1,70 @@
+MAS220 Grunnleggende fluidmekanikk
+Emneplan for studieåret 2026/2027
+Tidlegare studieår
+-
+Studiepoeng: 5
+-
+Studiested: Bergen, Haugesund
+-
+Undervisningssemester: Høst
+-
+Undervisningsspråk: Norsk
+-
+Vurderingssemester: Høst
+-
+Emneansvarlig:
+Førsteamanuensis Victoria Popsueva (Bergen)
+Førsteamanuensis Torodd Lokna (Haugesund)
+-
+Ordinær eksamen
+Skoleeksamen
+10.12.2026
+kl. 09:00
+Les mer om eksamen ved HVL
+Du finner detaljert informasjon om eksamen i Studentweb, inkl. ny eksamen (kont)
+Pensum-/litteraturliste
+Inngår i:
+-
+Allmenn maskinteknikk | Bergen
+-
+Elektroingeniør | Haugesund
+-
+Havteknologi | bachelor
+-
+ING-MAFA
+-
+Marinteknikk
+-
+Maskiningeniør | Haugesund
+Innhold og oppbygning
+Emnet omhandler grunnleggende temaer innen fluidmekanikk. Ulike analysemetoder for statiske og dynamiske problemer blir presentert og anvendt på fluider. Denne delen er knyttet til, men ikke avgrenset av andre emner ved Institutt for maskin- og marinfag.
+Temaer: Grunnleggende egenskaper for væsker. Fluidstatikk: krefter som virker på plane og krumme flater. Dynamiske egenskaper til fluider: viskositet, laminære og turbulente strømninger. Kontrollvolumsanalyser: Bevaring av masse, bevaring av bevegelsesmengde og bevaring av energi. Friksjon i rør og krefter som virker på legemer i væsker (drag-løft-krefter)
+Læringsutbytte
+Ved fullført emne MAS220 Grunnleggende Fluidmekanikk har studenten følgende kvalifikasjoner:
+Kunnskaper:
+- Forstå og beskrive grunnleggende egenskaper til væsker i ro og i bevegelse
+- Forstå og beskrive krefter som påvirker legemer i fluider
+Ferdigheter
+- Bruke analysemetodene for inkompressible, ikke-viskøse strømninger
+- Identifisere og beregne krefter som virker på legemer i fluider
+Generell kompetanse
+- Analysere fysiske problemstillinger, gjøre nødvendige forenklinger og anvende teoretiske kunnskaper
+Krav til forkunnskaper
+Ingen
+Anbefalte forkunnskaper
+Matematikk 1
+Undervisnings- og læringsformer
+Forelesninger og øvinger.
+Obligatorisk læringsaktivitet
+Arbeidskrav: 3 obligatoriske oppgaver som må være godkjent for å kunne gå opp til eksamen.
+Arbeidskrav er gyldige i hele studieløpet
+For mer informasjon om kunstig intelligens (KI) se https://www.hvl.no/student/eksamen/innlevering-av-heimeeksamen-og-oppgaver/
+Vurderingsform
+Skriftlig skoleeksamen, 4 timer.
+Tid og sted for eksamen blir opplyst på Studentweb.
+Karakterskala A-F, der F tilsvarer ikke bestått.
+Hjelpemidler ved eksamen
+Spesifiserte hjelpemiddel:
+- Tekniske tabeller
+- Alle kalkulatormodeller er tillatt
+Mer om hjelpemidler

@@ -1,0 +1,123 @@
+MAT110 Matematikk 1
+Emneplan for studieåret 2026/2027
+Tidlegare studieår
+-
+Studiepoeng: 10
+-
+Studiested: Bergen, Førde, Haugesund
+-
+Undervisningssemester: Høst og vår (vår kun Bergen)
+-
+Undervisningsspråk: Norsk og/eller engelsk avhengig av faglærer
+-
+Vurderingssemester: Høst og vår (vår kun Bergen)
+-
+Emneansvarlig:
+Harald Spångberg (Haugesund)
+Erlend Storvik (Førde og Bergen)
+-
+Ordinær eksamen
+Skoleeksamen
+30.11.2026
+kl. 09:00
+Les mer om eksamen ved HVL
+Du finner detaljert informasjon om eksamen i Studentweb, inkl. ny eksamen (kont)
+Pensum-/litteraturliste
+Inngår i:
+-
+Allmenn maskinteknikk | Bergen
+-
+AUTB
+-
+AUTF
+-
+AUTH
+-
+AUTYF
+-
+AUTYH
+-
+Branningeniør
+-
+BYGGF
+-
+Byggingeniør | Bergen
+-
+BYGGYF
+-
+Bærekraftig produksjon og sirkulærøkonomi
+-
+Dataingeniør
+-
+EEL
+-
+Elektroingeniør | Bergen
+-
+Elektroingeniør | Førde
+-
+Elektroingeniør | Førde | deltid
+-
+Elektroingeniør | Haugesund
+-
+ELK
+-
+ELKF
+-
+ELKYF
+-
+Energiteknologi
+-
+Havteknologi | bachelor
+-
+Kjemiingeniør
+-
+KOM
+-
+Kvalitets- og HMS-ingeniør
+-
+Marinteknikk
+-
+Maskiningeniør | Haugesund
+Innhold og oppbygning
+Kurset inneholder:
+- Funksjoner, grenseverdier, kontinuitet
+- Derivasjon (analytisk og numerisk)
+- Integrasjon (analytisk og numerisk)
+- Inverse funksjoner
+- Komplekse tall
+- Vektorregning
+- Matriseregning og anvendelse på lineære ligningssystem (analytisk og med datamaskin).
+- Anvendelser av kursets kjerneområder på praktiske problemstillinger.
+- Numeriske metoder og bruk av dataverktøy inngår i mange av kursets temaer.
+Læringsutbytte
+En student som har fullført emnet skal ha følgende læringsutbytte definert i kunnskap, ferdigheter og generell kompetanse:
+Kunnskaper
+- Studenten skal kunne gjøre rede for begrepene som brukes om funksjoner, spesielt for kontinuitet, derivasjon og integrasjon.
+- Studenten skal kunne gjøre rede for sammenhengen mellom matriseregning og anvendelser på ligningssystemer.
+- Studenten skal kunne forklare forskjellen på en analytisk og numerisk løsning, og kunne forklare sammenhengen mellom matematisk og algoritmisk forståelse av problemstillingene som behandles numerisk i kurset.
+- Studenten skal forstå koblingen mellom noen enkle praktiske problemer og de matematiske begrepene som skal brukes til løsningen av problemene.
+Ferdigheter
+- Studenten skal kunne regne ut deriverte funksjoner, analytisk og numerisk, og kunne anvende dette, inkludert inverse funksjoner.
+- Studenten skal kunne regne med vektorer og koble algebraisk og geometrisk tolkning av vektoroperasjoner.
+- Studenten skal kunne regne med komplekse tall.
+- Studenten skal kunne beregne integraler analytisk og numerisk.
+- Studenten skal kunne anvende derivasjon og integrasjon på praktiske problemstillinger.
+- Studenten skal kunne regne med matriser og anvende dette på lineære ligningssystemer, både for hånd og med datamaskin.
+- Studenten skal kunne resonnere presist om matematiske emner.
+Generell kompetanse
+- Studenten skal forstå mulighetene og begrensningene som ligger i analytiske og numeriske løsningsmetoder for temaene i emnet. Dette inkluderer en forståelse av feil ved tilnærmede løsninger.
+- Studenten skal forstå at matematikk og beregninger kan bidra til innsikt i ingeniørfaglige problemstillinger.
+Krav til forkunnskaper
+Studiets opptakskrav
+Undervisnings- og læringsformer
+Ulike aktiviteter, blant annet forelesninger og regneøvinger.
+Obligatorisk læringsaktivitet
+To obligatoriske innleveringer må være levert innen oppgitte frister. Begge to må være godkjent for å gi adgang til å avlegge eksamen. Innleveringene vil være dels på papir og dels elektronisk innlevering av programkode for numeriske løsninger. Oppgaver og frister kunngjøres for hver studentgruppe.
+To obligatoriske tester må gjennomføres innen oppgitte frister. Test 1 må være gjennomført, mens test 2 må bestås (40% riktig). Dersom test 2 ikke bestås på første forsøk, må studenten delta på en obligatorisk gjennomgang av test. Tidspunkt for testene og testgjennomgang kunngjøres for hver studentgruppe.
+Godkjente innleveringer og tester gir også adgang til eventuell ny eksamen (kontinuasjonseksamen) det påfølgende semesteret.
+Etter dette må innleveringer og tester gjennomføres på nytt.
+Vurderingsform
+Skoleksamen, 5 timer. Karakterskala A-F, der F tilsvarer ikke bestått.
+Hjelpemidler ved eksamen
+Godkjent formelsamling i matematikk. Godkjent enkel kalkulator.
+Mer om hjelpemidler
