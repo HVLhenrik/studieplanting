@@ -1,13 +1,11 @@
 # AI-assisted programme review
 
-A manually triggered AI workflow in VS Code, not an app. The assistant gathers
+A manually triggered AI workflow in VS Code. The assistant gathers
 public HVL pages, analyses them, fills the existing Word template and gives you
 a draft to review. No API key, cloud deployment or Python dependencies are needed.
 Requires Python 3.11 or newer.
 
-On this machine use `py -3.12` instead of `python`: the Python 3.11 executable
-currently on PATH is missing its standard library. The working interpreter is
-`C:\Program Files\Python312\python.exe`.
+
 
 ## First completed draft
 
